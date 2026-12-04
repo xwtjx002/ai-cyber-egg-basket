@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 赛博鸡蛋篮 · 全网 AI 福利聚合站</title>
+<meta name="description" content="聚合全网全平台 AI 大模型新用户 Token 福利、每日免费额度、永久免费模型与学生优惠，一键跳转官方领取。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Orbitron:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<style>
+/* ===== 基础与主题 ===== */
+:root{
+  --bg:#04060f; --bg2:#0a0e1f; --panel:rgba(14,20,42,.72);
+  --cyan:#00f0ff; --pink:#ff2ec4; --egg:#ffe14d; --green:#39ff88; --purple:#8b5cf6;
+  --txt:#e8f0ff; --dim:#8b96b8; --line:rgba(0,240,255,.16);
+  --font-num:'Orbitron','Noto Sans SC',sans-serif;
+  --font-body:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--font-body);overflow-x:hidden;min-height:100vh}
+::selection{background:var(--pink);color:#fff}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--font-body);cursor:pointer}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--cyan),var(--pink));border-radius:5px}
+
+/* ===== 背景层 ===== */
+#bgCanvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+.grid-floor{position:fixed;left:0;right:0;bottom:0;height:38vh;z-index:0;pointer-events:none;
+  background:linear-gradient(transparent,rgba(0,240,255,.05)),
+  repeating-linear-gradient(90deg,rgba(0,240,255,.09) 0 1px,transparent 1px 60px),
+  repeating-linear-gradient(0deg,rgba(0,240,255,.09) 0 1px,transparent 1px 40px);
+  transform:perspective(400px) rotateX(55deg);transform-origin:bottom;
+  mask-image:linear-gradient(transparent,#000 40%);-webkit-mask-image:linear-gradient(transparent,#000 40%);
+  animation:floorMove 8s linear infinite}
+@keyframes floorMove{to{background-position:0 0,0 0,0 40px}}
+.scanline{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.35;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.14) 3px 4px)}
+.glow-orb{position:fixed;border-radius:50%;filter:blur(90px);z-index:0;pointer-events:none;opacity:.5}
+.orb1{width:480px;height:480px;background:rgba(0,240,255,.14);top:-140px;left:-120px;animation:orbFloat 14s ease-in-out infinite}
+.orb2{width:520px;height:520px;background:rgba(255,46,196,.12);top:20%;right:-160px;animation:orbFloat 18s ease-in-out infinite reverse}
+.orb3{width:400px;height:400px;background:rgba(139,92,246,.12);bottom:-100px;left:30%;animation:orbFloat 16s ease-in-out infinite}
+@keyframes orbFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,50px)}}
+main,nav,footer{position:relative;z-index:2}
+
+/* ===== 顶部导航（sticky） ===== */
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;
+  padding:12px 26px;background:rgba(4,6,15,.82);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.logo-egg{font-size:26px;display:inline-block;animation:eggBob 2.6s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(255,225,77,.8))}
+@keyframes eggBob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-5px) rotate(6deg)}}
+.logo-text{font-family:var(--font-num);font-weight:900;font-size:18px;letter-spacing:1px;
+  background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:6px;margin-left:auto}
+.nav-links a{padding:7px 14px;border-radius:8px;font-size:13px;color:var(--dim);transition:.25s;border:1px solid transparent}
+.nav-links a:hover{color:var(--cyan);border-color:var(--line);background:rgba(0,240,255,.06);text-shadow:0 0 10px var(--cyan)}
+.nav-badge{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--green);border:1px solid rgba(57,255,136,.3);padding:6px 12px;border-radius:20px;background:rgba(57,255,136,.06)}
+.pulse-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ===== Hero ===== */
+.hero{max-width:1200px;margin:0 auto;padding:64px 26px 30px;text-align:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--egg);
+  border:1px solid rgba(255,225,77,.35);background:rgba(255,225,77,.06);padding:7px 18px;border-radius:20px;margin-bottom:22px}
+.glitch{position:relative;font-family:var(--font-num);font-weight:900;font-size:clamp(34px,6vw,64px);letter-spacing:2px;line-height:1.15;
+  color:#fff;text-shadow:0 0 24px rgba(0,240,255,.5)}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;overflow:hidden}
+.glitch::before{color:var(--cyan);animation:glitchA 3.2s infinite steps(1);clip-path:inset(20% 0 55% 0)}
+.glitch::after{color:var(--pink);animation:glitchB 2.7s infinite steps(1);clip-path:inset(60% 0 15% 0)}
+@keyframes glitchA{0%,92%,100%{transform:none;opacity:0}93%{transform:translate(-4px,2px);opacity:.85}96%{transform:translate(3px,-1px);opacity:.85}}
+@keyframes glitchB{0%,89%,100%{transform:none;opacity:0}90%{transform:translate(4px,-2px);opacity:.85}94%{transform:translate(-3px,1px);opacity:.85}}
+.hero-sub{margin-top:18px;color:var(--dim);font-size:15px;line-height:1.9}
+.hero-sub b{color:var(--cyan);font-weight:700}
+.hero-stats{display:flex;justify-content:center;gap:18px;margin-top:34px;flex-wrap:wrap}
+.stat{min-width:170px;padding:18px 26px;border:1px solid var(--line);border-radius:14px;background:var(--panel);
+  position:relative;overflow:hidden;transition:.3s}
+.stat:hover{transform:translateY(-4px);border-color:rgba(0,240,255,.5);box-shadow:0 8px 30px rgba(0,240,255,.15)}
+.stat::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.06),transparent);animation:sheen 4s infinite}
+@keyframes sheen{0%{left:-100%}60%,100%{left:150%}}
+.stat-num{font-family:var(--font-num);font-size:30px;font-weight:900;color:var(--egg);text-shadow:0 0 16px rgba(255,225,77,.5)}
+.stat-num.c{color:var(--cyan);text-shadow:0 0 16px rgba(0,240,255,.5)}
+.stat-num.p{color:var(--pink);text-shadow:0 0 16px rgba(255,46,196,.5)}
+.stat-label{margin-top:6px;font-size:12px;color:var(--dim);letter-spacing:2px}
+
+/* ===== 跑马灯 ===== */
+.ticker-wrap{margin:26px auto 0;max-width:1200px;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:rgba(0,240,255,.04);display:flex;align-items:center}
+.ticker-label{flex:none;display:flex;align-items:center;gap:6px;padding:10px 16px;font-size:12px;font-weight:700;color:#04060f;
+  background:linear-gradient(90deg,var(--egg),#ffb84d);letter-spacing:1px}
+.ticker{overflow:hidden;flex:1}
+.ticker-track{display:inline-flex;gap:44px;white-space:nowrap;padding:10px 20px;animation:ticker 36s linear infinite;font-size:13px;color:var(--dim)}
+.ticker-track:hover{animation-play-state:paused}
+.ticker-track b{color:var(--egg);font-weight:700}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ===== 工具栏 ===== */
+.toolbar{max-width:1200px;margin:34px auto 0;padding:0 26px}
+.search-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.search-box{flex:1;min-width:240px;display:flex;align-items:center;gap:10px;padding:12px 18px;
+  border:1px solid var(--line);border-radius:12px;background:var(--panel);transition:.3s}
+.search-box:focus-within{border-color:var(--cyan);box-shadow:0 0 20px rgba(0,240,255,.2)}
+.search-box input{flex:1;background:none;border:none;outline:none;color:var(--txt);font-size:14px;font-family:var(--font-body)}
+.search-box input::placeholder{color:var(--dim)}
+.sort-sel{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--txt);font-size:13px;outline:none;font-family:var(--font-body)}
+.sort-sel option{background:var(--bg2)}
+.toggle-claimed{display:flex;align-items:center;gap:8px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;
+  background:var(--panel);color:var(--dim);font-size:13px;transition:.25s}
+.toggle-claimed.on{color:var(--green);border-color:rgba(57,255,136,.45);background:rgba(57,255,136,.07)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{display:flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;font-size:13px;color:var(--dim);
+  border:1px solid rgba(139,150,184,.25);background:rgba(14,20,42,.5);transition:.25s}
+.chip:hover{color:var(--txt);border-color:var(--cyan)}
+.chip.active{color:#04060f;font-weight:700;background:linear-gradient(90deg,var(--cyan),#4dc9ff);border-color:transparent;box-shadow:0 0 16px rgba(0,240,255,.4)}
+.chips.cat .chip.active{background:linear-gradient(90deg,var(--pink),#ff7ad9);box-shadow:0 0 16px rgba(255,46,196,.4)}
+.result-line{margin-top:16px;font-size:13px;color:var(--dim);display:flex;align-items:center;gap:8px}
+.result-line b{color:var(--egg);font-family:var(--font-num)}
+
+/* ===== 卡片网格 ===== */
+.grid{max-width:1200px;margin:22px auto 0;padding:0 26px 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.card{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--panel);
+  padding:20px;display:flex;flex-direction:column;gap:12px;overflow:hidden;
+  opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s,border-color .3s,box-shadow .3s}
+.card.show{opacity:1;transform:translateY(0)}
+.card:hover{border-color:rgba(0,240,255,.55);box-shadow:0 10px 40px rgba(0,240,255,.14),inset 0 0 30px rgba(0,240,255,.03)}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--cyan),var(--pink),transparent);opacity:0;transition:.3s}
+.card:hover::before{opacity:1}
+.card.claimed{opacity:.62}
+.card.claimed.show{opacity:.62}
+.card-head{display:flex;align-items:center;gap:12px}
+.card-icon{flex:none;width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;
+  background:rgba(0,240,255,.08);border:1px solid var(--line)}
+.card-title{display:flex;flex-direction:column;gap:3px;min-width:0}
+.card-name{font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px}
+.card-name .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hot-badge{flex:none;font-size:10px;font-weight:900;color:#04060f;background:linear-gradient(90deg,var(--egg),#ff9d4d);
+  padding:2px 8px;border-radius:10px;letter-spacing:1px;animation:hotBlink 2s infinite}
+@keyframes hotBlink{0%,100%{box-shadow:0 0 6px rgba(255,225,77,.6)}50%{box-shadow:0 0 16px rgba(255,157,77,.9)}}
+.card-comp{font-size:12px;color:var(--dim)}
+.region-flag{margin-left:auto;flex:none;font-size:11px;color:var(--dim);border:1px solid rgba(139,150,184,.3);padding:3px 9px;border-radius:10px}
+.card-amount{font-family:var(--font-num);font-weight:900;font-size:24px;line-height:1.25;
+  background:linear-gradient(90deg,var(--egg),#ffb84d);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 12px rgba(255,225,77,.25))}
+.card-amount small{font-size:13px;font-weight:500;color:var(--dim);-webkit-text-fill-color:var(--dim);filter:none;font-family:var(--font-body)}
+.card-desc{font-size:13px;color:#b9c4e0;line-height:1.75}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11px;padding:3px 10px;border-radius:10px;border:1px solid rgba(139,150,184,.3);color:var(--dim)}
+.tag.t-once{color:var(--egg);border-color:rgba(255,225,77,.4);background:rgba(255,225,77,.06)}
+.tag.t-daily{color:var(--cyan);border-color:rgba(0,240,255,.4);background:rgba(0,240,255,.06)}
+.tag.t-free{color:var(--green);border-color:rgba(57,255,136,.4);background:rgba(57,255,136,.06)}
+.tag.t-student{color:var(--purple);border-color:rgba(139,92,246,.5);background:rgba(139,92,246,.08)}
+.tag.t-monthly{color:var(--pink);border-color:rgba(255,46,196,.4);background:rgba(255,46,196,.06)}
+.tag.t-warn{color:#ff9d4d;border-color:rgba(255,157,77,.4)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:10px;padding-top:6px}
+.deadline{font-size:11px;color:#ff9d4d;display:flex;align-items:center;gap:5px}
+.deadline.ok{color:var(--dim)}
+.btn-go{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 14px;border-radius:11px;
+  font-size:14px;font-weight:700;color:#04060f;background:linear-gradient(90deg,var(--cyan),#4dc9ff);
+  transition:.25s;position:relative;overflow:hidden}
+.btn-go:hover{box-shadow:0 0 24px rgba(0,240,255,.55);transform:translateY(-2px)}
+.btn-go::after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transition:.5s}
+.btn-go:hover::after{left:150%}
+.btn-claim{flex:none;width:42px;height:42px;border-radius:11px;border:1px solid rgba(139,150,184,.35);
+  background:rgba(14,20,42,.6);color:var(--dim);font-size:17px;transition:.25s;display:flex;align-items:center;justify-content:center}
+.btn-claim:hover{border-color:var(--green);color:var(--green)}
+.btn-claim.done{background:rgba(57,255,136,.12);border-color:var(--green);color:var(--green);box-shadow:0 0 12px rgba(57,255,136,.3)}
+.empty{grid-column:1/-1;text-align:center;padding:70px 20px;color:var(--dim)}
+.empty .big{font-size:52px;display:block;margin-bottom:14px}
+
+/* ===== 攻略区 ===== */
+.guide{max-width:1200px;margin:60px auto 0;padding:0 26px}
+.sec-title{display:flex;align-items:center;gap:12px;font-family:var(--font-num);font-size:24px;font-weight:900;letter-spacing:1px}
+.sec-title .bar{width:5px;height:26px;border-radius:3px;background:linear-gradient(var(--cyan),var(--pink));box-shadow:0 0 12px var(--cyan)}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.guide-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px;transition:.3s}
+.guide-card:hover{border-color:rgba(255,46,196,.5);transform:translateY(-4px);box-shadow:0 8px 30px rgba(255,46,196,.12)}
+.guide-step{font-family:var(--font-num);font-size:13px;color:var(--pink);letter-spacing:2px}
+.guide-card h3{margin:10px 0 8px;font-size:17px}
+.guide-card p{font-size:13px;color:var(--dim);line-height:1.8}
+.guide-card p b{color:var(--egg);font-weight:700}
+
+/* ===== 页脚 ===== */
+footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.8);padding:34px 26px 40px}
+.foot-inner{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.foot-src{font-size:12px;color:var(--dim);line-height:2}
+.foot-src a{color:var(--cyan);border-bottom:1px dashed rgba(0,240,255,.4)}
+.foot-src a:hover{text-shadow:0 0 8px var(--cyan)}
+.foot-note{font-size:12px;color:#5a6482;line-height:1.9}
+.foot-logo{font-family:var(--font-num);font-weight:900;font-size:15px;background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===== Toast & 彩蛋 ===== */
+#toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(80px);z-index:99;
+  padding:12px 24px;border-radius:12px;background:rgba(10,14,31,.95);border:1px solid var(--cyan);
+  color:var(--txt);font-size:14px;box-shadow:0 0 24px rgba(0,240,255,.35);opacity:0;transition:.35s;pointer-events:none;display:flex;align-items:center;gap:8px}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.egg-drop{position:fixed;top:-50px;z-index:98;font-size:28px;pointer-events:none;animation:eggFall linear forwards;filter:drop-shadow(0 0 8px rgba(255,225,77,.7))}
+@keyframes eggFall{to{transform:translateY(110vh) rotate(360deg)}}
+#backTop{position:fixed;right:26px;bottom:26px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(10,14,31,.9);color:var(--cyan);font-size:18px;
+  opacity:0;pointer-events:none;transition:.3s;display:flex;align-items:center;justify-content:center}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{box-shadow:0 0 18px rgba(0,240,255,.5)}
+
+@media (max-width:640px){
+  .nav-links{display:none}
+  .hero{padding-top:44px}
+  .grid{grid-template-columns:1fr}
+  .stat{min-width:130px;padding:14px 18px}
+}
+</style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<div class="grid-floor"></div>
+<div class="scanline"></div>
+<div class="glow-orb orb1"></div><div class="glow-orb orb2"></div><div class="glow-orb orb3"></div>
+
+<!-- ===== 导航 ===== -->
+<nav>
+  <div class="logo" id="logoBtn" title="点我有惊喜">
+    <span class="logo-egg">🥚</span>
+    <span class="logo-text">AI 赛博鸡蛋篮</span>
+  </div>
+  <div class="nav-links">
+    <a href="#deals"><span>🧺 福利篮子</span></a>
+    <a href="#guide"><span>📖 薅蛋攻略</span></a>
+    <a href="#sources"><span>🔗 数据来源</span></a>
+  </div>
+  <div class="nav-badge"><span class="pulse-dot"></span><span>2026-12 已核实</span></div>
+</nav>
+
+<main>
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="hero-tag"><span>⚡</span><span>全网全平台 · AI 新用户福利聚合 · 一键直达官方</span></div>
+  <h1 class="glitch" data-text="AI 赛博鸡蛋篮">AI 赛博鸡蛋篮</h1>
+  <p class="hero-sub">
+    <span>别家发币，我们收蛋。把全网大模型平台的<b>新用户 Token</b>、<b>每日免费额度</b>、<b>永久免费模型</b>、<b>学生专属福利</b>装进一个篮子。</span><br>
+    <span>每张卡片直达官方领取页 · 领过的蛋自动标记 · 限时福利实时倒计时</span>
+  </p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num" id="statPlatforms">0</div><div class="stat-label"><span>收录平台</span></div></div>
+    <div class="stat"><div class="stat-num c" id="statTokens">0</div><div class="stat-label"><span>可薅 TOKEN（亿）</span></div></div>
+    <div class="stat"><div class="stat-num p" id="statDaily">0</div><div class="stat-label"><span>每日可领福利</span></div></div>
+    <div class="stat"><div class="stat-num" id="statClaimed">0</div><div class="stat-label"><span>我已领的蛋</span></div></div>
+  </div>
+  <div class="ticker-wrap">
+    <div class="ticker-label"><span>🔥</span><span>限时热蛋</span></div>
+    <div class="ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+  </div>
+</section>
+
+<!-- ===== 工具栏 ===== -->
+<section class="toolbar" id="deals">
+  <div class="search-row">
+    <div class="search-box">
+      <span>🔍</span>
+      <input id="searchInput" type="text" placeholder="搜索平台 / 模型 / 福利，如：百炼、GLM、学生、10亿…">
+    </div>
+    <select class="sort-sel" id="sortSel">
+      <option value="default">默认排序</option>
+      <option value="value">按福利价值</option>
+      <option value="deadline">按截止时间</option>
+    </select>
+    <button class="toggle-claimed" id="hideClaimedBtn"><span>🥚</span><span>只看未领</span></button>
+  </div>
+  <div class="chips" id="typeChips">
+    <button class="chip active" data-type="all"><span>🧺 全部</span></button>
+    <button class="chip" data-type="once"><span>🎁 新用户礼</span></button>
+    <button class="chip" data-type="daily"><span>📅 每日可领</span></button>
+    <button class="chip" data-type="free"><span>♾️ 永久免费</span></button>
+    <button class="chip" data-type="monthly"><span>🗓️ 每月发放</span></button>
+    <button class="chip" data-type="student"><span>🎓 学生专属</span></button>
+  </div>
+  <div class="chips cat" id="catChips">
+    <button class="chip active" data-cat="all"><span>全部分类</span></button>
+    <button class="chip" data-cat="cloud"><span>☁️ 大厂云平台</span></button>
+    <button class="chip" data-cat="api"><span>🧠 模型 API</span></button>
+    <button class="chip" data-cat="code"><span>💻 编程工具</span></button>
+    <button class="chip" data-cat="create"><span>🎨 创作生成</span></button>
+    <button class="chip" data-cat="office"><span>📊 办公效率</span></button>
+    <button class="chip" data-cat="global"><span>🌏 海外平台</span></button>
+  </div>
+  <div class="result-line"><span>🧺</span><span>篮子里有</span><b id="resultCount">0</b><span>颗蛋</span><span id="resultHint"></span></div>
+</section>
+
+<!-- ===== 卡片网格 ===== -->
+<section class="grid" id="cardGrid"></section>
+
+<!-- ===== 攻略 ===== -->
+<section class="guide" id="guide">
+  <div class="sec-title"><span class="bar"></span><span>薅蛋攻略 · 三步装满篮</span></div>
+  <div class="guide-grid">
+    <div class="guide-card">
+      <div class="guide-step"><span>STEP 01</span></div>
+      <h3><span>🎁 先领一次性大蛋</span></h3>
+      <p><span>优先领<b>电信星辰 10 亿</b>（12/15 截止）、<b>阿里云百炼 7000 万</b>、<b>微信小程序 10 亿</b>这类大额新人礼。多数需要实名认证，开通即自动到账，记得开「用完即停」防扣费。</span></p>
+    </div>
+    <div class="guide-card">
+      <div class="guide-step"><span>STEP 02</span></div>
+      <h3><span>📅 每天顺手签到</span></h3>
+      <p><span>火山方舟每日 <b>200 万</b>、LongCat Flash-Lite 每日 <b>5 亿</b>、魔搭 <b>200 魔粒</b>、TRAE / Qoder / MonkeyCode 每日积分——把「每日可领」筛出来，一天两分钟，长期白嫖。</span></p>
+    </div>
+    <div class="guide-card">
+      <div class="guide-step"><span>STEP 03</span></div>
+      <h3><span>🎓 学生身份加倍</span></h3>
+      <p><span>在读学生别浪费身份：阿里云 <b>300 元抵扣金</b>（每 12 个月一次）、GitHub Copilot Pro <b>学生免费</b>、Notion 教育版免费。先完成学生认证再领，额度直接翻倍。</span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer id="sources">
+  <div class="foot-inner">
+    <div class="foot-logo"><span>🥚 AI CYBER EGG BASKET</span></div>
+    <div class="foot-src">
+      <span>数据聚合与交叉核实来源：</span>
+      <a href="https://www.toukenai.com/free-tokens" target="_blank" rel="noopener"><span>投肯智能 · 免费 AI 额度聚合</span></a><span> · </span>
+      <a href="https://www.airedirector.com/deals/" target="_blank" rel="noopener"><span>LLM 模型图鉴 · AI 优惠</span></a><span> · </span>
+      <a href="https://igetoken.com/" target="_blank" rel="noopener"><span>iGetoken · 免费 Token 指南</span></a><span> · </span>
+      <a href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener"><span>阿里云官方文档</span></a>
+    </div>
+    <div class="foot-note">
+      <span>· 福利信息核实于 2026 年 11–12 月，各平台活动随时可能调整，额度、有效期与领取条件以官方页面为准。</span><br>
+      <span>· 「已领」标记仅保存在你自己的浏览器本地（localStorage），不上传任何数据。海外平台需要相应网络环境访问。</span><br>
+      <span>· 本站为福利导航页，与各厂商无隶属关系，所有「去领蛋」按钮均直达官方页面。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast"><span id="toastIcon">🥚</span><span id="toastText"></span></div>
+<button id="backTop" title="回到顶部"><span>↑</span></button>
+
+<script>
+/* ===== 福利数据（核实于 2026-11 ~ 2026-12） ===== */
+const DEALS = [
+{id:'teleai',name:'电信星辰 MaaS',comp:'中国电信 · 天翼AI',icon:'📡',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens',desc:'Xing4.1-Preview 10亿 Token 资源包（原价999元）领券 0 元开通，每账号限领一次，电脑端「开通管理」核销。',tags:['限时活动','每号一次'],deadline:'2026-12-15',url:'https://www.teleai.com.cn/',hot:true,value:999},
+{id:'wxcloud',name:'微信小程序云开发',comp:'腾讯 · 微信公众平台',icon:'💬',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens + 10万张生图',desc:'小程序账号报名领 10 亿 Token（hy4 / DeepSeek V4.1 Flash 等）+ 10 万张生图额度，无环境再送 6 个月个人版环境。',tags:['需实名','需小程序账号'],deadline:'',url:'https://mp.weixin.qq.com/',hot:true,value:900},
+{id:'longcat',name:'美团 LongCat API',comp:'美团',icon:'🐱',cat:'api',region:'cn',types:['daily','free'],amount:'每日5亿',unit:'Flash-Lite Tokens',desc:'Flash-Lite 系列每日 5 亿 Token、Chat/Thinking 系列每日 500 万，天天刷新无截止日期；LongCat-2.0 MIT 开源可商用。',tags:['每日刷新','OpenAI兼容'],deadline:'',url:'https://longcat.chat/platform/product',hot:true,value:800},
+{id:'bailian',name:'阿里云百炼',comp:'阿里云',icon:'☁️',cat:'cloud',region:'cn',types:['once'],amount:'7000万+',unit:'Tokens（每模型100万）',desc:'首次开通自动发放各模型新人额度，每模型 100 万 Token、总计超 7000 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。',tags:['需实名','限北京地域','90天有效'],deadline:'',url:'https://www.aliyun.com/product/bailian',hot:true,value:300},
+{id:'aliyunstu',name:'阿里云学生抵扣金',comp:'阿里云 · 云工开物',icon:'🎓',cat:'cloud',region:'cn',types:['student'],amount:'300元',unit:'模型抵扣金',desc:'中国高校在读学生完成学生实名认证领 300 元，可抵百炼推理/训练/部署，认证有效期内每 12 个月可领一次，每日限量。',tags:['仅在读学生','需实名','每日限量'],deadline:'',url:'https://university.aliyun.com/',hot:true,value:300},
+{id:'volc',name:'火山方舟（豆包）',comp:'字节跳动 · 火山引擎',icon:'🌋',cat:'cloud',region:'cn',types:['once','daily'],amount:'每日200万',unit:'+ 每模型50万Token',desc:'新用户实名送每模型 50 万 Token；协作奖励计划每日再送 200 万（企业 500 万），按天重置，支持豆包/DeepSeek/Kimi/GLM。',tags:['需实名','每日重置'],deadline:'',url:'https://www.volcengine.com/product/ark',hot:true,value:280},
+{id:'siliconflow',name:'硅基流动 SiliconFlow',comp:'硅基流动',icon:'⚡',cat:'api',region:'cn',types:['once','free'],amount:'2000万',unit:'Tokens（16元券）',desc:'实名认证领 16 元通用代金券（约 2000 万 Token），170+ 模型可用；9B 以下开源模型与 OCR/语音/向量/生图模型永久免费。',tags:['需实名','老用户可领','券至12/31'],deadline:'2026-12-31',url:'https://cloud.siliconflow.cn/',hot:true,value:160},
+{id:'zhipu',name:'智谱 BigModel',comp:'智谱 AI',icon:'🧠',cat:'api',region:'cn',types:['once','free'],amount:'4500万',unit:'Tokens（邀请礼包）',desc:'通过邀请链接注册实名：2000 万 GLM-4.5-Air Token 双方各得，被邀请人再额外得 2500 万新人礼包；GLM-4-Flash 永久免费。',tags:['需实名','邀请链接注册'],deadline:'',url:'https://open.bigmodel.cn/',hot:true,value:150},
+{id:'zcode',name:'智谱 ZCode',comp:'智谱 AI',icon:'⌨️',cat:'code',region:'cn',types:['daily'],amount:'每天800万',unit:'Tokens × 5天',desc:'新用户 5 天体验：GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，登录 ZCode 在模型设置开启 Start Plan 领取。',tags:['仅电脑端','产品内使用'],deadline:'',url:'https://bigmodel.cn/',hot:false,value:140},
+{id:'glmcoding',name:'GLM Coding Plan 体验卡',comp:'智谱 AI',icon:'💳',cat:'code',region:'cn',types:['once'],amount:'7天',unit:'编程套餐免费体验',desc:'从未订阅用户每人限领一次 7 天体验卡（2000 积分），可用于 ZCode / Claude Code / Codex / Cursor 等工具，领后立即生效。',tags:['每人一次','需编程套餐密钥'],deadline:'',url:'https://bigmodel.cn/glm-coding',hot:false,value:100},
+{id:'kimi',name:'Kimi 开放平台',comp:'月之暗面',icon:'🌙',cat:'api',region:'cn',types:['once','free'],amount:'15元',unit:'代金券 + 网页免费',desc:'国内手机号注册实名后送 15 元 API 代金券，自动抵扣调用消耗；Kimi 网页端 / App 免费使用，K3 权重 MIT 开源。',tags:['需实名','国内手机号'],deadline:'',url:'https://platform.moonshot.cn/',hot:false,value:80},
+{id:'deepseek',name:'DeepSeek',comp:'深度求索',icon:'🐋',cat:'api',region:'cn',types:['free'],amount:'永久免费',unit:'网页/App + API 地板价',desc:'网页与 App 完全免费；API 限时优惠输入低至 0.5 元/百万 Token、输出 2 元/百万 Token，128K 上下文，价格自动生效。',tags:['网页免费','API需充值'],deadline:'',url:'https://platform.deepseek.com/',hot:false,value:70},
+{id:'hunyuan',name:'腾讯混元',comp:'腾讯云',icon:'🐧',cat:'cloud',region:'cn',types:['once','free'],amount:'100万',unit:'Token 资源包（1年）',desc:'首次开通送 100 万 Token 通用资源包（Hunyuan-a13b / vision / translation 等共享），混元 Lite 系列永久免费，128K 上下文。',tags:['需实名','首次开通'],deadline:'',url:'https://cloud.tencent.com/product/hunyuan',hot:false,value:90},
+{id:'qianfan',name:'百度千帆',comp:'百度智能云',icon:'🐻',cat:'cloud',region:'cn',types:['once','free'],amount:'每模型100万',unit:'Tokens + 20元券',desc:'新用户实名送 20 元无门槛代金券 + 每模型 100 万 Token（ERNIE / DeepSeek 等，3 个月有效）；ERNIE-Speed 等永久免费 QPS=50。',tags:['需实名','3个月有效'],deadline:'',url:'https://qianfan.cloud.baidu.com/',hot:false,value:120},
+{id:'spark',name:'讯飞星火',comp:'科大讯飞',icon:'✨',cat:'cloud',region:'cn',types:['once','free'],amount:'200万',unit:'Tokens（企业500万）',desc:'个人实名领 200 万 Token 免费包、企业认证 500 万，有效期 1 年 QPS=2；星辰 MaaS 另有 Coding Plan 首购 3.9 元/月。',tags:['有效期1年','企业认证更多'],deadline:'',url:'https://xinghuo.xfyun.cn/',hot:false,value:60},
+{id:'xfmaas',name:'讯飞星辰 MaaS',comp:'科大讯飞',icon:'🛰️',cat:'api',region:'cn',types:['once'],amount:'3.9元',unit:'首月 Coding Plan',desc:'无忧版首购仅 3.9 元/月（后续 19 元），请求次数不限；GLM-5 / MiniMax-M2.5 / Kimi-K2.5 等部分模型限时 0 元/百万 Token。',tags:['限时折扣','双协议接入'],deadline:'',url:'https://maas.xfyun.cn/',hot:false,value:50},
+{id:'huawei',name:'华为云 AgentArts',comp:'华为云',icon:'🌸',cat:'cloud',region:'cn',types:['once'],amount:'200万',unit:'Tokens 默认额度',desc:'开通 AgentArts 默认提供 200 万 Token 免费额度，无需额外配置直接调用；用尽后需开通 MaaS 付费服务。',tags:['开通即送'],deadline:'',url:'https://www.huaweicloud.com/',hot:false,value:50},
+{id:'jdcloud',name:'京东云言犀',comp:'京东云',icon:'🐶',cat:'cloud',region:'cn',types:['once'],amount:'500万+',unit:'Tokens（每模型50万）',desc:'首次开通自动发放各模型新人额度，每模型 50 万 Token、总计超 500 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。',tags:['需实名','90天有效'],deadline:'',url:'https://www.jdcloud.com/',hot:false,value:80},
+{id:'mobileclaw',name:'移动云 MobileClaw',comp:'中国移动',icon:'📱',cat:'cloud',region:'cn',types:['daily'],amount:'每日100万',unit:'Tokens（最多55天）',desc:'移动云账号实名后，电脑客户端每日登录领 100 万 Token，活动期最多领 55 天，可用 DeepSeek V4.1 Flash / GLM-5.3-Flash。',tags:['需实名','仅电脑端'],deadline:'',url:'https://ecloud.10086.cn/',hot:false,value:90},
+{id:'modelscope',name:'魔搭社区',comp:'阿里巴巴',icon:'🔮',cat:'cloud',region:'cn',types:['daily'],amount:'每日200',unit:'魔粒（绑阿里云+50）',desc:'每日登录领 200 魔粒、绑定阿里云账号再加 50，可调 DeepSeek-V4.1-Flash 等 API-Inference 模型及图像/视频/音频生成。',tags:['需实名','绑阿里云账号'],deadline:'',url:'https://modelscope.cn/',hot:false,value:60},
+{id:'minimax',name:'MiniMax M2',comp:'MiniMax',icon:'🤖',cat:'api',region:'cn',types:['free'],amount:'永久免费',unit:'M2 API 调用',desc:'M2 模型开放平台 API 永久免费，200K 上下文，专为 Agentic Coding 优化，有并发与 RPM 限制，商用遵守服务条款。',tags:['需实名','有并发限制'],deadline:'',url:'https://platform.minimaxi.com/',hot:false,value:100},
+{id:'modelbest',name:'面壁 MiniCPM',comp:'面壁智能',icon:'🧱',cat:'api',region:'cn',types:['free'],amount:'限时免费',unit:'OCR + 视觉模型',desc:'MiniCPM-OCR-1.0 图片/PDF 解析、MiniCPM-V 4.7 两款视觉模型（256K 上下文）输入输出限时免费，登录创建 API Key 即用。',tags:['限时免费','创建Key即用'],deadline:'',url:'https://platform.modelbest.cn/',hot:false,value:60},
+{id:'qiniu',name:'七牛云 AI 推理',comp:'七牛云',icon:'🐮',cat:'cloud',region:'cn',types:['free'],amount:'免费',unit:'Nemotron 3 Ultra 550B',desc:'nvidia/nemotron-3-ultra-550b-a55b0-free 输入输出 0 元；未实名新用户可试用 24 小时，之后实名继续免费调用。',tags:['需实名','单模型免费'],deadline:'',url:'https://www.qiniu.com/',hot:false,value:70},
+{id:'biliindex',name:'B站 Index-Translate',comp:'哔哩哔哩',icon:'📺',cat:'api',region:'cn',types:['free'],amount:'免费',unit:'图文翻译 API · 无需注册',desc:'Index-Translate-35B-A3B 公网推理接口免费开放，文字+图片翻译，兼容 OpenAI 接口：index-translate.bilibili.com/v1。',tags:['无需注册','OpenAI兼容'],deadline:'',url:'https://www.bilibili.com/',hot:false,value:50},
+{id:'doubao',name:'豆包电脑版',comp:'字节跳动',icon:'🫘',cat:'office',region:'cn',types:['once'],amount:'30天',unit:'免费体验套餐',desc:'新用户下载登录豆包电脑版 / 豆包工作电脑版，弹窗领 30 天体验：工作任务、PPT、表格、文档、代码（不含 Pro 与生视频）。',tags:['仅电脑端','不含Pro模型'],deadline:'',url:'https://www.doubao.com/',hot:false,value:60},
+{id:'trae',name:'TRAE 国内版',comp:'字节跳动',icon:'🏗️',cat:'code',region:'cn',types:['once','daily'],amount:'1500',unit:'积分 + 每日签到100',desc:'新注册一次性得 1500 积分（31 天有效），每天头像菜单签到再领 100（会员 200），每月登录另送 500，内置 GLM / DeepSeek 等。',tags:['仅电脑端','产品内使用'],deadline:'',url:'https://www.trae.com.cn/',hot:true,value:110},
+{id:'qoder',name:'Qoder',comp:'阿里巴巴',icon:'🔷',cat:'code',region:'cn',types:['once','daily'],amount:'300',unit:'Credits + 两周Pro',desc:'注册首次登录客户端得 300 Credits + 两周 Pro 试用；试用期每天 10 点起可再领 100 通用 Credits，桌面/手机/IDE 通用。',tags:['试用期可领','每日10点刷新'],deadline:'',url:'https://qoder.com/',hot:true,value:120},
+{id:'lingma',name:'通义灵码',comp:'阿里云',icon:'🦄',cat:'code',region:'cn',types:['free'],amount:'永久免费',unit:'个人版全功能',desc:'个人开发者免费使用编程智能体（自主规划、工具使用），核心功能无限制；企业版免费开通、增值付费。',tags:['个人免费','IDE插件'],deadline:'',url:'https://lingma.aliyun.com/',hot:false,value:80},
+{id:'codebuddy',name:'腾讯 CodeBuddy',comp:'腾讯云',icon:'🧩',cat:'code',region:'cn',types:['free'],amount:'公测免费',unit:'AI 编程助手',desc:'公测期免费使用，内置混元代码大模型；学生/教师认证后可享教育优惠额度，需登录腾讯云账号。',tags:['公测期','教育优惠'],deadline:'',url:'https://copilot.tencent.com/',hot:false,value:70},
+{id:'monkeycode',name:'长亭 MonkeyCode',comp:'长亭科技',icon:'🐒',cat:'code',region:'cn',types:['once','daily'],amount:'5000',unit:'积分 + 每日签到100',desc:'新用户注册送 5000 初始积分；网页打开钱包每日手动签到再领 100，可用于 DeepSeek V4 Pro / GLM-5.1 等编程任务。',tags:['产品内使用','每日签到'],deadline:'',url:'https://ai.chaitin.cn/landing/monkeycode',hot:false,value:90},
+{id:'autoclaw',name:'智谱 AutoClaw',comp:'智谱 AI',icon:'🦾',cat:'code',region:'cn',types:['once'],amount:'5000',unit:'积分（约5000万Token）',desc:'国内版客户端升级至 2.2.0 并登录自动到账 5000 积分，内置 GLM-5.3 / 5.3-Flash / 5-Turbo 及 Auto 模式，自接 API 另计费。',tags:['需实名','仅电脑端'],deadline:'',url:'https://chatglm.cn/',hot:false,value:80},
+{id:'copilot',name:'GitHub Copilot',comp:'GitHub · 微软',icon:'🐙',cat:'code',region:'global',types:['free','student'],amount:'学生免费',unit:'Pro + 免费档2000次/月',desc:'Free 档每月 2000 次补全 + 有限 Chat；通过 GitHub Education 验证的学生、教师与热门开源维护者免费用 Pro（无限补全）。',tags:['学生认证','海外网络'],deadline:'',url:'https://github.com/features/copilot',hot:true,value:200},
+{id:'geminicli',name:'Gemini CLI',comp:'Google',icon:'⌨️',cat:'code',region:'global',types:['daily','free'],amount:'每日1000',unit:'次请求免费',desc:'个人 Google 账号登录即可每分钟 60 次、每天 1000 次请求免费调用 Gemini，终端里的 AI 编程代理。',tags:['Google账号','海外网络'],deadline:'',url:'https://github.com/google-gemini/gemini-cli',hot:false,value:150},
+{id:'aistudio',name:'Google AI Studio',comp:'Google',icon:'💎',cat:'api',region:'global',types:['free'],amount:'免费层',unit:'Gemini API 每日额度',desc:'Gemini 系列免费调用层，含 Pro / Flash 模型，每日请求数与 Token 限额，适合个人开发与原型验证，Key 即申即用。',tags:['海外网络','有RPM限制'],deadline:'',url:'https://aistudio.google.com/',hot:false,value:150},
+{id:'openrouter',name:'OpenRouter',comp:'OpenRouter',icon:'🔀',cat:'api',region:'global',types:['free','daily'],amount:'每日50次',unit:':free 模型免费调用',desc:'一个 Key 聚合全网模型，:free 后缀模型零价调用（ERNIE-5.5-Flash / Nemotron 等），免费档 20 次/分钟、50 次/天。',tags:['海外网络','充值10刀升至1000次/天'],deadline:'',url:'https://openrouter.ai/',hot:false,value:100},
+{id:'cloudflare',name:'Cloudflare Workers AI',comp:'Cloudflare',icon:'🌐',cat:'api',region:'global',types:['daily','free'],amount:'每日1万',unit:'Neurons（约1万次推理）',desc:'免费层每日 10000 Neurons、00:00 UTC 重置，Llama / Mistral 等开源模型全球边缘节点推理，超出按量计费。',tags:['每日重置','免费计划可用'],deadline:'',url:'https://developers.cloudflare.com/workers-ai/',hot:false,value:100},
+{id:'anthropic',name:'Anthropic API',comp:'Anthropic',icon:'🅰️',cat:'api',region:'global',types:['once'],amount:'$5',unit:'Claude 全系试用额度',desc:'新用户注册约 $5 免费试用额度（约 30 天），可调 Claude Opus / Sonnet / Haiku；创业项目另有最高 $25000 计划。',tags:['海外网络','约30天有效'],deadline:'',url:'https://console.anthropic.com/',hot:false,value:36},
+{id:'telnyx',name:'Telnyx AI',comp:'Telnyx',icon:'☎️',cat:'api',region:'global',types:['once'],amount:'$25',unit:'新用户额度（免绑卡）',desc:'邮箱注册预试用账户自动到账 $25，可抵 DeepSeek V4.1 Flash / GLM-5.3 / Kimi K3 等推理用量（约 2.7 亿 Token），用完即停。',tags:['免绑卡','海外网络'],deadline:'',url:'https://telnyx.com/',hot:false,value:180},
+{id:'elevenlabs',name:'ElevenLabs',comp:'ElevenLabs',icon:'🎙️',cat:'create',region:'global',types:['monthly','free'],amount:'每月1万',unit:'积分（语音/音效/音乐）',desc:'免费档每订阅周期 10000 积分：语音合成、转写、音效、音乐，图片每天 3 张；非商用、公开发布须署名。',tags:['免绑卡','不可商用'],deadline:'',url:'https://elevenlabs.io/',hot:false,value:70},
+{id:'fal',name:'fal · Seedance 2.5',comp:'fal.ai',icon:'🎬',cat:'create',region:'global',types:['once'],amount:'2段',unit:'免费视频（10秒/段）',desc:'注册未满 7 天的新账号登录送 2 段 Seedance 2.5 视频（480p），7 天内验证付款方式再得 3 段，限网页 Playground。',tags:['新号7天内','限网页端'],deadline:'',url:'https://fal.ai/',hot:false,value:50},
+{id:'zed',name:'Zed 编辑器',comp:'Zed Industries',icon:'⚡',cat:'code',region:'global',types:['once'],amount:'$5',unit:'14天试用模型额度',desc:'开启 Zed Pro 试用得 $5 GPT-6 Luna 用量，无需信用卡，到期自动转免费版，与 Delta 共用试用余额。',tags:['免绑卡','仅电脑端'],deadline:'',url:'https://zed.dev/',hot:false,value:36},
+{id:'livekit',name:'LiveKit Inference',comp:'LiveKit',icon:'📞',cat:'api',region:'global',types:['monthly'],amount:'每月$2.5',unit:'模型推理额度',desc:'Build 免费档每月 $2.5 推理额度（约 DeepSeek V4.1 Flash 2700 万 Token），文本/语音识别/合成/实时语音，免绑卡用完即停。',tags:['免绑卡','需开发接入'],deadline:'',url:'https://livekit.io/',hot:false,value:18},
+{id:'jimeng',name:'即梦 AI',comp:'字节跳动',icon:'🎨',cat:'create',region:'cn',types:['daily'],amount:'每日积分',unit:'图片/视频生成',desc:'注册用户每日登录领免费积分，文生图、图生视频、视频生成都能用，当日未用完不累积。',tags:['每日登录','当日有效'],deadline:'',url:'https://jimeng.jianying.com/',hot:false,value:60},
+{id:'kling',name:'可灵 AI',comp:'快手',icon:'🎥',cat:'create',region:'cn',types:['daily'],amount:'每日额度',unit:'视频/图片生成',desc:'注册用户每日免费视频与图片生成额度，登录自动刷新；高峰期可能排队，长视频与高级功能需积分或会员。',tags:['每日刷新','高峰排队'],deadline:'',url:'https://klingai.com/',hot:false,value:60},
+{id:'haimian',name:'海绵音乐',comp:'字节跳动',icon:'🎵',cat:'create',region:'cn',types:['daily'],amount:'每日100',unit:'积分（分享再+50）',desc:'App 与网页每日登录各领 100 积分（余额互通），写歌扣 10 积分/两首；每次有效分享送 50，每天最多 5 次。',tags:['登录自动发','分享加成'],deadline:'',url:'https://www.haimian.com/',hot:false,value:50},
+{id:'liblib',name:'LiblibAI',comp:'LiblibAI',icon:'🖼️',cat:'create',region:'cn',types:['daily'],amount:'每日积分',unit:'图片/视频生成',desc:'注册用户每日免费积分，文生图、图生视频等创作模式，登录即领，当日未用完不累积。',tags:['每日登录','当日有效'],deadline:'',url:'https://www.liblib.art/',hot:false,value:50},
+{id:'hunyuan3d',name:'腾讯混元生 3D',comp:'腾讯云',icon:'🧊',cat:'create',region:'cn',types:['once'],amount:'100',unit:'积分（3D生成）',desc:'首次开通实名后在模型广场新人入口领 100 积分，可用 Hy3D 3.6/3.1/3.0、纹理、绑骨、UV 等 3D 生成全家桶，活动至 12/31。',tags:['需实名','限新用户'],deadline:'2026-12-31',url:'https://3d.hunyuan.tencent.com/',hot:false,value:60},
+{id:'wps',name:'WPS AI',comp:'金山办公',icon:'📝',cat:'office',region:'cn',types:['free'],amount:'基础免费',unit:'文档 AI 体验',desc:'文档智能排版、内容生成辅助、翻译等核心 AI 功能免费体验，WPS 客户端内直接用；深度功能需超级会员。',tags:['客户端内使用','次数限制'],deadline:'',url:'https://ai.wps.cn/',hot:false,value:30},
+{id:'notion',name:'Notion AI',comp:'Notion',icon:'📓',cat:'office',region:'global',types:['student','free'],amount:'学生免费',unit:'教育版 Plus',desc:'免费档有限 AI 试用；通过教育验证的学生与教师免费获得含 AI 的 Plus 教育版，笔记 + AI 一步到位。',tags:['学生认证','海外网络'],deadline:'',url:'https://www.notion.com/product/ai',hot:false,value:80},
+{id:'tongyi',name:'千问办公',comp:'阿里巴巴',icon:'🗂️',cat:'office',region:'cn',types:['once','free'],amount:'30天',unit:'基础版 + 500积分',desc:'首次激活桌面端并完成新手任务送 30 天个人基础版（500 积分，纯文本任务活动期不限量）；MiniMax M3.1 Flash 文本推理限免。',tags:['仅电脑端','首次激活'],deadline:'',url:'https://www.tongyi.com/',hot:false,value:60}
+];
+
+/* ===== 状态 ===== */
+const store = {
+  get claimed(){ try{return JSON.parse(localStorage.getItem('egg_claimed')||'[]')}catch(e){return []} },
+  set claimed(v){ localStorage.setItem('egg_claimed', JSON.stringify(v)) }
+};
+let state = {type:'all', cat:'all', q:'', sort:'default', hideClaimed:false};
+const TYPE_LABEL = {once:'🎁 新用户礼', daily:'📅 每日可领', free:'♾️ 永久免费', monthly:'🗓️ 每月发放', student:'🎓 学生专属'};
+const TYPE_CLASS = {once:'t-once', daily:'t-daily', free:'t-free', monthly:'t-monthly', student:'t-student'};
+
+/* ===== 工具 ===== */
+function $(s){return document.querySelector(s)}
+function daysLeft(dl){
+  if(!dl) return null;
+  const diff = Math.ceil((new Date(dl+'T23:59:59+08:00') - Date.now())/86400000);
+  return diff;
+}
+function toast(msg, icon){
+  $('#toastText').textContent = msg;
+  $('#toastIcon').textContent = icon||'🥚';
+  const t = $('#toast');
+  t.classList.add('show');
+  clearTimeout(t._timer);
+  t._timer = setTimeout(()=>t.classList.remove('show'), 2200);
+}
+
+/* ===== 渲染 ===== */
+function filtered(){
+  const claimed = store.claimed;
+  let list = DEALS.filter(d=>{
+    if(state.type!=='all' && !d.types.includes(state.type)) return false;
+    if(state.cat!=='all'){
+      if(state.cat==='global'){ if(d.region!=='global') return false; }
+      else if(d.cat!==state.cat) return false;
+    }
+    if(state.hideClaimed && claimed.includes(d.id)) return false;
+    if(state.q){
+      const hay = (d.name+d.comp+d.desc+d.amount+d.unit+d.tags.join('')).toLowerCase();
+      if(!hay.includes(state.q.toLowerCase())) return false;
+    }
+    return true;
+  });
+  if(state.sort==='value') list = list.slice().sort((a,b)=>b.value-a.value);
+  if(state.sort==='deadline') list = list.slice().sort((a,b)=>{
+    const da = a.deadline?daysLeft(a.deadline):9999, db = b.deadline?daysLeft(b.deadline):9999;
+    return da-db;
+  });
+  return list;
+}
+
+function render(){
+  const grid = $('#cardGrid');
+  const claimed = store.claimed;
+  const list = filtered();
+  $('#resultCount').textContent = list.length;
+  $('#resultHint').textContent = state.hideClaimed ? '（已隐藏领过的蛋）' : '';
+  if(!list.length){
+    grid.innerHTML = '<div class="empty"><span class="big">🧺</span><span>篮子空空如也，换个筛选条件再捞一把</span></div>';
+    return;
+  }
+  grid.innerHTML = list.map(d=>{
+    const isClaimed = claimed.includes(d.id);
+    const dl = daysLeft(d.deadline);
+    let dlHtml = '';
+    if(dl!==null){
+      dlHtml = dl>=0
+        ? '<span class="deadline">⏳<span>仅剩 '+dl+' 天</span></span>'
+        : '<span class="deadline ok"><span>活动已截止</span></span>';
+    }
+    const typeTags = d.types.map(t=>'<span class="tag '+TYPE_CLASS[t]+'"><span>'+TYPE_LABEL[t]+'</span></span>').join('');
+    const warnTags = d.tags.map(t=>'<span class="tag'+(/限时|截止|仅|截止/.test(t)?' t-warn':'')+'"><span>'+t+'</span></span>').join('');
+    return '<article class="card'+(isClaimed?' claimed':'')+'" data-id="'+d.id+'">'
+      +'<div class="card-head">'
+      +'<div class="card-icon"><span>'+d.icon+'</span></div>'
+      +'<div class="card-title"><div class="card-name"><span class="nm">'+d.name+'</span>'+(d.hot?'<span class="hot-badge">HOT</span>':'')+'</div><span class="card-comp">'+d.comp+'</span></div>'
+      +'<span class="region-flag"><span>'+(d.region==='cn'?'🇨🇳 国内':'🌏 海外')+'</span></span>'
+      +'</div>'
+      +'<div class="card-amount"><span>'+d.amount+'</span> <small>'+d.unit+'</small></div>'
+      +'<p class="card-desc"><span>'+d.desc+'</span></p>'
+      +'<div class="card-tags">'+typeTags+warnTags+'</div>'
+      +'<div class="card-foot">'+dlHtml
+      +'<a class="btn-go" href="'+d.url+'" target="_blank" rel="noopener"><span>🥚</span><span>去领蛋</span><span>→</span></a>'
+      +'<button class="btn-claim'+(isClaimed?' done':'')+'" data-claim="'+d.id+'" title="'+(isClaimed?'取消已领标记':'标记已领')+'"><span>'+(isClaimed?'✓':'🥚')+'</span></button>'
+      +'</div></article>';
+  }).join('');
+  observeCards();
+  updateClaimedStat();
+}
+
+/* ===== 卡片入场动画 ===== */
+let io;
+function observeCards(){
+  if(io) io.disconnect();
+  io = new IntersectionObserver(entries=>{
+    entries.forEach((e)=>{
+      if(e.isIntersecting){
+        const el = e.target;
+        setTimeout(()=>el.classList.add('show'), (Array.prototype.indexOf.call(el.parentNode.children, el)%9)*60);
+        io.unobserve(el);
+      }
+    });
+  },{threshold:.08});
+  document.querySelectorAll('.card').forEach(c=>io.observe(c));
+}
+
+/* ===== 已领交互 ===== */
+$('#cardGrid').addEventListener('click', e=>{
+  const btn = e.target.closest('[data-claim]');
+  if(!btn) return;
+  const id = btn.dataset.claim;
+  let claimed = store.claimed;
+  const deal = DEALS.find(d=>d.id===id);
+  if(claimed.includes(id)){
+    claimed = claimed.filter(x=>x!==id);
+    toast('已放回篮子：'+deal.name, '🧺');
+  }else{
+    claimed.push(id);
+    toast('领蛋成功！已标记 '+deal.name, '✅');
+    miniEggRain(6);
+  }
+  store.claimed = claimed;
+  render();
+});
+function updateClaimedStat(){
+  animateNum($('#statClaimed'), store.claimed.length, 600);
+}
+
+/* ===== 筛选交互 ===== */
+$('#typeChips').addEventListener('click', e=>{
+  const chip = e.target.closest('.chip'); if(!chip) return;
+  document.querySelectorAll('#typeChips .chip').forEach(c=>c.classList.remove('active'));
+  chip.classList.add('active');
+  state.type = chip.dataset.type;
+  render();
+});
+$('#catChips').addEventListener('click', e=>{
+  const chip = e.target.closest('.chip'); if(!chip) return;
+  document.querySelectorAll('#catChips .chip').forEach(c=>c.classList.remove('active'));
+  chip.classList.add('active');
+  state.cat = chip.dataset.cat;
+  render();
+});
+let searchTimer;
+$('#searchInput').addEventListener('input', e=>{
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{ state.q = e.target.value.trim(); render(); }, 200);
+});
+$('#sortSel').addEventListener('change', e=>{ state.sort = e.target.value; render(); });
+$('#hideClaimedBtn').addEventListener('click', function(){
+  state.hideClaimed = !state.hideClaimed;
+  this.classList.toggle('on', state.hideClaimed);
+  render();
+});
+
+/* ===== 数字滚动 ===== */
+function animateNum(el, target, dur, suffix){
+  const start = performance.now();
+  const from = 0;
+  function tick(now){
+    const p = Math.min((now-start)/dur, 1);
+    const eased = 1-Math.pow(1-p,3);
+    el.textContent = Math.round(from+(target-from)*eased) + (suffix||'');
+    if(p<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ===== 跑马灯 ===== */
+function buildTicker(){
+  const hot = DEALS.filter(d=>d.hot || d.deadline);
+  const items = hot.map(d=>{
+    const dl = daysLeft(d.deadline);
+    const tail = (d.deadline && dl>=0) ? '（⏳剩'+dl+'天）' : '';
+    return '<span><b>'+d.name+'</b> '+d.amount+' '+d.unit+tail+'</span>';
+  }).join('');
+  $('#tickerTrack').innerHTML = items + items;
+}
+
+/* ===== 背景粒子 ===== */
+const canvas = $('#bgCanvas'), ctx = canvas.getContext('2d');
+let particles = [];
+function resizeCanvas(){
+  canvas.width = innerWidth; canvas.height = innerHeight;
+}
+resizeCanvas();
+addEventListener('resize', resizeCanvas);
+const COLORS = ['0,240,255','255,46,196','255,225,77','139,92,246'];
+for(let i=0;i<70;i++){
+  particles.push({
+    x:Math.random()*innerWidth, y:Math.random()*innerHeight,
+    r:Math.random()*1.8+.4,
+    vx:(Math.random()-.5)*.3, vy:(Math.random()-.5)*.3,
+    c:COLORS[Math.floor(Math.random()*COLORS.length)],
+    a:Math.random()*.5+.15
+  });
+}
+function drawParticles(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach(p=>{
+    p.x+=p.vx; p.y+=p.vy;
+    if(p.x<0)p.x=canvas.width; if(p.x>canvas.width)p.x=0;
+    if(p.y<0)p.y=canvas.height; if(p.y>canvas.height)p.y=0;
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fillStyle='rgba('+p.c+','+p.a+')';
+    ctx.shadowColor='rgba('+p.c+',.8)';
+    ctx.shadowBlur=6;
+    ctx.fill();
+    ctx.shadowBlur=0;
+  });
+  requestAnimationFrame(drawParticles);
+}
+drawParticles();
+
+/* ===== 鸡蛋雨彩蛋 ===== */
+function miniEggRain(n){
+  for(let i=0;i<n;i++){
+    setTimeout(()=>{
+      const egg = document.createElement('div');
+      egg.className='egg-drop';
+      egg.textContent=['🥚','🪺','🐣','✨'][Math.floor(Math.random()*4)];
+      egg.style.left = Math.random()*96+'vw';
+      egg.style.animationDuration = (Math.random()*2+2)+'s';
+      egg.style.fontSize = (Math.random()*18+20)+'px';
+      document.body.appendChild(egg);
+      setTimeout(()=>egg.remove(), 4500);
+    }, i*120);
+  }
+}
+$('#logoBtn').addEventListener('click', ()=>{
+  miniEggRain(24);
+  toast('彩蛋触发！愿你篮篮有蛋，日日免费 🐣', '🎉');
+});
+
+/* ===== 回到顶部 ===== */
+const backTop = $('#backTop');
+addEventListener('scroll', ()=>{
+  backTop.classList.toggle('show', scrollY>600);
+});
+backTop.addEventListener('click', ()=>scrollTo({top:0, behavior:'smooth'}));
+
+/* ===== 初始化 ===== */
+buildTicker();
+render();
+animateNum($('#statPlatforms'), DEALS.length, 1200);
+animateNum($('#statTokens'), 35, 1600, '+');
+animateNum($('#statDaily'), DEALS.filter(d=>d.types.includes('daily')).length, 1400);
+</script>
+</body>
+</html>
