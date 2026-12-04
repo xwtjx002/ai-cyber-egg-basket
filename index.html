@@ -248,8 +248,9 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
   <div class="hero-stats">
     <div class="stat"><div class="stat-num" id="statPlatforms">0</div><div class="stat-label"><span>收录平台</span></div></div>
     <div class="stat"><div class="stat-num c" id="statTokens">0</div><div class="stat-label"><span>可薅 TOKEN（亿）</span></div></div>
-    <div class="stat"><div class="stat-num p" id="statDaily">0</div><div class="stat-label"><span>每日可领福利</span></div></div>
-    <div class="stat"><div class="stat-num" id="statClaimed">0</div><div class="stat-label"><span>我已领的蛋</span></div></div>
+    <div class="stat"><div class="stat-num p" id="statDailyLeft">0</div><div class="stat-label"><span>每日未领（¥/天）</span></div></div>
+    <div class="stat"><div class="stat-num" id="statTotalLeft">0</div><div class="stat-label"><span>总计未领（¥）</span></div></div>
+    <div class="stat"><div class="stat-num c" id="statClaimedVal">0</div><div class="stat-label"><span>已领价值（¥）</span></div></div>
   </div>
   <div class="ticker-wrap">
     <div class="ticker-label"><span>🔥</span><span>限时热蛋</span></div>
@@ -336,6 +337,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
       <a href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener"><span>阿里云官方文档</span></a>
     </div>
     <div class="foot-note">
+      <span>· 金额为估算：有官方定价的按官方价（如超算 10 亿 Token 原价 999 元），其余 Token 按 ¥1/百万保守参考价、积分按平台费率折算（智谱/码道等 ¥0.01/积分、Qoder ¥0.03/Credit、秒悟 ¥0.0004/积分），美元按 7.2 汇率；每日类按 30 天计入总计，永久免费不限量类不计金额。每日福利的「已领」标记按天自动重置。</span><br>
       <span>· 数据每日 07:00（北京时间）由 GitHub Actions 自动抓取聚合源更新，近 7 天新收录的福利标 NEW；「最近上新」一键只看新蛋。</span><br>
       <span>· 福利信息核实于 2026 年 11–12 月，各平台活动随时可能调整，额度、有效期与领取条件以官方页面为准。</span><br>
       <span>· 「已领」标记仅保存在你自己的浏览器本地（localStorage），不上传任何数据。海外平台需要相应网络环境访问。</span><br>
@@ -350,70 +352,79 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
 <script>
 /* ===== 福利数据（核实于 2026-11 ~ 2026-12） ===== */
 let DEALS = [
-{id:'scnet',name:'国家超算互联网 MaaS',comp:'国家超算互联网 · 科技部指导',icon:'🧮',cat:'cloud',region:'cn',types:['deal','once'],amount:'0.1元',unit:'5000万 Tokens',desc:'新用户首单 0.1 元抢 DeepSeek-V4.1-Flash-1017 或 GLM-5.3-Flash 5000 万 Token 量包（原价 20.5 / 17 元），Qwen3.8-Flash 1000 万同样 0.1 元；注册再免费领 1000 万 GLM-5.3-Flash（30 天有效）。每天 10 点开售，当天抢完等次日。',tags:['官方延期至12/15','每日10点开售','新用户专享'],deadline:'2026-12-15',url:'https://www.scnet.cn/ui/mall/mobile',hot:true,value:200},
-{id:'volccoding',name:'火山方舟 Coding Plan',comp:'字节跳动 · 火山引擎',icon:'🌋',cat:'code',region:'cn',types:['deal'],amount:'9.9元',unit:'首两月 Lite（Pro 49.9）',desc:'Coding Plan 首两月 2.5 折：Lite ¥9.9/月、Pro ¥49.9/月，续费 ¥40/¥200；GLM / DeepSeek / Kimi / 豆包多模型自由切换，用量数倍于 Claude Pro。另有 GLM-5.4 限时 8 折（至 12/7）、DeepSeek-V4.1-Flash 3 折抵扣。',tags:['首两月2.5折','以活动页为准'],deadline:'',url:'https://www.volcengine.com/activity/new',hot:true,value:150},
-{id:'bailiancoding',name:'阿里云百炼 Coding Plan',comp:'阿里云',icon:'☁️',cat:'code',region:'cn',types:['deal'],amount:'7.9元',unit:'首月（2折限量）',desc:'Coding Plan 首月 2 折 ¥7.9（Pro 档限量，90000 次/月），Qwen3.8-Max / Flash + GLM / DeepSeek / Kimi 等 14 款模型；Token Plan 早鸟 ¥39/月起。',tags:['首月2折','限量抢购'],deadline:'',url:'https://www.aliyun.com/product/bailian',hot:true,value:120},
-{id:'volcnew',name:'火山新人秒杀',comp:'字节跳动 · 火山引擎',icon:'🎯',cat:'cloud',region:'cn',types:['deal','once'],amount:'19元',unit:'豆包2.1 约440万Tokens',desc:'新客首单 5 折秒杀：豆包大模型 2.1 约 440 万 Tokens 仅 ¥19（刊例价 ¥38），有效期 1 个月，新客专享仅一次购买机会；活动页另有多款新客 5 折套餐。',tags:['新客专享','仅一次','5折秒杀'],deadline:'',url:'https://www.volcengine.com/activity/new',hot:false,value:38},
-{id:'qianfancoding',name:'百度千帆 Coding Plan',comp:'百度智能云',icon:'🐻',cat:'code',region:'cn',types:['deal'],amount:'4.9元',unit:'/月 Mini（限时5折）',desc:'Mini 档限时 5 折 ¥4.9/月（1400 积分），Lite / Standard / Pro / Max 多档积分制；DeepSeek / GLM 等模型，积分抵扣区分模型与时段折扣，支持灵活迁移。',tags:['限时5折','积分制'],deadline:'',url:'https://qianfan.cloud.baidu.com/',hot:false,value:60},
-{id:'ctyun',name:'天翼云 Token Plan',comp:'中国电信 · 天翼云',icon:'📶',cat:'cloud',region:'cn',types:['deal','once'],amount:'9.9元',unit:'/月起 + 星辰50万免费',desc:'Token Plan 轻享版 9.9 元/月起，国企合规；星辰 50 万 Tokens 免费领取，多款 Token 套餐限时特惠，可兑 MiniMax / Kimi 等模型用量。',tags:['国企合规','多套餐特惠'],deadline:'',url:'https://www.ctyun.cn/act/AI/zhuanxiang',hot:false,value:50},
-{id:'glmannual',name:'智谱 GLM Coding 包年',comp:'智谱 AI',icon:'🧠',cat:'code',region:'cn',types:['deal'],amount:'7折',unit:'连续包年（Lite 折合¥66/月）',desc:'GLM Coding Plan 连续包季 8 折、包年 7 折已转常驻优惠：Lite 划线价 ¥118/月，包年折合约 ¥66/月；GLM-5.3 / 5.2 等模型，积分制用量透明。',tags:['常驻优惠','连续包年'],deadline:'',url:'https://bigmodel.cn/glm-coding',hot:false,value:80},
-{id:'teleai',name:'电信星辰 MaaS',comp:'中国电信 · 天翼AI',icon:'📡',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens',desc:'Xing4.1-Preview 10亿 Token 资源包（原价999元）领券 0 元开通，每账号限领一次，电脑端「开通管理」核销。',tags:['限时活动','每号一次'],deadline:'2026-12-15',url:'https://www.teleai.com.cn/',hot:true,value:999},
-{id:'wxcloud',name:'微信小程序云开发',comp:'腾讯 · 微信公众平台',icon:'💬',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens + 10万张生图',desc:'小程序账号报名领 10 亿 Token（hy4 / DeepSeek V4.1 Flash 等）+ 10 万张生图额度，无环境再送 6 个月个人版环境。',tags:['需实名','需小程序账号'],deadline:'',url:'https://mp.weixin.qq.com/',hot:true,value:900},
-{id:'longcat',name:'美团 LongCat API',comp:'美团',icon:'🐱',cat:'api',region:'cn',types:['daily','free'],amount:'每日5亿',unit:'Flash-Lite Tokens',desc:'Flash-Lite 系列每日 5 亿 Token、Chat/Thinking 系列每日 500 万，天天刷新无截止日期；LongCat-2.0 MIT 开源可商用。',tags:['每日刷新','OpenAI兼容'],deadline:'',url:'https://longcat.chat/platform/product',hot:true,value:800},
-{id:'bailian',name:'阿里云百炼',comp:'阿里云',icon:'☁️',cat:'cloud',region:'cn',types:['once'],amount:'7000万+',unit:'Tokens（每模型100万）',desc:'首次开通自动发放各模型新人额度，每模型 100 万 Token、总计超 7000 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。',tags:['需实名','限北京地域','90天有效'],deadline:'',url:'https://www.aliyun.com/product/bailian',hot:true,value:300},
-{id:'aliyunstu',name:'阿里云学生抵扣金',comp:'阿里云 · 云工开物',icon:'🎓',cat:'cloud',region:'cn',types:['student'],amount:'300元',unit:'模型抵扣金',desc:'中国高校在读学生完成学生实名认证领 300 元，可抵百炼推理/训练/部署，认证有效期内每 12 个月可领一次，每日限量。',tags:['仅在读学生','需实名','每日限量'],deadline:'',url:'https://university.aliyun.com/',hot:true,value:300},
-{id:'volc',name:'火山方舟（豆包）',comp:'字节跳动 · 火山引擎',icon:'🌋',cat:'cloud',region:'cn',types:['once','daily'],amount:'每日200万',unit:'+ 每模型50万Token',desc:'新用户实名送每模型 50 万 Token；协作奖励计划每日再送 200 万（企业 500 万），按天重置，支持豆包/DeepSeek/Kimi/GLM。',tags:['需实名','每日重置'],deadline:'',url:'https://www.volcengine.com/product/ark',hot:true,value:280},
-{id:'siliconflow',name:'硅基流动 SiliconFlow',comp:'硅基流动',icon:'⚡',cat:'api',region:'cn',types:['once','free'],amount:'2000万',unit:'Tokens（16元券）',desc:'实名认证领 16 元通用代金券（约 2000 万 Token），170+ 模型可用；9B 以下开源模型与 OCR/语音/向量/生图模型永久免费。',tags:['需实名','老用户可领','券至12/31'],deadline:'2026-12-31',url:'https://cloud.siliconflow.cn/',hot:true,value:160},
-{id:'zhipu',name:'智谱 BigModel',comp:'智谱 AI',icon:'🧠',cat:'api',region:'cn',types:['once','free'],amount:'4500万',unit:'Tokens（邀请礼包）',desc:'通过邀请链接注册实名：2000 万 GLM-4.5-Air Token 双方各得，被邀请人再额外得 2500 万新人礼包；GLM-4-Flash 永久免费。',tags:['需实名','邀请链接注册'],deadline:'',url:'https://open.bigmodel.cn/',hot:true,value:150},
-{id:'zcode',name:'智谱 ZCode',comp:'智谱 AI',icon:'⌨️',cat:'code',region:'cn',types:['daily'],amount:'每天800万',unit:'Tokens × 5天',desc:'新用户 5 天体验：GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，登录 ZCode 在模型设置开启 Start Plan 领取。',tags:['仅电脑端','产品内使用'],deadline:'',url:'https://bigmodel.cn/',hot:false,value:140},
-{id:'glmcoding',name:'GLM Coding Plan 体验卡',comp:'智谱 AI',icon:'💳',cat:'code',region:'cn',types:['once'],amount:'7天',unit:'编程套餐免费体验',desc:'从未订阅用户每人限领一次 7 天体验卡（2000 积分），可用于 ZCode / Claude Code / Codex / Cursor 等工具，领后立即生效。',tags:['每人一次','需编程套餐密钥'],deadline:'',url:'https://bigmodel.cn/glm-coding',hot:false,value:100},
-{id:'kimi',name:'Kimi 开放平台',comp:'月之暗面',icon:'🌙',cat:'api',region:'cn',types:['once','free'],amount:'15元',unit:'代金券 + 网页免费',desc:'国内手机号注册实名后送 15 元 API 代金券，自动抵扣调用消耗；Kimi 网页端 / App 免费使用，K3 权重 MIT 开源。',tags:['需实名','国内手机号'],deadline:'',url:'https://platform.moonshot.cn/',hot:false,value:80},
-{id:'deepseek',name:'DeepSeek',comp:'深度求索',icon:'🐋',cat:'api',region:'cn',types:['free'],amount:'永久免费',unit:'网页/App + API 地板价',desc:'网页与 App 完全免费；API 限时优惠输入低至 0.5 元/百万 Token、输出 2 元/百万 Token，128K 上下文，价格自动生效。',tags:['网页免费','API需充值'],deadline:'',url:'https://platform.deepseek.com/',hot:false,value:70},
-{id:'hunyuan',name:'腾讯混元',comp:'腾讯云',icon:'🐧',cat:'cloud',region:'cn',types:['once','free'],amount:'100万',unit:'Token 资源包（1年）',desc:'首次开通送 100 万 Token 通用资源包（Hunyuan-a13b / vision / translation 等共享），混元 Lite 系列永久免费，128K 上下文。',tags:['需实名','首次开通'],deadline:'',url:'https://cloud.tencent.com/product/hunyuan',hot:false,value:90},
-{id:'qianfan',name:'百度千帆',comp:'百度智能云',icon:'🐻',cat:'cloud',region:'cn',types:['once','free'],amount:'每模型100万',unit:'Tokens + 20元券',desc:'新用户实名送 20 元无门槛代金券 + 每模型 100 万 Token（ERNIE / DeepSeek 等，3 个月有效）；ERNIE-Speed 等永久免费 QPS=50。',tags:['需实名','3个月有效'],deadline:'',url:'https://qianfan.cloud.baidu.com/',hot:false,value:120},
-{id:'spark',name:'讯飞星火',comp:'科大讯飞',icon:'✨',cat:'cloud',region:'cn',types:['once','free'],amount:'200万',unit:'Tokens（企业500万）',desc:'个人实名领 200 万 Token 免费包、企业认证 500 万，有效期 1 年 QPS=2；星辰 MaaS 另有 Coding Plan 首购 3.9 元/月。',tags:['有效期1年','企业认证更多'],deadline:'',url:'https://xinghuo.xfyun.cn/',hot:false,value:60},
-{id:'xfmaas',name:'讯飞星辰 MaaS',comp:'科大讯飞',icon:'🛰️',cat:'api',region:'cn',types:['once','deal'],amount:'3.9元',unit:'首月 Coding Plan',desc:'无忧版首购仅 3.9 元/月（后续 19 元），请求次数不限；GLM-5 / MiniMax-M2.5 / Kimi-K2.5 等部分模型限时 0 元/百万 Token。',tags:['限时折扣','双协议接入'],deadline:'',url:'https://maas.xfyun.cn/',hot:false,value:50},
-{id:'huawei',name:'华为云 AgentArts',comp:'华为云',icon:'🌸',cat:'cloud',region:'cn',types:['once'],amount:'200万',unit:'Tokens 默认额度',desc:'开通 AgentArts 默认提供 200 万 Token 免费额度，无需额外配置直接调用；用尽后需开通 MaaS 付费服务。',tags:['开通即送'],deadline:'',url:'https://www.huaweicloud.com/',hot:false,value:50},
-{id:'jdcloud',name:'京东云言犀',comp:'京东云',icon:'🐶',cat:'cloud',region:'cn',types:['once'],amount:'500万+',unit:'Tokens（每模型50万）',desc:'首次开通自动发放各模型新人额度，每模型 50 万 Token、总计超 500 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。',tags:['需实名','90天有效'],deadline:'',url:'https://www.jdcloud.com/',hot:false,value:80},
-{id:'mobileclaw',name:'移动云 MobileClaw',comp:'中国移动',icon:'📱',cat:'cloud',region:'cn',types:['daily'],amount:'每日100万',unit:'Tokens（最多55天）',desc:'移动云账号实名后，电脑客户端每日登录领 100 万 Token，活动期最多领 55 天，可用 DeepSeek V4.1 Flash / GLM-5.3-Flash。',tags:['需实名','仅电脑端'],deadline:'',url:'https://ecloud.10086.cn/',hot:false,value:90},
-{id:'modelscope',name:'魔搭社区',comp:'阿里巴巴',icon:'🔮',cat:'cloud',region:'cn',types:['daily'],amount:'每日200',unit:'魔粒（绑阿里云+50）',desc:'每日登录领 200 魔粒、绑定阿里云账号再加 50，可调 DeepSeek-V4.1-Flash 等 API-Inference 模型及图像/视频/音频生成。',tags:['需实名','绑阿里云账号'],deadline:'',url:'https://modelscope.cn/',hot:false,value:60},
-{id:'minimax',name:'MiniMax M2',comp:'MiniMax',icon:'🤖',cat:'api',region:'cn',types:['free'],amount:'永久免费',unit:'M2 API 调用',desc:'M2 模型开放平台 API 永久免费，200K 上下文，专为 Agentic Coding 优化，有并发与 RPM 限制，商用遵守服务条款。',tags:['需实名','有并发限制'],deadline:'',url:'https://platform.minimaxi.com/',hot:false,value:100},
-{id:'modelbest',name:'面壁 MiniCPM',comp:'面壁智能',icon:'🧱',cat:'api',region:'cn',types:['free'],amount:'限时免费',unit:'OCR + 视觉模型',desc:'MiniCPM-OCR-1.0 图片/PDF 解析、MiniCPM-V 4.7 两款视觉模型（256K 上下文）输入输出限时免费，登录创建 API Key 即用。',tags:['限时免费','创建Key即用'],deadline:'',url:'https://platform.modelbest.cn/',hot:false,value:60},
-{id:'qiniu',name:'七牛云 AI 推理',comp:'七牛云',icon:'🐮',cat:'cloud',region:'cn',types:['free'],amount:'免费',unit:'Nemotron 3 Ultra 550B',desc:'nvidia/nemotron-3-ultra-550b-a55b0-free 输入输出 0 元；未实名新用户可试用 24 小时，之后实名继续免费调用。',tags:['需实名','单模型免费'],deadline:'',url:'https://www.qiniu.com/',hot:false,value:70},
-{id:'biliindex',name:'B站 Index-Translate',comp:'哔哩哔哩',icon:'📺',cat:'api',region:'cn',types:['free'],amount:'免费',unit:'图文翻译 API · 无需注册',desc:'Index-Translate-35B-A3B 公网推理接口免费开放，文字+图片翻译，兼容 OpenAI 接口：index-translate.bilibili.com/v1。',tags:['无需注册','OpenAI兼容'],deadline:'',url:'https://www.bilibili.com/',hot:false,value:50},
-{id:'doubao',name:'豆包电脑版',comp:'字节跳动',icon:'🫘',cat:'office',region:'cn',types:['once'],amount:'30天',unit:'免费体验套餐',desc:'新用户下载登录豆包电脑版 / 豆包工作电脑版，弹窗领 30 天体验：工作任务、PPT、表格、文档、代码（不含 Pro 与生视频）。',tags:['仅电脑端','不含Pro模型'],deadline:'',url:'https://www.doubao.com/',hot:false,value:60},
-{id:'trae',name:'TRAE 国内版',comp:'字节跳动',icon:'🏗️',cat:'code',region:'cn',types:['once','daily'],amount:'1500',unit:'积分 + 每日签到100',desc:'新注册一次性得 1500 积分（31 天有效），每天头像菜单签到再领 100（会员 200），每月登录另送 500，内置 GLM / DeepSeek 等。',tags:['仅电脑端','产品内使用'],deadline:'',url:'https://www.trae.com.cn/',hot:true,value:110},
-{id:'qoder',name:'Qoder',comp:'阿里巴巴',icon:'🔷',cat:'code',region:'cn',types:['once','daily'],amount:'300',unit:'Credits + 两周Pro',desc:'注册首次登录客户端得 300 Credits + 两周 Pro 试用；试用期每天 10 点起可再领 100 通用 Credits，桌面/手机/IDE 通用。',tags:['试用期可领','每日10点刷新'],deadline:'',url:'https://qoder.com/',hot:true,value:120},
-{id:'lingma',name:'通义灵码',comp:'阿里云',icon:'🦄',cat:'code',region:'cn',types:['free'],amount:'永久免费',unit:'个人版全功能',desc:'个人开发者免费使用编程智能体（自主规划、工具使用），核心功能无限制；企业版免费开通、增值付费。',tags:['个人免费','IDE插件'],deadline:'',url:'https://lingma.aliyun.com/',hot:false,value:80},
-{id:'codebuddy',name:'腾讯 CodeBuddy',comp:'腾讯云',icon:'🧩',cat:'code',region:'cn',types:['free'],amount:'公测免费',unit:'AI 编程助手',desc:'公测期免费使用，内置混元代码大模型；学生/教师认证后可享教育优惠额度，需登录腾讯云账号。',tags:['公测期','教育优惠'],deadline:'',url:'https://copilot.tencent.com/',hot:false,value:70},
-{id:'monkeycode',name:'长亭 MonkeyCode',comp:'长亭科技',icon:'🐒',cat:'code',region:'cn',types:['once','daily'],amount:'5000',unit:'积分 + 每日签到100',desc:'新用户注册送 5000 初始积分；网页打开钱包每日手动签到再领 100，可用于 DeepSeek V4 Pro / GLM-5.1 等编程任务。',tags:['产品内使用','每日签到'],deadline:'',url:'https://ai.chaitin.cn/landing/monkeycode',hot:false,value:90},
-{id:'autoclaw',name:'智谱 AutoClaw',comp:'智谱 AI',icon:'🦾',cat:'code',region:'cn',types:['once'],amount:'5000',unit:'积分（约5000万Token）',desc:'国内版客户端升级至 2.2.0 并登录自动到账 5000 积分，内置 GLM-5.3 / 5.3-Flash / 5-Turbo 及 Auto 模式，自接 API 另计费。',tags:['需实名','仅电脑端'],deadline:'',url:'https://chatglm.cn/',hot:false,value:80},
-{id:'copilot',name:'GitHub Copilot',comp:'GitHub · 微软',icon:'🐙',cat:'code',region:'global',types:['free','student'],amount:'学生免费',unit:'Pro + 免费档2000次/月',desc:'Free 档每月 2000 次补全 + 有限 Chat；通过 GitHub Education 验证的学生、教师与热门开源维护者免费用 Pro（无限补全）。',tags:['学生认证','海外网络'],deadline:'',url:'https://github.com/features/copilot',hot:true,value:200},
-{id:'geminicli',name:'Gemini CLI',comp:'Google',icon:'⌨️',cat:'code',region:'global',types:['daily','free'],amount:'每日1000',unit:'次请求免费',desc:'个人 Google 账号登录即可每分钟 60 次、每天 1000 次请求免费调用 Gemini，终端里的 AI 编程代理。',tags:['Google账号','海外网络'],deadline:'',url:'https://github.com/google-gemini/gemini-cli',hot:false,value:150},
-{id:'aistudio',name:'Google AI Studio',comp:'Google',icon:'💎',cat:'api',region:'global',types:['free'],amount:'免费层',unit:'Gemini API 每日额度',desc:'Gemini 系列免费调用层，含 Pro / Flash 模型，每日请求数与 Token 限额，适合个人开发与原型验证，Key 即申即用。',tags:['海外网络','有RPM限制'],deadline:'',url:'https://aistudio.google.com/',hot:false,value:150},
-{id:'openrouter',name:'OpenRouter',comp:'OpenRouter',icon:'🔀',cat:'api',region:'global',types:['free','daily'],amount:'每日50次',unit:':free 模型免费调用',desc:'一个 Key 聚合全网模型，:free 后缀模型零价调用（ERNIE-5.5-Flash / Nemotron 等），免费档 20 次/分钟、50 次/天。',tags:['海外网络','充值10刀升至1000次/天'],deadline:'',url:'https://openrouter.ai/',hot:false,value:100},
-{id:'cloudflare',name:'Cloudflare Workers AI',comp:'Cloudflare',icon:'🌐',cat:'api',region:'global',types:['daily','free'],amount:'每日1万',unit:'Neurons（约1万次推理）',desc:'免费层每日 10000 Neurons、00:00 UTC 重置，Llama / Mistral 等开源模型全球边缘节点推理，超出按量计费。',tags:['每日重置','免费计划可用'],deadline:'',url:'https://developers.cloudflare.com/workers-ai/',hot:false,value:100},
-{id:'anthropic',name:'Anthropic API',comp:'Anthropic',icon:'🅰️',cat:'api',region:'global',types:['once'],amount:'$5',unit:'Claude 全系试用额度',desc:'新用户注册约 $5 免费试用额度（约 30 天），可调 Claude Opus / Sonnet / Haiku；创业项目另有最高 $25000 计划。',tags:['海外网络','约30天有效'],deadline:'',url:'https://console.anthropic.com/',hot:false,value:36},
-{id:'telnyx',name:'Telnyx AI',comp:'Telnyx',icon:'☎️',cat:'api',region:'global',types:['once'],amount:'$25',unit:'新用户额度（免绑卡）',desc:'邮箱注册预试用账户自动到账 $25，可抵 DeepSeek V4.1 Flash / GLM-5.3 / Kimi K3 等推理用量（约 2.7 亿 Token），用完即停。',tags:['免绑卡','海外网络'],deadline:'',url:'https://telnyx.com/',hot:false,value:180},
-{id:'elevenlabs',name:'ElevenLabs',comp:'ElevenLabs',icon:'🎙️',cat:'create',region:'global',types:['monthly','free'],amount:'每月1万',unit:'积分（语音/音效/音乐）',desc:'免费档每订阅周期 10000 积分：语音合成、转写、音效、音乐，图片每天 3 张；非商用、公开发布须署名。',tags:['免绑卡','不可商用'],deadline:'',url:'https://elevenlabs.io/',hot:false,value:70},
-{id:'fal',name:'fal · Seedance 2.5',comp:'fal.ai',icon:'🎬',cat:'create',region:'global',types:['once'],amount:'2段',unit:'免费视频（10秒/段）',desc:'注册未满 7 天的新账号登录送 2 段 Seedance 2.5 视频（480p），7 天内验证付款方式再得 3 段，限网页 Playground。',tags:['新号7天内','限网页端'],deadline:'',url:'https://fal.ai/',hot:false,value:50},
-{id:'zed',name:'Zed 编辑器',comp:'Zed Industries',icon:'⚡',cat:'code',region:'global',types:['once'],amount:'$5',unit:'14天试用模型额度',desc:'开启 Zed Pro 试用得 $5 GPT-6 Luna 用量，无需信用卡，到期自动转免费版，与 Delta 共用试用余额。',tags:['免绑卡','仅电脑端'],deadline:'',url:'https://zed.dev/',hot:false,value:36},
-{id:'livekit',name:'LiveKit Inference',comp:'LiveKit',icon:'📞',cat:'api',region:'global',types:['monthly'],amount:'每月$2.5',unit:'模型推理额度',desc:'Build 免费档每月 $2.5 推理额度（约 DeepSeek V4.1 Flash 2700 万 Token），文本/语音识别/合成/实时语音，免绑卡用完即停。',tags:['免绑卡','需开发接入'],deadline:'',url:'https://livekit.io/',hot:false,value:18},
-{id:'jimeng',name:'即梦 AI',comp:'字节跳动',icon:'🎨',cat:'create',region:'cn',types:['daily'],amount:'每日积分',unit:'图片/视频生成',desc:'注册用户每日登录领免费积分，文生图、图生视频、视频生成都能用，当日未用完不累积。',tags:['每日登录','当日有效'],deadline:'',url:'https://jimeng.jianying.com/',hot:false,value:60},
-{id:'kling',name:'可灵 AI',comp:'快手',icon:'🎥',cat:'create',region:'cn',types:['daily'],amount:'每日额度',unit:'视频/图片生成',desc:'注册用户每日免费视频与图片生成额度，登录自动刷新；高峰期可能排队，长视频与高级功能需积分或会员。',tags:['每日刷新','高峰排队'],deadline:'',url:'https://klingai.com/',hot:false,value:60},
-{id:'haimian',name:'海绵音乐',comp:'字节跳动',icon:'🎵',cat:'create',region:'cn',types:['daily'],amount:'每日100',unit:'积分（分享再+50）',desc:'App 与网页每日登录各领 100 积分（余额互通），写歌扣 10 积分/两首；每次有效分享送 50，每天最多 5 次。',tags:['登录自动发','分享加成'],deadline:'',url:'https://www.haimian.com/',hot:false,value:50},
-{id:'liblib',name:'LiblibAI',comp:'LiblibAI',icon:'🖼️',cat:'create',region:'cn',types:['daily'],amount:'每日积分',unit:'图片/视频生成',desc:'注册用户每日免费积分，文生图、图生视频等创作模式，登录即领，当日未用完不累积。',tags:['每日登录','当日有效'],deadline:'',url:'https://www.liblib.art/',hot:false,value:50},
-{id:'hunyuan3d',name:'腾讯混元生 3D',comp:'腾讯云',icon:'🧊',cat:'create',region:'cn',types:['once'],amount:'100',unit:'积分（3D生成）',desc:'首次开通实名后在模型广场新人入口领 100 积分，可用 Hy3D 3.6/3.1/3.0、纹理、绑骨、UV 等 3D 生成全家桶，活动至 12/31。',tags:['需实名','限新用户'],deadline:'2026-12-31',url:'https://3d.hunyuan.tencent.com/',hot:false,value:60},
-{id:'wps',name:'WPS AI',comp:'金山办公',icon:'📝',cat:'office',region:'cn',types:['free'],amount:'基础免费',unit:'文档 AI 体验',desc:'文档智能排版、内容生成辅助、翻译等核心 AI 功能免费体验，WPS 客户端内直接用；深度功能需超级会员。',tags:['客户端内使用','次数限制'],deadline:'',url:'https://ai.wps.cn/',hot:false,value:30},
-{id:'notion',name:'Notion AI',comp:'Notion',icon:'📓',cat:'office',region:'global',types:['student','free'],amount:'学生免费',unit:'教育版 Plus',desc:'免费档有限 AI 试用；通过教育验证的学生与教师免费获得含 AI 的 Plus 教育版，笔记 + AI 一步到位。',tags:['学生认证','海外网络'],deadline:'',url:'https://www.notion.com/product/ai',hot:false,value:80},
-{id:'tongyi',name:'千问办公',comp:'阿里巴巴',icon:'🗂️',cat:'office',region:'cn',types:['once','free'],amount:'30天',unit:'基础版 + 500积分',desc:'首次激活桌面端并完成新手任务送 30 天个人基础版（500 积分，纯文本任务活动期不限量）；MiniMax M3.1 Flash 文本推理限免。',tags:['仅电脑端','首次激活'],deadline:'',url:'https://www.tongyi.com/',hot:false,value:60}
+{"id": "scnet", "name": "国家超算互联网 MaaS", "comp": "国家超算互联网 · 科技部指导", "icon": "🧮", "cat": "cloud", "region": "cn", "types": ["deal", "once"], "amount": "0.1元", "unit": "5000万 Tokens", "desc": "新用户首单 0.1 元抢 DeepSeek-V4.1-Flash-1017 或 GLM-5.3-Flash 5000 万 Token 量包（原价 20.5 / 17 元），Qwen3.8-Flash 1000 万同样 0.1 元；注册再免费领 1000 万 GLM-5.3-Flash（30 天有效）。每天 10 点开售，当天抢完等次日。", "tags": ["官方延期至12/15", "每日10点开售", "新用户专享"], "deadline": "2026-12-15", "url": "https://www.scnet.cn/ui/mall/mobile", "hot": true, "value": 200, "cny": 20, "dcny": 0, "tokens": 50},
+{"id": "volccoding", "name": "火山方舟 Coding Plan", "comp": "字节跳动 · 火山引擎", "icon": "🌋", "cat": "code", "region": "cn", "types": ["deal"], "amount": "9.9元", "unit": "首两月 Lite（Pro 49.9）", "desc": "Coding Plan 首两月 2.5 折：Lite ¥9.9/月、Pro ¥49.9/月，续费 ¥40/¥200；GLM / DeepSeek / Kimi / 豆包多模型自由切换，用量数倍于 Claude Pro。另有 GLM-5.4 限时 8 折（至 12/7）、DeepSeek-V4.1-Flash 3 折抵扣。", "tags": ["首两月2.5折", "以活动页为准"], "deadline": "", "url": "https://www.volcengine.com/activity/new", "hot": true, "value": 150, "cny": 60, "dcny": 0, "tokens": 0},
+{"id": "bailiancoding", "name": "阿里云百炼 Coding Plan", "comp": "阿里云", "icon": "☁️", "cat": "code", "region": "cn", "types": ["deal"], "amount": "7.9元", "unit": "首月（2折限量）", "desc": "Coding Plan 首月 2 折 ¥7.9（Pro 档限量，90000 次/月），Qwen3.8-Max / Flash + GLM / DeepSeek / Kimi 等 14 款模型；Token Plan 早鸟 ¥39/月起。", "tags": ["首月2折", "限量抢购"], "deadline": "", "url": "https://www.aliyun.com/product/bailian", "hot": true, "value": 120, "cny": 32, "dcny": 0, "tokens": 0},
+{"id": "volcnew", "name": "火山新人秒杀", "comp": "字节跳动 · 火山引擎", "icon": "🎯", "cat": "cloud", "region": "cn", "types": ["deal", "once"], "amount": "19元", "unit": "豆包2.1 约440万Tokens", "desc": "新客首单 5 折秒杀：豆包大模型 2.1 约 440 万 Tokens 仅 ¥19（刊例价 ¥38），有效期 1 个月，新客专享仅一次购买机会；活动页另有多款新客 5 折套餐。", "tags": ["新客专享", "仅一次", "5折秒杀"], "deadline": "", "url": "https://www.volcengine.com/activity/new", "hot": false, "value": 38, "cny": 19, "dcny": 0, "tokens": 4.4},
+{"id": "qianfancoding", "name": "百度千帆 Coding Plan", "comp": "百度智能云", "icon": "🐻", "cat": "code", "region": "cn", "types": ["deal"], "amount": "4.9元", "unit": "/月 Mini（限时5折）", "desc": "Mini 档限时 5 折 ¥4.9/月（1400 积分），Lite / Standard / Pro / Max 多档积分制；DeepSeek / GLM 等模型，积分抵扣区分模型与时段折扣，支持灵活迁移。", "tags": ["限时5折", "积分制"], "deadline": "", "url": "https://qianfan.cloud.baidu.com/", "hot": false, "value": 60, "cny": 5, "dcny": 0, "tokens": 0},
+{"id": "ctyun", "name": "天翼云 Token Plan", "comp": "中国电信 · 天翼云", "icon": "📶", "cat": "cloud", "region": "cn", "types": ["deal", "once"], "amount": "9.9元", "unit": "/月起 + 星辰50万免费", "desc": "Token Plan 轻享版 9.9 元/月起，国企合规；星辰 50 万 Tokens 免费领取，多款 Token 套餐限时特惠，可兑 MiniMax / Kimi 等模型用量。", "tags": ["国企合规", "多套餐特惠"], "deadline": "", "url": "https://www.ctyun.cn/act/AI/zhuanxiang", "hot": false, "value": 50, "cny": 5, "dcny": 0, "tokens": 0.5},
+{"id": "glmannual", "name": "智谱 GLM Coding 包年", "comp": "智谱 AI", "icon": "🧠", "cat": "code", "region": "cn", "types": ["deal"], "amount": "7折", "unit": "连续包年（Lite 折合¥66/月）", "desc": "GLM Coding Plan 连续包季 8 折、包年 7 折已转常驻优惠：Lite 划线价 ¥118/月，包年折合约 ¥66/月；GLM-5.3 / 5.2 等模型，积分制用量透明。", "tags": ["常驻优惠", "连续包年"], "deadline": "", "url": "https://bigmodel.cn/glm-coding", "hot": false, "value": 80, "cny": 52, "dcny": 0, "tokens": 0},
+{"id": "teleai", "name": "电信星辰 MaaS", "comp": "中国电信 · 天翼AI", "icon": "📡", "cat": "cloud", "region": "cn", "types": ["once"], "amount": "10亿", "unit": "Tokens", "desc": "Xing4.1-Preview 10亿 Token 资源包（原价999元）领券 0 元开通，每账号限领一次，电脑端「开通管理」核销。", "tags": ["限时活动", "每号一次"], "deadline": "2026-12-15", "url": "https://www.teleai.com.cn/", "hot": true, "value": 999, "cny": 999, "dcny": 0, "tokens": 1000},
+{"id": "wxcloud", "name": "微信小程序云开发", "comp": "腾讯 · 微信公众平台", "icon": "💬", "cat": "cloud", "region": "cn", "types": ["once"], "amount": "10亿", "unit": "Tokens + 10万张生图", "desc": "小程序账号报名领 10 亿 Token（hy4 / DeepSeek V4.1 Flash 等）+ 10 万张生图额度，无环境再送 6 个月个人版环境。", "tags": ["需实名", "需小程序账号"], "deadline": "", "url": "https://mp.weixin.qq.com/", "hot": true, "value": 900, "cny": 1500, "dcny": 0, "tokens": 1000},
+{"id": "longcat", "name": "美团 LongCat API", "comp": "美团", "icon": "🐱", "cat": "api", "region": "cn", "types": ["daily", "free"], "amount": "每日5亿", "unit": "Flash-Lite Tokens", "desc": "Flash-Lite 系列每日 5 亿 Token、Chat/Thinking 系列每日 500 万，天天刷新无截止日期；LongCat-2.0 MIT 开源可商用。", "tags": ["每日刷新", "OpenAI兼容"], "deadline": "", "url": "https://longcat.chat/platform/product", "hot": true, "value": 800, "cny": 0, "dcny": 255, "tokens": 505},
+{"id": "bailian", "name": "阿里云百炼", "comp": "阿里云", "icon": "☁️", "cat": "cloud", "region": "cn", "types": ["once"], "amount": "7000万+", "unit": "Tokens（每模型100万）", "desc": "首次开通自动发放各模型新人额度，每模型 100 万 Token、总计超 7000 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。", "tags": ["需实名", "限北京地域", "90天有效"], "deadline": "", "url": "https://www.aliyun.com/product/bailian", "hot": true, "value": 300, "cny": 70, "dcny": 0, "tokens": 70},
+{"id": "aliyunstu", "name": "阿里云学生抵扣金", "comp": "阿里云 · 云工开物", "icon": "🎓", "cat": "cloud", "region": "cn", "types": ["student"], "amount": "300元", "unit": "模型抵扣金", "desc": "中国高校在读学生完成学生实名认证领 300 元，可抵百炼推理/训练/部署，认证有效期内每 12 个月可领一次，每日限量。", "tags": ["仅在读学生", "需实名", "每日限量"], "deadline": "", "url": "https://university.aliyun.com/", "hot": true, "value": 300, "cny": 300, "dcny": 0, "tokens": 0},
+{"id": "volc", "name": "火山方舟（豆包）", "comp": "字节跳动 · 火山引擎", "icon": "🌋", "cat": "cloud", "region": "cn", "types": ["once", "daily"], "amount": "每日200万", "unit": "+ 每模型50万Token", "desc": "新用户实名送每模型 50 万 Token；协作奖励计划每日再送 200 万（企业 500 万），按天重置，支持豆包/DeepSeek/Kimi/GLM。", "tags": ["需实名", "每日重置"], "deadline": "", "url": "https://www.volcengine.com/product/ark", "hot": true, "value": 280, "cny": 10, "dcny": 2, "tokens": 2},
+{"id": "siliconflow", "name": "硅基流动 SiliconFlow", "comp": "硅基流动", "icon": "⚡", "cat": "api", "region": "cn", "types": ["once", "free"], "amount": "2000万", "unit": "Tokens（16元券）", "desc": "实名认证领 16 元通用代金券（约 2000 万 Token），170+ 模型可用；9B 以下开源模型与 OCR/语音/向量/生图模型永久免费。", "tags": ["需实名", "老用户可领", "券至12/31"], "deadline": "2026-12-31", "url": "https://cloud.siliconflow.cn/", "hot": true, "value": 160, "cny": 16, "dcny": 0, "tokens": 20},
+{"id": "zhipu", "name": "智谱 BigModel", "comp": "智谱 AI", "icon": "🧠", "cat": "api", "region": "cn", "types": ["once", "free"], "amount": "4500万", "unit": "Tokens（邀请礼包）", "desc": "通过邀请链接注册实名：2000 万 GLM-4.5-Air Token 双方各得，被邀请人再额外得 2500 万新人礼包；GLM-4-Flash 永久免费。", "tags": ["需实名", "邀请链接注册"], "deadline": "", "url": "https://open.bigmodel.cn/", "hot": true, "value": 150, "cny": 45, "dcny": 0, "tokens": 45},
+{"id": "zcode", "name": "智谱 ZCode", "comp": "智谱 AI", "icon": "⌨️", "cat": "code", "region": "cn", "types": ["daily"], "amount": "每天800万", "unit": "Tokens × 5天", "desc": "新用户 5 天体验：GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，登录 ZCode 在模型设置开启 Start Plan 领取。", "tags": ["仅电脑端", "产品内使用"], "deadline": "", "url": "https://bigmodel.cn/", "hot": false, "value": 140, "cny": 0, "dcny": 8, "tokens": 8},
+{"id": "glmcoding", "name": "GLM Coding Plan 体验卡", "comp": "智谱 AI", "icon": "💳", "cat": "code", "region": "cn", "types": ["once"], "amount": "7天", "unit": "编程套餐免费体验", "desc": "从未订阅用户每人限领一次 7 天体验卡（2000 积分），可用于 ZCode / Claude Code / Codex / Cursor 等工具，领后立即生效。", "tags": ["每人一次", "需编程套餐密钥"], "deadline": "", "url": "https://bigmodel.cn/glm-coding", "hot": false, "value": 100, "cny": 20, "dcny": 0, "tokens": 0},
+{"id": "kimi", "name": "Kimi 开放平台", "comp": "月之暗面", "icon": "🌙", "cat": "api", "region": "cn", "types": ["once", "free"], "amount": "15元", "unit": "代金券 + 网页免费", "desc": "国内手机号注册实名后送 15 元 API 代金券，自动抵扣调用消耗；Kimi 网页端 / App 免费使用，K3 权重 MIT 开源。", "tags": ["需实名", "国内手机号"], "deadline": "", "url": "https://platform.moonshot.cn/", "hot": false, "value": 80, "cny": 15, "dcny": 0, "tokens": 0},
+{"id": "deepseek", "name": "DeepSeek", "comp": "深度求索", "icon": "🐋", "cat": "api", "region": "cn", "types": ["free"], "amount": "永久免费", "unit": "网页/App + API 地板价", "desc": "网页与 App 完全免费；API 限时优惠输入低至 0.5 元/百万 Token、输出 2 元/百万 Token，128K 上下文，价格自动生效。", "tags": ["网页免费", "API需充值"], "deadline": "", "url": "https://platform.deepseek.com/", "hot": false, "value": 70, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "hunyuan", "name": "腾讯混元", "comp": "腾讯云", "icon": "🐧", "cat": "cloud", "region": "cn", "types": ["once", "free"], "amount": "100万", "unit": "Token 资源包（1年）", "desc": "首次开通送 100 万 Token 通用资源包（Hunyuan-a13b / vision / translation 等共享），混元 Lite 系列永久免费，128K 上下文。", "tags": ["需实名", "首次开通"], "deadline": "", "url": "https://cloud.tencent.com/product/hunyuan", "hot": false, "value": 90, "cny": 1, "dcny": 0, "tokens": 1},
+{"id": "qianfan", "name": "百度千帆", "comp": "百度智能云", "icon": "🐻", "cat": "cloud", "region": "cn", "types": ["once", "free"], "amount": "每模型100万", "unit": "Tokens + 20元券", "desc": "新用户实名送 20 元无门槛代金券 + 每模型 100 万 Token（ERNIE / DeepSeek 等，3 个月有效）；ERNIE-Speed 等永久免费 QPS=50。", "tags": ["需实名", "3个月有效"], "deadline": "", "url": "https://qianfan.cloud.baidu.com/", "hot": false, "value": 120, "cny": 30, "dcny": 0, "tokens": 10},
+{"id": "spark", "name": "讯飞星火", "comp": "科大讯飞", "icon": "✨", "cat": "cloud", "region": "cn", "types": ["once", "free"], "amount": "200万", "unit": "Tokens（企业500万）", "desc": "个人实名领 200 万 Token 免费包、企业认证 500 万，有效期 1 年 QPS=2；星辰 MaaS 另有 Coding Plan 首购 3.9 元/月。", "tags": ["有效期1年", "企业认证更多"], "deadline": "", "url": "https://xinghuo.xfyun.cn/", "hot": false, "value": 60, "cny": 2, "dcny": 0, "tokens": 2},
+{"id": "xfmaas", "name": "讯飞星辰 MaaS", "comp": "科大讯飞", "icon": "🛰️", "cat": "api", "region": "cn", "types": ["once", "deal"], "amount": "3.9元", "unit": "首月 Coding Plan", "desc": "无忧版首购仅 3.9 元/月（后续 19 元），请求次数不限；GLM-5 / MiniMax-M2.5 / Kimi-K2.5 等部分模型限时 0 元/百万 Token。", "tags": ["限时折扣", "双协议接入"], "deadline": "", "url": "https://maas.xfyun.cn/", "hot": false, "value": 50, "cny": 15, "dcny": 0, "tokens": 0},
+{"id": "huawei", "name": "华为云 AgentArts", "comp": "华为云", "icon": "🌸", "cat": "cloud", "region": "cn", "types": ["once"], "amount": "200万", "unit": "Tokens 默认额度", "desc": "开通 AgentArts 默认提供 200 万 Token 免费额度，无需额外配置直接调用；用尽后需开通 MaaS 付费服务。", "tags": ["开通即送"], "deadline": "", "url": "https://www.huaweicloud.com/", "hot": false, "value": 50, "cny": 2, "dcny": 0, "tokens": 2},
+{"id": "jdcloud", "name": "京东云言犀", "comp": "京东云", "icon": "🐶", "cat": "cloud", "region": "cn", "types": ["once"], "amount": "500万+", "unit": "Tokens（每模型50万）", "desc": "首次开通自动发放各模型新人额度，每模型 50 万 Token、总计超 500 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。", "tags": ["需实名", "90天有效"], "deadline": "", "url": "https://www.jdcloud.com/", "hot": false, "value": 80, "cny": 5, "dcny": 0, "tokens": 5},
+{"id": "mobileclaw", "name": "移动云 MobileClaw", "comp": "中国移动", "icon": "📱", "cat": "cloud", "region": "cn", "types": ["daily"], "amount": "每日100万", "unit": "Tokens（最多55天）", "desc": "移动云账号实名后，电脑客户端每日登录领 100 万 Token，活动期最多领 55 天，可用 DeepSeek V4.1 Flash / GLM-5.3-Flash。", "tags": ["需实名", "仅电脑端"], "deadline": "", "url": "https://ecloud.10086.cn/", "hot": false, "value": 90, "cny": 0, "dcny": 1, "tokens": 1},
+{"id": "modelscope", "name": "魔搭社区", "comp": "阿里巴巴", "icon": "🔮", "cat": "cloud", "region": "cn", "types": ["daily"], "amount": "每日200", "unit": "魔粒（绑阿里云+50）", "desc": "每日登录领 200 魔粒、绑定阿里云账号再加 50，可调 DeepSeek-V4.1-Flash 等 API-Inference 模型及图像/视频/音频生成。", "tags": ["需实名", "绑阿里云账号"], "deadline": "", "url": "https://modelscope.cn/", "hot": false, "value": 60, "cny": 0, "dcny": 2, "tokens": 0},
+{"id": "minimax", "name": "MiniMax M2", "comp": "MiniMax", "icon": "🤖", "cat": "api", "region": "cn", "types": ["free"], "amount": "永久免费", "unit": "M2 API 调用", "desc": "M2 模型开放平台 API 永久免费，200K 上下文，专为 Agentic Coding 优化，有并发与 RPM 限制，商用遵守服务条款。", "tags": ["需实名", "有并发限制"], "deadline": "", "url": "https://platform.minimaxi.com/", "hot": false, "value": 100, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "modelbest", "name": "面壁 MiniCPM", "comp": "面壁智能", "icon": "🧱", "cat": "api", "region": "cn", "types": ["free"], "amount": "限时免费", "unit": "OCR + 视觉模型", "desc": "MiniCPM-OCR-1.0 图片/PDF 解析、MiniCPM-V 4.7 两款视觉模型（256K 上下文）输入输出限时免费，登录创建 API Key 即用。", "tags": ["限时免费", "创建Key即用"], "deadline": "", "url": "https://platform.modelbest.cn/", "hot": false, "value": 60, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "qiniu", "name": "七牛云 AI 推理", "comp": "七牛云", "icon": "🐮", "cat": "cloud", "region": "cn", "types": ["free"], "amount": "免费", "unit": "Nemotron 3 Ultra 550B", "desc": "nvidia/nemotron-3-ultra-550b-a55b0-free 输入输出 0 元；未实名新用户可试用 24 小时，之后实名继续免费调用。", "tags": ["需实名", "单模型免费"], "deadline": "", "url": "https://www.qiniu.com/", "hot": false, "value": 70, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "biliindex", "name": "B站 Index-Translate", "comp": "哔哩哔哩", "icon": "📺", "cat": "api", "region": "cn", "types": ["free"], "amount": "免费", "unit": "图文翻译 API · 无需注册", "desc": "Index-Translate-35B-A3B 公网推理接口免费开放，文字+图片翻译，兼容 OpenAI 接口：index-translate.bilibili.com/v1。", "tags": ["无需注册", "OpenAI兼容"], "deadline": "", "url": "https://www.bilibili.com/", "hot": false, "value": 50, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "doubao", "name": "豆包电脑版", "comp": "字节跳动", "icon": "🫘", "cat": "office", "region": "cn", "types": ["once"], "amount": "30天", "unit": "免费体验套餐", "desc": "新用户下载登录豆包电脑版 / 豆包工作电脑版，弹窗领 30 天体验：工作任务、PPT、表格、文档、代码（不含 Pro 与生视频）。", "tags": ["仅电脑端", "不含Pro模型"], "deadline": "", "url": "https://www.doubao.com/", "hot": false, "value": 60, "cny": 30, "dcny": 0, "tokens": 0},
+{"id": "trae", "name": "TRAE 国内版", "comp": "字节跳动", "icon": "🏗️", "cat": "code", "region": "cn", "types": ["once", "daily"], "amount": "1500", "unit": "积分 + 每日签到100", "desc": "新注册一次性得 1500 积分（31 天有效），每天头像菜单签到再领 100（会员 200），每月登录另送 500，内置 GLM / DeepSeek 等。", "tags": ["仅电脑端", "产品内使用"], "deadline": "", "url": "https://www.trae.com.cn/", "hot": true, "value": 110, "cny": 15, "dcny": 1, "tokens": 0},
+{"id": "qoder", "name": "Qoder", "comp": "阿里巴巴", "icon": "🔷", "cat": "code", "region": "cn", "types": ["once", "daily"], "amount": "300", "unit": "Credits + 两周Pro", "desc": "注册首次登录客户端得 300 Credits + 两周 Pro 试用；试用期每天 10 点起可再领 100 通用 Credits，桌面/手机/IDE 通用。", "tags": ["试用期可领", "每日10点刷新"], "deadline": "", "url": "https://qoder.com/", "hot": true, "value": 120, "cny": 80, "dcny": 3, "tokens": 0},
+{"id": "lingma", "name": "通义灵码", "comp": "阿里云", "icon": "🦄", "cat": "code", "region": "cn", "types": ["free"], "amount": "永久免费", "unit": "个人版全功能", "desc": "个人开发者免费使用编程智能体（自主规划、工具使用），核心功能无限制；企业版免费开通、增值付费。", "tags": ["个人免费", "IDE插件"], "deadline": "", "url": "https://lingma.aliyun.com/", "hot": false, "value": 80, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "codebuddy", "name": "腾讯 CodeBuddy", "comp": "腾讯云", "icon": "🧩", "cat": "code", "region": "cn", "types": ["free"], "amount": "公测免费", "unit": "AI 编程助手", "desc": "公测期免费使用，内置混元代码大模型；学生/教师认证后可享教育优惠额度，需登录腾讯云账号。", "tags": ["公测期", "教育优惠"], "deadline": "", "url": "https://copilot.tencent.com/", "hot": false, "value": 70, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "monkeycode", "name": "长亭 MonkeyCode", "comp": "长亭科技", "icon": "🐒", "cat": "code", "region": "cn", "types": ["once", "daily"], "amount": "5000", "unit": "积分 + 每日签到100", "desc": "新用户注册送 5000 初始积分；网页打开钱包每日手动签到再领 100，可用于 DeepSeek V4 Pro / GLM-5.1 等编程任务。", "tags": ["产品内使用", "每日签到"], "deadline": "", "url": "https://ai.chaitin.cn/landing/monkeycode", "hot": false, "value": 90, "cny": 50, "dcny": 1, "tokens": 0},
+{"id": "autoclaw", "name": "智谱 AutoClaw", "comp": "智谱 AI", "icon": "🦾", "cat": "code", "region": "cn", "types": ["once"], "amount": "5000", "unit": "积分（约5000万Token）", "desc": "国内版客户端升级至 2.2.0 并登录自动到账 5000 积分，内置 GLM-5.3 / 5.3-Flash / 5-Turbo 及 Auto 模式，自接 API 另计费。", "tags": ["需实名", "仅电脑端"], "deadline": "", "url": "https://chatglm.cn/", "hot": false, "value": 80, "cny": 50, "dcny": 0, "tokens": 50},
+{"id": "copilot", "name": "GitHub Copilot", "comp": "GitHub · 微软", "icon": "🐙", "cat": "code", "region": "global", "types": ["free", "student"], "amount": "学生免费", "unit": "Pro + 免费档2000次/月", "desc": "Free 档每月 2000 次补全 + 有限 Chat；通过 GitHub Education 验证的学生、教师与热门开源维护者免费用 Pro（无限补全）。", "tags": ["学生认证", "海外网络"], "deadline": "", "url": "https://github.com/features/copilot", "hot": true, "value": 200, "cny": 72, "dcny": 0, "tokens": 0},
+{"id": "geminicli", "name": "Gemini CLI", "comp": "Google", "icon": "⌨️", "cat": "code", "region": "global", "types": ["daily", "free"], "amount": "每日1000", "unit": "次请求免费", "desc": "个人 Google 账号登录即可每分钟 60 次、每天 1000 次请求免费调用 Gemini，终端里的 AI 编程代理。", "tags": ["Google账号", "海外网络"], "deadline": "", "url": "https://github.com/google-gemini/gemini-cli", "hot": false, "value": 150, "cny": 0, "dcny": 5, "tokens": 0},
+{"id": "aistudio", "name": "Google AI Studio", "comp": "Google", "icon": "💎", "cat": "api", "region": "global", "types": ["free"], "amount": "免费层", "unit": "Gemini API 每日额度", "desc": "Gemini 系列免费调用层，含 Pro / Flash 模型，每日请求数与 Token 限额，适合个人开发与原型验证，Key 即申即用。", "tags": ["海外网络", "有RPM限制"], "deadline": "", "url": "https://aistudio.google.com/", "hot": false, "value": 150, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "openrouter", "name": "OpenRouter", "comp": "OpenRouter", "icon": "🔀", "cat": "api", "region": "global", "types": ["free", "daily"], "amount": "每日50次", "unit": ":free 模型免费调用", "desc": "一个 Key 聚合全网模型，:free 后缀模型零价调用（ERNIE-5.5-Flash / Nemotron 等），免费档 20 次/分钟、50 次/天。", "tags": ["海外网络", "充值10刀升至1000次/天"], "deadline": "", "url": "https://openrouter.ai/", "hot": false, "value": 100, "cny": 0, "dcny": 1, "tokens": 0},
+{"id": "cloudflare", "name": "Cloudflare Workers AI", "comp": "Cloudflare", "icon": "🌐", "cat": "api", "region": "global", "types": ["daily", "free"], "amount": "每日1万", "unit": "Neurons（约1万次推理）", "desc": "免费层每日 10000 Neurons、00:00 UTC 重置，Llama / Mistral 等开源模型全球边缘节点推理，超出按量计费。", "tags": ["每日重置", "免费计划可用"], "deadline": "", "url": "https://developers.cloudflare.com/workers-ai/", "hot": false, "value": 100, "cny": 0, "dcny": 1, "tokens": 0},
+{"id": "anthropic", "name": "Anthropic API", "comp": "Anthropic", "icon": "🅰️", "cat": "api", "region": "global", "types": ["once"], "amount": "$5", "unit": "Claude 全系试用额度", "desc": "新用户注册约 $5 免费试用额度（约 30 天），可调 Claude Opus / Sonnet / Haiku；创业项目另有最高 $25000 计划。", "tags": ["海外网络", "约30天有效"], "deadline": "", "url": "https://console.anthropic.com/", "hot": false, "value": 36, "cny": 36, "dcny": 0, "tokens": 0},
+{"id": "telnyx", "name": "Telnyx AI", "comp": "Telnyx", "icon": "☎️", "cat": "api", "region": "global", "types": ["once"], "amount": "$25", "unit": "新用户额度（免绑卡）", "desc": "邮箱注册预试用账户自动到账 $25，可抵 DeepSeek V4.1 Flash / GLM-5.3 / Kimi K3 等推理用量（约 2.7 亿 Token），用完即停。", "tags": ["免绑卡", "海外网络"], "deadline": "", "url": "https://telnyx.com/", "hot": false, "value": 180, "cny": 180, "dcny": 0, "tokens": 0},
+{"id": "elevenlabs", "name": "ElevenLabs", "comp": "ElevenLabs", "icon": "🎙️", "cat": "create", "region": "global", "types": ["monthly", "free"], "amount": "每月1万", "unit": "积分（语音/音效/音乐）", "desc": "免费档每订阅周期 10000 积分：语音合成、转写、音效、音乐，图片每天 3 张；非商用、公开发布须署名。", "tags": ["免绑卡", "不可商用"], "deadline": "", "url": "https://elevenlabs.io/", "hot": false, "value": 70, "cny": 12, "dcny": 0, "tokens": 0},
+{"id": "fal", "name": "fal · Seedance 2.5", "comp": "fal.ai", "icon": "🎬", "cat": "create", "region": "global", "types": ["once"], "amount": "2段", "unit": "免费视频（10秒/段）", "desc": "注册未满 7 天的新账号登录送 2 段 Seedance 2.5 视频（480p），7 天内验证付款方式再得 3 段，限网页 Playground。", "tags": ["新号7天内", "限网页端"], "deadline": "", "url": "https://fal.ai/", "hot": false, "value": 50, "cny": 4, "dcny": 0, "tokens": 0},
+{"id": "zed", "name": "Zed 编辑器", "comp": "Zed Industries", "icon": "⚡", "cat": "code", "region": "global", "types": ["once"], "amount": "$5", "unit": "14天试用模型额度", "desc": "开启 Zed Pro 试用得 $5 GPT-6 Luna 用量，无需信用卡，到期自动转免费版，与 Delta 共用试用余额。", "tags": ["免绑卡", "仅电脑端"], "deadline": "", "url": "https://zed.dev/", "hot": false, "value": 36, "cny": 36, "dcny": 0, "tokens": 0},
+{"id": "livekit", "name": "LiveKit Inference", "comp": "LiveKit", "icon": "📞", "cat": "api", "region": "global", "types": ["monthly"], "amount": "每月$2.5", "unit": "模型推理额度", "desc": "Build 免费档每月 $2.5 推理额度（约 DeepSeek V4.1 Flash 2700 万 Token），文本/语音识别/合成/实时语音，免绑卡用完即停。", "tags": ["免绑卡", "需开发接入"], "deadline": "", "url": "https://livekit.io/", "hot": false, "value": 18, "cny": 18, "dcny": 0, "tokens": 0},
+{"id": "jimeng", "name": "即梦 AI", "comp": "字节跳动", "icon": "🎨", "cat": "create", "region": "cn", "types": ["daily"], "amount": "每日积分", "unit": "图片/视频生成", "desc": "注册用户每日登录领免费积分，文生图、图生视频、视频生成都能用，当日未用完不累积。", "tags": ["每日登录", "当日有效"], "deadline": "", "url": "https://jimeng.jianying.com/", "hot": false, "value": 60, "cny": 0, "dcny": 3, "tokens": 0},
+{"id": "kling", "name": "可灵 AI", "comp": "快手", "icon": "🎥", "cat": "create", "region": "cn", "types": ["daily"], "amount": "每日额度", "unit": "视频/图片生成", "desc": "注册用户每日免费视频与图片生成额度，登录自动刷新；高峰期可能排队，长视频与高级功能需积分或会员。", "tags": ["每日刷新", "高峰排队"], "deadline": "", "url": "https://klingai.com/", "hot": false, "value": 60, "cny": 0, "dcny": 2, "tokens": 0},
+{"id": "haimian", "name": "海绵音乐", "comp": "字节跳动", "icon": "🎵", "cat": "create", "region": "cn", "types": ["daily"], "amount": "每日100", "unit": "积分（分享再+50）", "desc": "App 与网页每日登录各领 100 积分（余额互通），写歌扣 10 积分/两首；每次有效分享送 50，每天最多 5 次。", "tags": ["登录自动发", "分享加成"], "deadline": "", "url": "https://www.haimian.com/", "hot": false, "value": 50, "cny": 0, "dcny": 2, "tokens": 0},
+{"id": "liblib", "name": "LiblibAI", "comp": "LiblibAI", "icon": "🖼️", "cat": "create", "region": "cn", "types": ["daily"], "amount": "每日积分", "unit": "图片/视频生成", "desc": "注册用户每日免费积分，文生图、图生视频等创作模式，登录即领，当日未用完不累积。", "tags": ["每日登录", "当日有效"], "deadline": "", "url": "https://www.liblib.art/", "hot": false, "value": 50, "cny": 0, "dcny": 2, "tokens": 0},
+{"id": "hunyuan3d", "name": "腾讯混元生 3D", "comp": "腾讯云", "icon": "🧊", "cat": "create", "region": "cn", "types": ["once"], "amount": "100", "unit": "积分（3D生成）", "desc": "首次开通实名后在模型广场新人入口领 100 积分，可用 Hy3D 3.6/3.1/3.0、纹理、绑骨、UV 等 3D 生成全家桶，活动至 12/31。", "tags": ["需实名", "限新用户"], "deadline": "2026-12-31", "url": "https://3d.hunyuan.tencent.com/", "hot": false, "value": 60, "cny": 3, "dcny": 0, "tokens": 0},
+{"id": "wps", "name": "WPS AI", "comp": "金山办公", "icon": "📝", "cat": "office", "region": "cn", "types": ["free"], "amount": "基础免费", "unit": "文档 AI 体验", "desc": "文档智能排版、内容生成辅助、翻译等核心 AI 功能免费体验，WPS 客户端内直接用；深度功能需超级会员。", "tags": ["客户端内使用", "次数限制"], "deadline": "", "url": "https://ai.wps.cn/", "hot": false, "value": 30, "cny": 0, "dcny": 0, "tokens": 0},
+{"id": "notion", "name": "Notion AI", "comp": "Notion", "icon": "📓", "cat": "office", "region": "global", "types": ["student", "free"], "amount": "学生免费", "unit": "教育版 Plus", "desc": "免费档有限 AI 试用；通过教育验证的学生与教师免费获得含 AI 的 Plus 教育版，笔记 + AI 一步到位。", "tags": ["学生认证", "海外网络"], "deadline": "", "url": "https://www.notion.com/product/ai", "hot": false, "value": 80, "cny": 72, "dcny": 0, "tokens": 0},
+{"id": "tongyi", "name": "千问办公", "comp": "阿里巴巴", "icon": "🗂️", "cat": "office", "region": "cn", "types": ["once", "free"], "amount": "30天", "unit": "基础版 + 500积分", "desc": "首次激活桌面端并完成新手任务送 30 天个人基础版（500 积分，纯文本任务活动期不限量）；MiniMax M3.1 Flash 文本推理限免。", "tags": ["仅电脑端", "首次激活"], "deadline": "", "url": "https://www.tongyi.com/", "hot": false, "value": 60, "cny": 28, "dcny": 0, "tokens": 0}
 ];
 
 /* ===== 状态 ===== */
 const store = {
   get claimed(){ try{return JSON.parse(localStorage.getItem('egg_claimed')||'[]')}catch(e){return []} },
-  set claimed(v){ localStorage.setItem('egg_claimed', JSON.stringify(v)) }
+  set claimed(v){ localStorage.setItem('egg_claimed', JSON.stringify(v)) },
+  get daily(){ try{return JSON.parse(localStorage.getItem('egg_daily')||'{}')}catch(e){return {}} },
+  set daily(v){ localStorage.setItem('egg_daily', JSON.stringify(v)) }
 };
+function todayStr(){
+  return new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+}
+function isClaimed(d){
+  if(d.types.includes('daily')) return store.daily[d.id]===todayStr();
+  return store.claimed.includes(d.id);
+}
 let state = {type:'all', cat:'all', q:'', sort:'default', hideClaimed:false};
 const TYPE_LABEL = {once:'🎁 新用户礼', daily:'📅 每日可领', free:'♾️ 永久免费', monthly:'🗓️ 每月发放', student:'🎓 学生专属', deal:'💸 神折扣'};
 const TYPE_CLASS = {once:'t-once', daily:'t-daily', free:'t-free', monthly:'t-monthly', student:'t-student', deal:'t-deal'};
@@ -440,7 +451,6 @@ function isNew(d){
   return (Date.now() - new Date(d.added+'T00:00:00+08:00').getTime()) < 7*86400000;
 }
 function filtered(){
-  const claimed = store.claimed;
   let list = DEALS.filter(d=>{
     if(state.type==='new'){ if(!isNew(d)) return false; }
     else if(state.type!=='all' && !d.types.includes(state.type)) return false;
@@ -448,7 +458,7 @@ function filtered(){
       if(state.cat==='global'){ if(d.region!=='global') return false; }
       else if(d.cat!==state.cat) return false;
     }
-    if(state.hideClaimed && claimed.includes(d.id)) return false;
+    if(state.hideClaimed && isClaimed(d)) return false;
     if(state.q){
       const hay = (d.name+d.comp+d.desc+d.amount+d.unit+d.tags.join('')).toLowerCase();
       if(!hay.includes(state.q.toLowerCase())) return false;
@@ -465,16 +475,16 @@ function filtered(){
 
 function render(){
   const grid = $('#cardGrid');
-  const claimed = store.claimed;
   const list = filtered();
   $('#resultCount').textContent = list.length;
   $('#resultHint').textContent = state.hideClaimed ? '（已隐藏领过的蛋）' : '';
   if(!list.length){
     grid.innerHTML = '<div class="empty"><span class="big">🧺</span><span>篮子空空如也，换个筛选条件再捞一把</span></div>';
+    updateStats();
     return;
   }
   grid.innerHTML = list.map(d=>{
-    const isClaimed = claimed.includes(d.id);
+    const claimed = isClaimed(d);
     const dl = daysLeft(d.deadline);
     let dlHtml = '';
     if(dl!==null){
@@ -484,7 +494,7 @@ function render(){
     }
     const typeTags = d.types.map(t=>'<span class="tag '+TYPE_CLASS[t]+'"><span>'+TYPE_LABEL[t]+'</span></span>').join('');
     const warnTags = d.tags.map(t=>'<span class="tag'+(/限时|截止|仅|截止/.test(t)?' t-warn':'')+'"><span>'+t+'</span></span>').join('');
-    return '<article class="card'+(isClaimed?' claimed':'')+'" data-id="'+d.id+'">'
+    return '<article class="card'+(claimed?' claimed':'')+'" data-id="'+d.id+'">'
       +'<div class="card-head">'
       +'<div class="card-icon"><span>'+d.icon+'</span></div>'
       +'<div class="card-title"><div class="card-name"><span class="nm">'+d.name+'</span>'+(d.hot?'<span class="hot-badge">HOT</span>':'')+(isNew(d)?'<span class="new-badge">NEW</span>':'')+'</div><span class="card-comp">'+d.comp+'</span></div>'
@@ -495,11 +505,11 @@ function render(){
       +'<div class="card-tags">'+typeTags+warnTags+'</div>'
       +'<div class="card-foot">'+dlHtml
       +'<a class="btn-go" href="'+d.url+'" target="_blank" rel="noopener"><span>🥚</span><span>去领蛋</span><span>→</span></a>'
-      +'<button class="btn-claim'+(isClaimed?' done':'')+'" data-claim="'+d.id+'" title="'+(isClaimed?'取消已领标记':'标记已领')+'"><span>'+(isClaimed?'✓':'🥚')+'</span></button>'
+      +'<button class="btn-claim'+(claimed?' done':'')+'" data-claim="'+d.id+'" title="'+(claimed?'取消已领标记':'标记已领')+'"><span>'+(claimed?'✓':'🥚')+'</span></button>'
       +'</div></article>';
   }).join('');
   observeCards();
-  updateClaimedStat();
+  updateStats();
 }
 
 /* ===== 卡片入场动画 ===== */
@@ -523,21 +533,49 @@ $('#cardGrid').addEventListener('click', e=>{
   const btn = e.target.closest('[data-claim]');
   if(!btn) return;
   const id = btn.dataset.claim;
-  let claimed = store.claimed;
   const deal = DEALS.find(d=>d.id===id);
-  if(claimed.includes(id)){
+  const today = todayStr();
+  const wasClaimed = isClaimed(deal);
+  let claimed = store.claimed;
+  let daily = store.daily;
+  if(wasClaimed){
     claimed = claimed.filter(x=>x!==id);
+    delete daily[id];
     toast('已放回篮子：'+deal.name, '🧺');
   }else{
-    claimed.push(id);
+    if(!claimed.includes(id)) claimed.push(id);
+    if(deal.types.includes('daily')) daily[id] = today;
     toast('领蛋成功！已标记 '+deal.name, '✅');
     miniEggRain(6);
   }
   store.claimed = claimed;
+  store.daily = daily;
   render();
 });
-function updateClaimedStat(){
-  animateNum($('#statClaimed'), store.claimed.length, 600);
+
+/* ===== 价值统计 ===== */
+function updateStats(){
+  const today = todayStr();
+  let tk=0, dailyLeft=0, totalLeft=0, claimedVal=0;
+  DEALS.forEach(d=>{
+    const c=d.cny||0, dc=d.dcny||0, t=d.tokens||0;
+    if(d.types.includes('daily')){
+      tk += t*30;
+      totalLeft += dc*30;
+      if(store.daily[d.id]!==today) dailyLeft += dc;
+      if(store.claimed.includes(d.id)) claimedVal += c;
+      else totalLeft += c;
+    }else{
+      tk += t;
+      if(store.claimed.includes(d.id)) claimedVal += c;
+      else totalLeft += c;
+    }
+  });
+  animateNum($('#statPlatforms'), DEALS.length, 800);
+  animateNum($('#statTokens'), tk/100, 1000, '', 1);
+  animateNum($('#statDailyLeft'), dailyLeft, 1000, '', 1);
+  animateNum($('#statTotalLeft'), totalLeft, 1200);
+  animateNum($('#statClaimedVal'), claimedVal, 800);
 }
 
 /* ===== 筛选交互 ===== */
@@ -568,13 +606,14 @@ $('#hideClaimedBtn').addEventListener('click', function(){
 });
 
 /* ===== 数字滚动 ===== */
-function animateNum(el, target, dur, suffix){
+function animateNum(el, target, dur, suffix, dec){
   const start = performance.now();
   const from = 0;
   function tick(now){
     const p = Math.min((now-start)/dur, 1);
     const eased = 1-Math.pow(1-p,3);
-    el.textContent = Math.round(from+(target-from)*eased) + (suffix||'');
+    const v = from+(target-from)*eased;
+    el.textContent = (dec ? v.toFixed(dec) : Math.round(v).toLocaleString('zh-CN')) + (suffix||'');
     if(p<1) requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
@@ -664,8 +703,6 @@ async function loadLive(){
       DEALS = j.deals;
       render();
       buildTicker();
-      animateNum($('#statPlatforms'), DEALS.length, 1000);
-      animateNum($('#statDaily'), DEALS.filter(d=>d.types.includes('daily')).length, 1000);
       $('#navBadgeText').textContent = '更新于 '+(j.date||'今日')+' · 每日自动';
     }
   }catch(e){
@@ -676,9 +713,6 @@ async function loadLive(){
 /* ===== 初始化 ===== */
 buildTicker();
 render();
-animateNum($('#statPlatforms'), DEALS.length, 1200);
-animateNum($('#statTokens'), 35, 1600, '+');
-animateNum($('#statDaily'), DEALS.filter(d=>d.types.includes('daily')).length, 1400);
 loadLive();
 </script>
 </body>
