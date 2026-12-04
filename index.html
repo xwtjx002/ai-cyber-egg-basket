@@ -138,6 +138,8 @@ nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;
 .card-name .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hot-badge{flex:none;font-size:10px;font-weight:900;color:#04060f;background:linear-gradient(90deg,var(--egg),#ff9d4d);
   padding:2px 8px;border-radius:10px;letter-spacing:1px;animation:hotBlink 2s infinite}
+.new-badge{flex:none;font-size:10px;font-weight:900;color:#04060f;background:linear-gradient(90deg,var(--green),#7dffb8);
+  padding:2px 8px;border-radius:10px;letter-spacing:1px;box-shadow:0 0 10px rgba(57,255,136,.6)}
 @keyframes hotBlink{0%,100%{box-shadow:0 0 6px rgba(255,225,77,.6)}50%{box-shadow:0 0 16px rgba(255,157,77,.9)}}
 .card-comp{font-size:12px;color:var(--dim)}
 .region-flag{margin-left:auto;flex:none;font-size:11px;color:var(--dim);border:1px solid rgba(139,150,184,.3);padding:3px 9px;border-radius:10px}
@@ -230,7 +232,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
     <a href="#guide"><span>📖 薅蛋攻略</span></a>
     <a href="#sources"><span>🔗 数据来源</span></a>
   </div>
-  <div class="nav-badge"><span class="pulse-dot"></span><span>2026-12 已核实</span></div>
+  <div class="nav-badge"><span class="pulse-dot"></span><span id="navBadgeText">2026-12 已核实</span></div>
 </nav>
 
 <main>
@@ -275,6 +277,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
     <button class="chip" data-type="free"><span>♾️ 永久免费</span></button>
     <button class="chip" data-type="monthly"><span>🗓️ 每月发放</span></button>
     <button class="chip" data-type="student"><span>🎓 学生专属</span></button>
+    <button class="chip" data-type="new"><span>🆕 最近上新</span></button>
   </div>
   <div class="chips cat" id="catChips">
     <button class="chip active" data-cat="all"><span>全部分类</span></button>
@@ -326,6 +329,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
       <a href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener"><span>阿里云官方文档</span></a>
     </div>
     <div class="foot-note">
+      <span>· 数据每日 07:00（北京时间）由 GitHub Actions 自动抓取聚合源更新，近 7 天新收录的福利标 NEW；「最近上新」一键只看新蛋。</span><br>
       <span>· 福利信息核实于 2026 年 11–12 月，各平台活动随时可能调整，额度、有效期与领取条件以官方页面为准。</span><br>
       <span>· 「已领」标记仅保存在你自己的浏览器本地（localStorage），不上传任何数据。海外平台需要相应网络环境访问。</span><br>
       <span>· 本站为福利导航页，与各厂商无隶属关系，所有「去领蛋」按钮均直达官方页面。</span>
@@ -338,7 +342,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);background:rgba(4,6,15,.
 
 <script>
 /* ===== 福利数据（核实于 2026-11 ~ 2026-12） ===== */
-const DEALS = [
+let DEALS = [
 {id:'teleai',name:'电信星辰 MaaS',comp:'中国电信 · 天翼AI',icon:'📡',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens',desc:'Xing4.1-Preview 10亿 Token 资源包（原价999元）领券 0 元开通，每账号限领一次，电脑端「开通管理」核销。',tags:['限时活动','每号一次'],deadline:'2026-12-15',url:'https://www.teleai.com.cn/',hot:true,value:999},
 {id:'wxcloud',name:'微信小程序云开发',comp:'腾讯 · 微信公众平台',icon:'💬',cat:'cloud',region:'cn',types:['once'],amount:'10亿',unit:'Tokens + 10万张生图',desc:'小程序账号报名领 10 亿 Token（hy4 / DeepSeek V4.1 Flash 等）+ 10 万张生图额度，无环境再送 6 个月个人版环境。',tags:['需实名','需小程序账号'],deadline:'',url:'https://mp.weixin.qq.com/',hot:true,value:900},
 {id:'longcat',name:'美团 LongCat API',comp:'美团',icon:'🐱',cat:'api',region:'cn',types:['daily','free'],amount:'每日5亿',unit:'Flash-Lite Tokens',desc:'Flash-Lite 系列每日 5 亿 Token、Chat/Thinking 系列每日 500 万，天天刷新无截止日期；LongCat-2.0 MIT 开源可商用。',tags:['每日刷新','OpenAI兼容'],deadline:'',url:'https://longcat.chat/platform/product',hot:true,value:800},
@@ -417,10 +421,15 @@ function toast(msg, icon){
 }
 
 /* ===== 渲染 ===== */
+function isNew(d){
+  if(!d.added) return false;
+  return (Date.now() - new Date(d.added+'T00:00:00+08:00').getTime()) < 7*86400000;
+}
 function filtered(){
   const claimed = store.claimed;
   let list = DEALS.filter(d=>{
-    if(state.type!=='all' && !d.types.includes(state.type)) return false;
+    if(state.type==='new'){ if(!isNew(d)) return false; }
+    else if(state.type!=='all' && !d.types.includes(state.type)) return false;
     if(state.cat!=='all'){
       if(state.cat==='global'){ if(d.region!=='global') return false; }
       else if(d.cat!==state.cat) return false;
@@ -464,7 +473,7 @@ function render(){
     return '<article class="card'+(isClaimed?' claimed':'')+'" data-id="'+d.id+'">'
       +'<div class="card-head">'
       +'<div class="card-icon"><span>'+d.icon+'</span></div>'
-      +'<div class="card-title"><div class="card-name"><span class="nm">'+d.name+'</span>'+(d.hot?'<span class="hot-badge">HOT</span>':'')+'</div><span class="card-comp">'+d.comp+'</span></div>'
+      +'<div class="card-title"><div class="card-name"><span class="nm">'+d.name+'</span>'+(d.hot?'<span class="hot-badge">HOT</span>':'')+(isNew(d)?'<span class="new-badge">NEW</span>':'')+'</div><span class="card-comp">'+d.comp+'</span></div>'
       +'<span class="region-flag"><span>'+(d.region==='cn'?'🇨🇳 国内':'🌏 海外')+'</span></span>'
       +'</div>'
       +'<div class="card-amount"><span>'+d.amount+'</span> <small>'+d.unit+'</small></div>'
@@ -631,12 +640,32 @@ addEventListener('scroll', ()=>{
 });
 backTop.addEventListener('click', ()=>scrollTo({top:0, behavior:'smooth'}));
 
+/* ===== 每日自动更新数据 ===== */
+async function loadLive(){
+  try{
+    const r = await fetch('deals.json?v='+Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error('http '+r.status);
+    const j = await r.json();
+    if(j && Array.isArray(j.deals) && j.deals.length >= 10){
+      DEALS = j.deals;
+      render();
+      buildTicker();
+      animateNum($('#statPlatforms'), DEALS.length, 1000);
+      animateNum($('#statDaily'), DEALS.filter(d=>d.types.includes('daily')).length, 1000);
+      $('#navBadgeText').textContent = '更新于 '+(j.date||'今日')+' · 每日自动';
+    }
+  }catch(e){
+    $('#navBadgeText').textContent = '内置数据 · 离线模式';
+  }
+}
+
 /* ===== 初始化 ===== */
 buildTicker();
 render();
 animateNum($('#statPlatforms'), DEALS.length, 1200);
 animateNum($('#statTokens'), 35, 1600, '+');
 animateNum($('#statDaily'), DEALS.filter(d=>d.types.includes('daily')).length, 1400);
+loadLive();
 </script>
 </body>
 </html>
