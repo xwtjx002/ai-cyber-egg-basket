@@ -27,16 +27,16 @@ UA = {
 
 # 聚合源平台名 -> 本站精选条目 id（用于去重）
 ALIASES = {
-    '火山方舟': ['volc'],
-    '阿里云百炼': ['bailian', 'aliyunstu'],
+    '火山方舟': ['volc', 'volccoding', 'volcnew'],
+    '阿里云百炼': ['bailian', 'aliyunstu', 'bailiancoding'],
     '腾讯云混元': ['hunyuan'],
     '腾讯云混元生': ['hunyuan3d'],
     '腾讯云开发': ['wxcloud'],
-    '百度千帆': ['qianfan'],
+    '百度千帆': ['qianfan', 'qianfancoding'],
     '月之暗面': ['kimi'],
     '讯飞星火': ['spark'],
-    '智谱 AI': ['zhipu', 'zcode', 'glmcoding'],
-    '智谱': ['zhipu', 'autoclaw', 'glmcoding'],
+    '智谱 AI': ['zhipu', 'zcode', 'glmcoding', 'glmannual'],
+    '智谱': ['zhipu', 'autoclaw', 'glmcoding', 'glmannual'],
     '华为云': ['huawei'],
     '硅基流动': ['siliconflow'],
     '魔搭社区': ['modelscope'],
@@ -59,6 +59,10 @@ ALIASES = {
     '七牛云': ['qiniu'],
     'AutoClaw': ['autoclaw'],
     'ERNIE': ['openrouter'],
+    '国家超算互联网': ['scnet'],
+    '超算互联网': ['scnet'],
+    '天翼云': ['ctyun'],
+    '讯飞星辰': ['xfmaas'],
 }
 
 CODE_KW = ['code', '编程', 'ide', 'zcode', 'trae', 'qoder', 'claw', 'copilot', 'cli',
@@ -245,6 +249,9 @@ def to_deal(c, added):
         types.append('free')
     if '学生' in txt:
         types.append('student')
+    price_txt = c['amount'] + c['unit'] + c['title']
+    if re.search(r'[元¥￥]|\d\s*折', price_txt) and re.search(r'首购|首月|首单|特惠|秒杀|折扣|\d\s*折', price_txt):
+        types.append('deal')
     desc = c['title'] + '。' + (c['detail'] or c['models'] or '；'.join(c['tags'][:2]))
     tags = [t for t in c['tags'] if len(t) <= 14][:4]
     if c['verified']:
