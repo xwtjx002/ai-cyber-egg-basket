@@ -77,6 +77,46 @@ GLOBAL_PROV = ['cloudflare', 'elevenlabs', 'rime', 'livekit', 'telnyx', 'zed', '
                'hanzo', 'vmodel', 'nace', 'ekhos', 'devin', 'opencode', 'agnes', 'ace music', 'somark']
 ICONS = {'code': '💻', 'create': '🎨', 'office': '📊', 'cloud': '☁️', 'api': '🧠'}
 
+# 估值基准：Token ¥1/百万（保守参考价），美元汇率 7.2，积分默认 ¥0.01/积分
+POINT_RATE = {'qoder': 0.03, 'meoo': 0.0004, '秒悟': 0.0004, '魔搭': 0.01, 'elevenlabs': 0.0012}
+USD = 7.2
+
+
+def valuate(c):
+    amt = re.sub(',', '', c['amount'])
+    unit = c['unit'].lower()
+    prov = c['provider'].lower()
+    num = re.search(r'(\d+(?:\.\d+)?)', amt)
+    n = float(num.group(1)) if num else 0.0
+    tk = 0.0
+    cny = 0.0
+    if '亿' in amt:
+        tk = n * 1000
+    elif '万' in amt:
+        tk = n * 0.01
+    if 'token' in unit:
+        if tk == 0 and n >= 1000:
+            tk = n / 1000000
+        cny = tk * 1.0
+    elif '美元' in amt or '美元' in unit:
+        cny = n * USD
+    elif '元' in amt or '元' in unit:
+        cny = n
+    elif '积分' in unit or '魔粒' in unit or 'credits' in unit:
+        rate = next((v for k, v in POINT_RATE.items() if k in prov), 0.01)
+        cny = n * rate
+    elif '次' in unit:
+        cny = n * 0.01
+    elif '首' in unit:
+        cny = n * 0.2
+    elif '小时' in unit:
+        cny = n * 3
+    elif '段' in unit:
+        cny = n * 2
+    if c['cat_src'] == 'daily':
+        return 0.0, round(cny, 2), round(tk, 2)
+    return round(cny, 2), 0.0, round(tk, 2)
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers=UA)
@@ -256,6 +296,7 @@ def to_deal(c, added):
     tags = [t for t in c['tags'] if len(t) <= 14][:4]
     if c['verified']:
         tags.append('✔ ' + c['verified'][5:] + ' 核实')
+    cny, dcny, tk = valuate(c)
     return {
         'id': 'tk-' + c['tkid'],
         'name': c['provider'],
@@ -272,6 +313,9 @@ def to_deal(c, added):
         'url': c['url'],
         'hot': False,
         'value': c['cny'] if c['cny'] > 0 else 30,
+        'cny': cny,
+        'dcny': dcny,
+        'tokens': tk,
         'added': added,
         'src': 'auto',
     }
