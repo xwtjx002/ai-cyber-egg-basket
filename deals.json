@@ -1,0 +1,2004 @@
+{
+ "updated": "2026-12-04 20:44",
+ "date": "2026-12-04",
+ "curated": 50,
+ "auto": 33,
+ "deals": [
+  {
+   "id": "teleai",
+   "name": "电信星辰 MaaS",
+   "comp": "中国电信 · 天翼AI",
+   "icon": "📡",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "10亿",
+   "unit": "Tokens",
+   "desc": "Xing4.1-Preview 10亿 Token 资源包（原价999元）领券 0 元开通，每账号限领一次，电脑端「开通管理」核销。",
+   "tags": [
+    "限时活动",
+    "每号一次"
+   ],
+   "deadline": "2026-12-15",
+   "url": "https://www.teleai.com.cn/",
+   "hot": true,
+   "value": 999
+  },
+  {
+   "id": "wxcloud",
+   "name": "微信小程序云开发",
+   "comp": "腾讯 · 微信公众平台",
+   "icon": "💬",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "10亿",
+   "unit": "Tokens + 10万张生图",
+   "desc": "小程序账号报名领 10 亿 Token（hy4 / DeepSeek V4.1 Flash 等）+ 10 万张生图额度，无环境再送 6 个月个人版环境。",
+   "tags": [
+    "需实名",
+    "需小程序账号"
+   ],
+   "deadline": "",
+   "url": "https://mp.weixin.qq.com/",
+   "hot": true,
+   "value": 900
+  },
+  {
+   "id": "longcat",
+   "name": "美团 LongCat API",
+   "comp": "美团",
+   "icon": "🐱",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "daily",
+    "free"
+   ],
+   "amount": "每日5亿",
+   "unit": "Flash-Lite Tokens",
+   "desc": "Flash-Lite 系列每日 5 亿 Token、Chat/Thinking 系列每日 500 万，天天刷新无截止日期；LongCat-2.0 MIT 开源可商用。",
+   "tags": [
+    "每日刷新",
+    "OpenAI兼容"
+   ],
+   "deadline": "",
+   "url": "https://longcat.chat/platform/product",
+   "hot": true,
+   "value": 800
+  },
+  {
+   "id": "bailian",
+   "name": "阿里云百炼",
+   "comp": "阿里云",
+   "icon": "☁️",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "7000万+",
+   "unit": "Tokens（每模型100万）",
+   "desc": "首次开通自动发放各模型新人额度，每模型 100 万 Token、总计超 7000 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。",
+   "tags": [
+    "需实名",
+    "限北京地域",
+    "90天有效"
+   ],
+   "deadline": "",
+   "url": "https://www.aliyun.com/product/bailian",
+   "hot": true,
+   "value": 300
+  },
+  {
+   "id": "aliyunstu",
+   "name": "阿里云学生抵扣金",
+   "comp": "阿里云 · 云工开物",
+   "icon": "🎓",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "student"
+   ],
+   "amount": "300元",
+   "unit": "模型抵扣金",
+   "desc": "中国高校在读学生完成学生实名认证领 300 元，可抵百炼推理/训练/部署，认证有效期内每 12 个月可领一次，每日限量。",
+   "tags": [
+    "仅在读学生",
+    "需实名",
+    "每日限量"
+   ],
+   "deadline": "",
+   "url": "https://university.aliyun.com/",
+   "hot": true,
+   "value": 300
+  },
+  {
+   "id": "volc",
+   "name": "火山方舟（豆包）",
+   "comp": "字节跳动 · 火山引擎",
+   "icon": "🌋",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once",
+    "daily"
+   ],
+   "amount": "每日200万",
+   "unit": "+ 每模型50万Token",
+   "desc": "新用户实名送每模型 50 万 Token；协作奖励计划每日再送 200 万（企业 500 万），按天重置，支持豆包/DeepSeek/Kimi/GLM。",
+   "tags": [
+    "需实名",
+    "每日重置"
+   ],
+   "deadline": "",
+   "url": "https://www.volcengine.com/product/ark",
+   "hot": true,
+   "value": 280
+  },
+  {
+   "id": "siliconflow",
+   "name": "硅基流动 SiliconFlow",
+   "comp": "硅基流动",
+   "icon": "⚡",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "2000万",
+   "unit": "Tokens（16元券）",
+   "desc": "实名认证领 16 元通用代金券（约 2000 万 Token），170+ 模型可用；9B 以下开源模型与 OCR/语音/向量/生图模型永久免费。",
+   "tags": [
+    "需实名",
+    "老用户可领",
+    "券至12/31"
+   ],
+   "deadline": "2026-12-31",
+   "url": "https://cloud.siliconflow.cn/",
+   "hot": true,
+   "value": 160
+  },
+  {
+   "id": "zhipu",
+   "name": "智谱 BigModel",
+   "comp": "智谱 AI",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "4500万",
+   "unit": "Tokens（邀请礼包）",
+   "desc": "通过邀请链接注册实名：2000 万 GLM-4.5-Air Token 双方各得，被邀请人再额外得 2500 万新人礼包；GLM-4-Flash 永久免费。",
+   "tags": [
+    "需实名",
+    "邀请链接注册"
+   ],
+   "deadline": "",
+   "url": "https://open.bigmodel.cn/",
+   "hot": true,
+   "value": 150
+  },
+  {
+   "id": "zcode",
+   "name": "智谱 ZCode",
+   "comp": "智谱 AI",
+   "icon": "⌨️",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每天800万",
+   "unit": "Tokens × 5天",
+   "desc": "新用户 5 天体验：GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，登录 ZCode 在模型设置开启 Start Plan 领取。",
+   "tags": [
+    "仅电脑端",
+    "产品内使用"
+   ],
+   "deadline": "",
+   "url": "https://bigmodel.cn/",
+   "hot": false,
+   "value": 140
+  },
+  {
+   "id": "glmcoding",
+   "name": "GLM Coding Plan 体验卡",
+   "comp": "智谱 AI",
+   "icon": "💳",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "7天",
+   "unit": "编程套餐免费体验",
+   "desc": "从未订阅用户每人限领一次 7 天体验卡（2000 积分），可用于 ZCode / Claude Code / Codex / Cursor 等工具，领后立即生效。",
+   "tags": [
+    "每人一次",
+    "需编程套餐密钥"
+   ],
+   "deadline": "",
+   "url": "https://bigmodel.cn/glm-coding",
+   "hot": false,
+   "value": 100
+  },
+  {
+   "id": "kimi",
+   "name": "Kimi 开放平台",
+   "comp": "月之暗面",
+   "icon": "🌙",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "15元",
+   "unit": "代金券 + 网页免费",
+   "desc": "国内手机号注册实名后送 15 元 API 代金券，自动抵扣调用消耗；Kimi 网页端 / App 免费使用，K3 权重 MIT 开源。",
+   "tags": [
+    "需实名",
+    "国内手机号"
+   ],
+   "deadline": "",
+   "url": "https://platform.moonshot.cn/",
+   "hot": false,
+   "value": 80
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "comp": "深度求索",
+   "icon": "🐋",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "永久免费",
+   "unit": "网页/App + API 地板价",
+   "desc": "网页与 App 完全免费；API 限时优惠输入低至 0.5 元/百万 Token、输出 2 元/百万 Token，128K 上下文，价格自动生效。",
+   "tags": [
+    "网页免费",
+    "API需充值"
+   ],
+   "deadline": "",
+   "url": "https://platform.deepseek.com/",
+   "hot": false,
+   "value": 70
+  },
+  {
+   "id": "hunyuan",
+   "name": "腾讯混元",
+   "comp": "腾讯云",
+   "icon": "🐧",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "100万",
+   "unit": "Token 资源包（1年）",
+   "desc": "首次开通送 100 万 Token 通用资源包（Hunyuan-a13b / vision / translation 等共享），混元 Lite 系列永久免费，128K 上下文。",
+   "tags": [
+    "需实名",
+    "首次开通"
+   ],
+   "deadline": "",
+   "url": "https://cloud.tencent.com/product/hunyuan",
+   "hot": false,
+   "value": 90
+  },
+  {
+   "id": "qianfan",
+   "name": "百度千帆",
+   "comp": "百度智能云",
+   "icon": "🐻",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "每模型100万",
+   "unit": "Tokens + 20元券",
+   "desc": "新用户实名送 20 元无门槛代金券 + 每模型 100 万 Token（ERNIE / DeepSeek 等，3 个月有效）；ERNIE-Speed 等永久免费 QPS=50。",
+   "tags": [
+    "需实名",
+    "3个月有效"
+   ],
+   "deadline": "",
+   "url": "https://qianfan.cloud.baidu.com/",
+   "hot": false,
+   "value": 120
+  },
+  {
+   "id": "spark",
+   "name": "讯飞星火",
+   "comp": "科大讯飞",
+   "icon": "✨",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "200万",
+   "unit": "Tokens（企业500万）",
+   "desc": "个人实名领 200 万 Token 免费包、企业认证 500 万，有效期 1 年 QPS=2；星辰 MaaS 另有 Coding Plan 首购 3.9 元/月。",
+   "tags": [
+    "有效期1年",
+    "企业认证更多"
+   ],
+   "deadline": "",
+   "url": "https://xinghuo.xfyun.cn/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "xfmaas",
+   "name": "讯飞星辰 MaaS",
+   "comp": "科大讯飞",
+   "icon": "🛰️",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "3.9元",
+   "unit": "首月 Coding Plan",
+   "desc": "无忧版首购仅 3.9 元/月（后续 19 元），请求次数不限；GLM-5 / MiniMax-M2.5 / Kimi-K2.5 等部分模型限时 0 元/百万 Token。",
+   "tags": [
+    "限时折扣",
+    "双协议接入"
+   ],
+   "deadline": "",
+   "url": "https://maas.xfyun.cn/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "huawei",
+   "name": "华为云 AgentArts",
+   "comp": "华为云",
+   "icon": "🌸",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "200万",
+   "unit": "Tokens 默认额度",
+   "desc": "开通 AgentArts 默认提供 200 万 Token 免费额度，无需额外配置直接调用；用尽后需开通 MaaS 付费服务。",
+   "tags": [
+    "开通即送"
+   ],
+   "deadline": "",
+   "url": "https://www.huaweicloud.com/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "jdcloud",
+   "name": "京东云言犀",
+   "comp": "京东云",
+   "icon": "🐶",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "500万+",
+   "unit": "Tokens（每模型50万）",
+   "desc": "首次开通自动发放各模型新人额度，每模型 50 万 Token、总计超 500 万，Qwen / DeepSeek / GLM / Kimi 一个 Key 通用，90 天有效。",
+   "tags": [
+    "需实名",
+    "90天有效"
+   ],
+   "deadline": "",
+   "url": "https://www.jdcloud.com/",
+   "hot": false,
+   "value": 80
+  },
+  {
+   "id": "mobileclaw",
+   "name": "移动云 MobileClaw",
+   "comp": "中国移动",
+   "icon": "📱",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日100万",
+   "unit": "Tokens（最多55天）",
+   "desc": "移动云账号实名后，电脑客户端每日登录领 100 万 Token，活动期最多领 55 天，可用 DeepSeek V4.1 Flash / GLM-5.3-Flash。",
+   "tags": [
+    "需实名",
+    "仅电脑端"
+   ],
+   "deadline": "",
+   "url": "https://ecloud.10086.cn/",
+   "hot": false,
+   "value": 90
+  },
+  {
+   "id": "modelscope",
+   "name": "魔搭社区",
+   "comp": "阿里巴巴",
+   "icon": "🔮",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日200",
+   "unit": "魔粒（绑阿里云+50）",
+   "desc": "每日登录领 200 魔粒、绑定阿里云账号再加 50，可调 DeepSeek-V4.1-Flash 等 API-Inference 模型及图像/视频/音频生成。",
+   "tags": [
+    "需实名",
+    "绑阿里云账号"
+   ],
+   "deadline": "",
+   "url": "https://modelscope.cn/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "minimax",
+   "name": "MiniMax M2",
+   "comp": "MiniMax",
+   "icon": "🤖",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "永久免费",
+   "unit": "M2 API 调用",
+   "desc": "M2 模型开放平台 API 永久免费，200K 上下文，专为 Agentic Coding 优化，有并发与 RPM 限制，商用遵守服务条款。",
+   "tags": [
+    "需实名",
+    "有并发限制"
+   ],
+   "deadline": "",
+   "url": "https://platform.minimaxi.com/",
+   "hot": false,
+   "value": 100
+  },
+  {
+   "id": "modelbest",
+   "name": "面壁 MiniCPM",
+   "comp": "面壁智能",
+   "icon": "🧱",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "限时免费",
+   "unit": "OCR + 视觉模型",
+   "desc": "MiniCPM-OCR-1.0 图片/PDF 解析、MiniCPM-V 4.7 两款视觉模型（256K 上下文）输入输出限时免费，登录创建 API Key 即用。",
+   "tags": [
+    "限时免费",
+    "创建Key即用"
+   ],
+   "deadline": "",
+   "url": "https://platform.modelbest.cn/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "qiniu",
+   "name": "七牛云 AI 推理",
+   "comp": "七牛云",
+   "icon": "🐮",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "Nemotron 3 Ultra 550B",
+   "desc": "nvidia/nemotron-3-ultra-550b-a55b0-free 输入输出 0 元；未实名新用户可试用 24 小时，之后实名继续免费调用。",
+   "tags": [
+    "需实名",
+    "单模型免费"
+   ],
+   "deadline": "",
+   "url": "https://www.qiniu.com/",
+   "hot": false,
+   "value": 70
+  },
+  {
+   "id": "biliindex",
+   "name": "B站 Index-Translate",
+   "comp": "哔哩哔哩",
+   "icon": "📺",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "图文翻译 API · 无需注册",
+   "desc": "Index-Translate-35B-A3B 公网推理接口免费开放，文字+图片翻译，兼容 OpenAI 接口：index-translate.bilibili.com/v1。",
+   "tags": [
+    "无需注册",
+    "OpenAI兼容"
+   ],
+   "deadline": "",
+   "url": "https://www.bilibili.com/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "doubao",
+   "name": "豆包电脑版",
+   "comp": "字节跳动",
+   "icon": "🫘",
+   "cat": "office",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "30天",
+   "unit": "免费体验套餐",
+   "desc": "新用户下载登录豆包电脑版 / 豆包工作电脑版，弹窗领 30 天体验：工作任务、PPT、表格、文档、代码（不含 Pro 与生视频）。",
+   "tags": [
+    "仅电脑端",
+    "不含Pro模型"
+   ],
+   "deadline": "",
+   "url": "https://www.doubao.com/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "trae",
+   "name": "TRAE 国内版",
+   "comp": "字节跳动",
+   "icon": "🏗️",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once",
+    "daily"
+   ],
+   "amount": "1500",
+   "unit": "积分 + 每日签到100",
+   "desc": "新注册一次性得 1500 积分（31 天有效），每天头像菜单签到再领 100（会员 200），每月登录另送 500，内置 GLM / DeepSeek 等。",
+   "tags": [
+    "仅电脑端",
+    "产品内使用"
+   ],
+   "deadline": "",
+   "url": "https://www.trae.com.cn/",
+   "hot": true,
+   "value": 110
+  },
+  {
+   "id": "qoder",
+   "name": "Qoder",
+   "comp": "阿里巴巴",
+   "icon": "🔷",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once",
+    "daily"
+   ],
+   "amount": "300",
+   "unit": "Credits + 两周Pro",
+   "desc": "注册首次登录客户端得 300 Credits + 两周 Pro 试用；试用期每天 10 点起可再领 100 通用 Credits，桌面/手机/IDE 通用。",
+   "tags": [
+    "试用期可领",
+    "每日10点刷新"
+   ],
+   "deadline": "",
+   "url": "https://qoder.com/",
+   "hot": true,
+   "value": 120
+  },
+  {
+   "id": "lingma",
+   "name": "通义灵码",
+   "comp": "阿里云",
+   "icon": "🦄",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "永久免费",
+   "unit": "个人版全功能",
+   "desc": "个人开发者免费使用编程智能体（自主规划、工具使用），核心功能无限制；企业版免费开通、增值付费。",
+   "tags": [
+    "个人免费",
+    "IDE插件"
+   ],
+   "deadline": "",
+   "url": "https://lingma.aliyun.com/",
+   "hot": false,
+   "value": 80
+  },
+  {
+   "id": "codebuddy",
+   "name": "腾讯 CodeBuddy",
+   "comp": "腾讯云",
+   "icon": "🧩",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "公测免费",
+   "unit": "AI 编程助手",
+   "desc": "公测期免费使用，内置混元代码大模型；学生/教师认证后可享教育优惠额度，需登录腾讯云账号。",
+   "tags": [
+    "公测期",
+    "教育优惠"
+   ],
+   "deadline": "",
+   "url": "https://copilot.tencent.com/",
+   "hot": false,
+   "value": 70
+  },
+  {
+   "id": "monkeycode",
+   "name": "长亭 MonkeyCode",
+   "comp": "长亭科技",
+   "icon": "🐒",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once",
+    "daily"
+   ],
+   "amount": "5000",
+   "unit": "积分 + 每日签到100",
+   "desc": "新用户注册送 5000 初始积分；网页打开钱包每日手动签到再领 100，可用于 DeepSeek V4 Pro / GLM-5.1 等编程任务。",
+   "tags": [
+    "产品内使用",
+    "每日签到"
+   ],
+   "deadline": "",
+   "url": "https://ai.chaitin.cn/landing/monkeycode",
+   "hot": false,
+   "value": 90
+  },
+  {
+   "id": "autoclaw",
+   "name": "智谱 AutoClaw",
+   "comp": "智谱 AI",
+   "icon": "🦾",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "5000",
+   "unit": "积分（约5000万Token）",
+   "desc": "国内版客户端升级至 2.2.0 并登录自动到账 5000 积分，内置 GLM-5.3 / 5.3-Flash / 5-Turbo 及 Auto 模式，自接 API 另计费。",
+   "tags": [
+    "需实名",
+    "仅电脑端"
+   ],
+   "deadline": "",
+   "url": "https://chatglm.cn/",
+   "hot": false,
+   "value": 80
+  },
+  {
+   "id": "copilot",
+   "name": "GitHub Copilot",
+   "comp": "GitHub · 微软",
+   "icon": "🐙",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "free",
+    "student"
+   ],
+   "amount": "学生免费",
+   "unit": "Pro + 免费档2000次/月",
+   "desc": "Free 档每月 2000 次补全 + 有限 Chat；通过 GitHub Education 验证的学生、教师与热门开源维护者免费用 Pro（无限补全）。",
+   "tags": [
+    "学生认证",
+    "海外网络"
+   ],
+   "deadline": "",
+   "url": "https://github.com/features/copilot",
+   "hot": true,
+   "value": 200
+  },
+  {
+   "id": "geminicli",
+   "name": "Gemini CLI",
+   "comp": "Google",
+   "icon": "⌨️",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "daily",
+    "free"
+   ],
+   "amount": "每日1000",
+   "unit": "次请求免费",
+   "desc": "个人 Google 账号登录即可每分钟 60 次、每天 1000 次请求免费调用 Gemini，终端里的 AI 编程代理。",
+   "tags": [
+    "Google账号",
+    "海外网络"
+   ],
+   "deadline": "",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "hot": false,
+   "value": 150
+  },
+  {
+   "id": "aistudio",
+   "name": "Google AI Studio",
+   "comp": "Google",
+   "icon": "💎",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "free"
+   ],
+   "amount": "免费层",
+   "unit": "Gemini API 每日额度",
+   "desc": "Gemini 系列免费调用层，含 Pro / Flash 模型，每日请求数与 Token 限额，适合个人开发与原型验证，Key 即申即用。",
+   "tags": [
+    "海外网络",
+    "有RPM限制"
+   ],
+   "deadline": "",
+   "url": "https://aistudio.google.com/",
+   "hot": false,
+   "value": 150
+  },
+  {
+   "id": "openrouter",
+   "name": "OpenRouter",
+   "comp": "OpenRouter",
+   "icon": "🔀",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "free",
+    "daily"
+   ],
+   "amount": "每日50次",
+   "unit": ":free 模型免费调用",
+   "desc": "一个 Key 聚合全网模型，:free 后缀模型零价调用（ERNIE-5.5-Flash / Nemotron 等），免费档 20 次/分钟、50 次/天。",
+   "tags": [
+    "海外网络",
+    "充值10刀升至1000次/天"
+   ],
+   "deadline": "",
+   "url": "https://openrouter.ai/",
+   "hot": false,
+   "value": 100
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare Workers AI",
+   "comp": "Cloudflare",
+   "icon": "🌐",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "daily",
+    "free"
+   ],
+   "amount": "每日1万",
+   "unit": "Neurons（约1万次推理）",
+   "desc": "免费层每日 10000 Neurons、00:00 UTC 重置，Llama / Mistral 等开源模型全球边缘节点推理，超出按量计费。",
+   "tags": [
+    "每日重置",
+    "免费计划可用"
+   ],
+   "deadline": "",
+   "url": "https://developers.cloudflare.com/workers-ai/",
+   "hot": false,
+   "value": 100
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic API",
+   "comp": "Anthropic",
+   "icon": "🅰️",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "$5",
+   "unit": "Claude 全系试用额度",
+   "desc": "新用户注册约 $5 免费试用额度（约 30 天），可调 Claude Opus / Sonnet / Haiku；创业项目另有最高 $25000 计划。",
+   "tags": [
+    "海外网络",
+    "约30天有效"
+   ],
+   "deadline": "",
+   "url": "https://console.anthropic.com/",
+   "hot": false,
+   "value": 36
+  },
+  {
+   "id": "telnyx",
+   "name": "Telnyx AI",
+   "comp": "Telnyx",
+   "icon": "☎️",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "$25",
+   "unit": "新用户额度（免绑卡）",
+   "desc": "邮箱注册预试用账户自动到账 $25，可抵 DeepSeek V4.1 Flash / GLM-5.3 / Kimi K3 等推理用量（约 2.7 亿 Token），用完即停。",
+   "tags": [
+    "免绑卡",
+    "海外网络"
+   ],
+   "deadline": "",
+   "url": "https://telnyx.com/",
+   "hot": false,
+   "value": 180
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "comp": "ElevenLabs",
+   "icon": "🎙️",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "monthly",
+    "free"
+   ],
+   "amount": "每月1万",
+   "unit": "积分（语音/音效/音乐）",
+   "desc": "免费档每订阅周期 10000 积分：语音合成、转写、音效、音乐，图片每天 3 张；非商用、公开发布须署名。",
+   "tags": [
+    "免绑卡",
+    "不可商用"
+   ],
+   "deadline": "",
+   "url": "https://elevenlabs.io/",
+   "hot": false,
+   "value": 70
+  },
+  {
+   "id": "fal",
+   "name": "fal · Seedance 2.5",
+   "comp": "fal.ai",
+   "icon": "🎬",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "2段",
+   "unit": "免费视频（10秒/段）",
+   "desc": "注册未满 7 天的新账号登录送 2 段 Seedance 2.5 视频（480p），7 天内验证付款方式再得 3 段，限网页 Playground。",
+   "tags": [
+    "新号7天内",
+    "限网页端"
+   ],
+   "deadline": "",
+   "url": "https://fal.ai/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "zed",
+   "name": "Zed 编辑器",
+   "comp": "Zed Industries",
+   "icon": "⚡",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "$5",
+   "unit": "14天试用模型额度",
+   "desc": "开启 Zed Pro 试用得 $5 GPT-6 Luna 用量，无需信用卡，到期自动转免费版，与 Delta 共用试用余额。",
+   "tags": [
+    "免绑卡",
+    "仅电脑端"
+   ],
+   "deadline": "",
+   "url": "https://zed.dev/",
+   "hot": false,
+   "value": 36
+  },
+  {
+   "id": "livekit",
+   "name": "LiveKit Inference",
+   "comp": "LiveKit",
+   "icon": "📞",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "monthly"
+   ],
+   "amount": "每月$2.5",
+   "unit": "模型推理额度",
+   "desc": "Build 免费档每月 $2.5 推理额度（约 DeepSeek V4.1 Flash 2700 万 Token），文本/语音识别/合成/实时语音，免绑卡用完即停。",
+   "tags": [
+    "免绑卡",
+    "需开发接入"
+   ],
+   "deadline": "",
+   "url": "https://livekit.io/",
+   "hot": false,
+   "value": 18
+  },
+  {
+   "id": "jimeng",
+   "name": "即梦 AI",
+   "comp": "字节跳动",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日积分",
+   "unit": "图片/视频生成",
+   "desc": "注册用户每日登录领免费积分，文生图、图生视频、视频生成都能用，当日未用完不累积。",
+   "tags": [
+    "每日登录",
+    "当日有效"
+   ],
+   "deadline": "",
+   "url": "https://jimeng.jianying.com/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "kling",
+   "name": "可灵 AI",
+   "comp": "快手",
+   "icon": "🎥",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日额度",
+   "unit": "视频/图片生成",
+   "desc": "注册用户每日免费视频与图片生成额度，登录自动刷新；高峰期可能排队，长视频与高级功能需积分或会员。",
+   "tags": [
+    "每日刷新",
+    "高峰排队"
+   ],
+   "deadline": "",
+   "url": "https://klingai.com/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "haimian",
+   "name": "海绵音乐",
+   "comp": "字节跳动",
+   "icon": "🎵",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日100",
+   "unit": "积分（分享再+50）",
+   "desc": "App 与网页每日登录各领 100 积分（余额互通），写歌扣 10 积分/两首；每次有效分享送 50，每天最多 5 次。",
+   "tags": [
+    "登录自动发",
+    "分享加成"
+   ],
+   "deadline": "",
+   "url": "https://www.haimian.com/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "liblib",
+   "name": "LiblibAI",
+   "comp": "LiblibAI",
+   "icon": "🖼️",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "每日积分",
+   "unit": "图片/视频生成",
+   "desc": "注册用户每日免费积分，文生图、图生视频等创作模式，登录即领，当日未用完不累积。",
+   "tags": [
+    "每日登录",
+    "当日有效"
+   ],
+   "deadline": "",
+   "url": "https://www.liblib.art/",
+   "hot": false,
+   "value": 50
+  },
+  {
+   "id": "hunyuan3d",
+   "name": "腾讯混元生 3D",
+   "comp": "腾讯云",
+   "icon": "🧊",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "100",
+   "unit": "积分（3D生成）",
+   "desc": "首次开通实名后在模型广场新人入口领 100 积分，可用 Hy3D 3.6/3.1/3.0、纹理、绑骨、UV 等 3D 生成全家桶，活动至 12/31。",
+   "tags": [
+    "需实名",
+    "限新用户"
+   ],
+   "deadline": "2026-12-31",
+   "url": "https://3d.hunyuan.tencent.com/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "wps",
+   "name": "WPS AI",
+   "comp": "金山办公",
+   "icon": "📝",
+   "cat": "office",
+   "region": "cn",
+   "types": [
+    "free"
+   ],
+   "amount": "基础免费",
+   "unit": "文档 AI 体验",
+   "desc": "文档智能排版、内容生成辅助、翻译等核心 AI 功能免费体验，WPS 客户端内直接用；深度功能需超级会员。",
+   "tags": [
+    "客户端内使用",
+    "次数限制"
+   ],
+   "deadline": "",
+   "url": "https://ai.wps.cn/",
+   "hot": false,
+   "value": 30
+  },
+  {
+   "id": "notion",
+   "name": "Notion AI",
+   "comp": "Notion",
+   "icon": "📓",
+   "cat": "office",
+   "region": "global",
+   "types": [
+    "student",
+    "free"
+   ],
+   "amount": "学生免费",
+   "unit": "教育版 Plus",
+   "desc": "免费档有限 AI 试用；通过教育验证的学生与教师免费获得含 AI 的 Plus 教育版，笔记 + AI 一步到位。",
+   "tags": [
+    "学生认证",
+    "海外网络"
+   ],
+   "deadline": "",
+   "url": "https://www.notion.com/product/ai",
+   "hot": false,
+   "value": 80
+  },
+  {
+   "id": "tongyi",
+   "name": "千问办公",
+   "comp": "阿里巴巴",
+   "icon": "🗂️",
+   "cat": "office",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "30天",
+   "unit": "基础版 + 500积分",
+   "desc": "首次激活桌面端并完成新手任务送 30 天个人基础版（500 积分，纯文本任务活动期不限量）；MiniMax M3.1 Flash 文本推理限免。",
+   "tags": [
+    "仅电脑端",
+    "首次激活"
+   ],
+   "deadline": "",
+   "url": "https://www.tongyi.com/",
+   "hot": false,
+   "value": 60
+  },
+  {
+   "id": "tk-ft-06cbef9092",
+   "name": "阿里云百炼",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "☁️",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "2000",
+   "unit": "次调用",
+   "desc": "OAuth认证免费额度。需登录百炼控制台运维管理>模型监控查看OAuth调用记录",
+   "tags": [
+    "✔ 11-11 核实"
+   ],
+   "deadline": "",
+   "url": "https://bailian.console.aliyun.com/",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-ee787a509318",
+   "name": "华为云码道",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "100",
+   "unit": "积分",
+   "desc": "华为码道 Skill 创新赛每日签到领 100 积分。码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型 API 费用另计；所有模型",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "需报名参赛",
+    "需有应用开发能力",
+    "✔ 11-29 核实"
+   ],
+   "deadline": "",
+   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-a7a75c7c7368",
+   "name": "华为云码道",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "50",
+   "unit": "积分",
+   "desc": "华为云码道免费版每日签到领 50 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "积分制个人体验版",
+    "需每日手动领取",
+    "✔ 11-29 核实"
+   ],
+   "deadline": "2026-12-31",
+   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-4e9e2e1ddd06",
+   "name": "Meoo",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "500",
+   "unit": "积分",
+   "desc": "秒悟免费版每天登录领 500 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "✔ 12-02 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.meoo.com/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-c8aa144e0ec5",
+   "name": "Music",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "daily"
+   ],
+   "amount": "4",
+   "unit": "首歌",
+   "desc": "ACE Music 免费版每天可生成 4 首歌。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "Music 注册账号",
+    "不可下载",
+    "✔ 12-02 核实"
+   ],
+   "deadline": "",
+   "url": "https://acemusic.ai/zh/pricing/",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-2ea9454da22e",
+   "name": "EKHOS AI",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "daily"
+   ],
+   "amount": "1",
+   "unit": "次",
+   "desc": "EKHOS AI 每天免费本地转写 1 次，最长 30 分钟。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "仅 Windows",
+    "✔ 11-27 核实"
+   ],
+   "deadline": "",
+   "url": "https://ekhos.ai/membership-account/pricing/",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-4417b9402bdc",
+   "name": "PhanthyWork",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "300",
+   "unit": "积分",
+   "desc": "PhanthyWork 每日签到领 300 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "仅电脑端",
+    "联网自动签到",
+    "✔ 11-28 核实"
+   ],
+   "deadline": "",
+   "url": "https://code.phanthy.com/work/daily",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-79be678f2b0c",
+   "name": "蚂蚁百灵",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "monthly"
+   ],
+   "amount": "10",
+   "unit": "元",
+   "desc": "蚂蚁百灵每月 1 日送 10 元抵扣券。所有模型；新计费平台",
+   "tags": [
+    "所有模型",
+    "新计费平台",
+    "月中升级不补发",
+    "✔ 11-28 核实"
+   ],
+   "deadline": "",
+   "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
+   "hot": false,
+   "value": 10,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-5e5150f02343",
+   "name": "Rime",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "monthly"
+   ],
+   "amount": "50",
+   "unit": "美元",
+   "desc": "Rime 每月 50 美元语音模型额度。无需绑卡；限商业用途",
+   "tags": [
+    "无需绑卡",
+    "限商业用途",
+    "限评估和开发",
+    "年满 18 岁",
+    "✔ 11-29 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.rime.ai/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-d9342c50e930",
+   "name": "Nace AI",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "monthly"
+   ],
+   "amount": "5",
+   "unit": "美元",
+   "desc": "Drex 每月 5 美元模型调用额度。所有模型；注册满一个月",
+   "tags": [
+    "所有模型",
+    "注册满一个月",
+    "真人账号认证",
+    "可免绑卡",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://console.nace.ai/docs/drex/reference/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-cd0038fa4eeb",
+   "name": "EdgeOne",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "monthly"
+   ],
+   "amount": "50万",
+   "unit": "Token",
+   "desc": "EdgeOne Makers 每月 50 万 Token。部分模型；仅限技术验证",
+   "tags": [
+    "部分模型",
+    "仅限技术验证",
+    "账号共享额度",
+    "自接密钥另收费",
+    "✔ 11-30 核实"
+   ],
+   "deadline": "",
+   "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-7e5872484706",
+   "name": "书生·端砚",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "monthly"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "书生·端砚测试期每月送免费墨点。所有模型；测试期福利",
+   "tags": [
+    "所有模型",
+    "测试期福利",
+    "额度以账户为准",
+    "✔ 11-27 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.shlab.org.cn/news/5444294",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-0114305cfd8b",
+   "name": "云知声",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "☁️",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "2500",
+   "unit": "积分",
+   "desc": "云知声 U Plan 免费档每周 2500 积分。部分模型；要实名",
+   "tags": [
+    "部分模型",
+    "要实名",
+    "5 小时 500 积分",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://maas.unisound.com/docs/token-plan/overview",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-a67d2059cf34",
+   "name": "华为云码道",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "2000",
+   "unit": "积分",
+   "desc": "华为码道 Skill 创新赛报名领 2000 积分。码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型 API 费用另计；所有模型",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "需报名参赛",
+    "需有应用开发能力",
+    "✔ 11-27 核实"
+   ],
+   "deadline": "",
+   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-8ade1e09d518",
+   "name": "Devin",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Devin Desktop 免费用 SWE-2 Flash Medium。SWE-2 Flash Medium；High 和 Max 需付费套餐，不含 Devin 云端会话及其他模型；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "用量以账户为准",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.devin.ai/desktop/models",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-6e30e4729c76",
+   "name": "Opper",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Opper 限时免费调用 Kolibri 1.1。Aleph Alpha Kolibri 1.1；部分模型",
+   "tags": [
+    "部分模型",
+    "无需绑卡",
+    "到期恢复计价",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://opper.ai/blog/aleph-alpha-partnership",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-b665e96175ea",
+   "name": "VModel",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "10",
+   "unit": "美元",
+   "desc": "VModel 新用户送 10 美元模型调用额度。所有模型；免绑卡",
+   "tags": [
+    "所有模型",
+    "免绑卡",
+    "余额不足即停",
+    "✔ 11-28 核实"
+   ],
+   "deadline": "",
+   "url": "https://vmodel.ai/docs/api/pricing.html",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-a0e2cf43cb05",
+   "name": "Nace AI",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "5",
+   "unit": "美元",
+   "desc": "Drex 新人 5 美元模型调用额度。所有模型；新人专享",
+   "tags": [
+    "所有模型",
+    "新人专享",
+    "真人账号认证",
+    "可免绑卡",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://console.nace.ai/docs/drex/reference/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-ea572833cb0d",
+   "name": "Hanzo",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "5",
+   "unit": "美元",
+   "desc": "Hanzo AI 新用户送 5 美元模型调用额度。部分模型；新用户",
+   "tags": [
+    "部分模型",
+    "新用户",
+    "免绑卡",
+    "需保有 1 美元余额",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://zen.hanzo.ai/docs/api/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-a9f009f22bc2",
+   "name": "华为云码道",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "300",
+   "unit": "积分",
+   "desc": "华为云码道新用户送 300 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "到 12月30日",
+    "✔ 11-29 核实"
+   ],
+   "deadline": "2026-12-30",
+   "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-34213cdda705",
+   "name": "Meoo",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "5000",
+   "unit": "积分",
+   "desc": "秒悟新用户首月 5000 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "✔ 11-29 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.meoo.com/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-399bd48b1128",
+   "name": "PhanthyWork",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "3000",
+   "unit": "积分",
+   "desc": "PhanthyWork 新用户领 3000 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "仅电脑端",
+    "新用户",
+    "✔ 12-01 核实"
+   ],
+   "deadline": "",
+   "url": "https://code.phanthy.com/token-plan",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-2b0987a09b43",
+   "name": "Rev",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "5",
+   "unit": "小时",
+   "desc": "Rev AI 新用户送约 5 小时 Reverb 语音转写额度。所有模型；新用户",
+   "tags": [
+    "所有模型",
+    "新用户",
+    "无需绑卡",
+    "✔ 11-28 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.rev.ai/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-4ae5a6a9fd79",
+   "name": "模思",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "模思 MOSS-VL 两款视觉理解模型限时免费。部分模型；测试版",
+   "tags": [
+    "部分模型",
+    "测试版",
+    "✔ 12-01 核实"
+   ],
+   "deadline": "",
+   "url": "https://platform.moss.cn/docs/models",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-b71899d12bd8",
+   "name": "小米",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "小米 MiMo 三款 V2.5 语音合成模型限时免费。部分模型；每款每分钟限百次",
+   "tags": [
+    "部分模型",
+    "每款每分钟限百次",
+    "✔ 12-01 核实"
+   ],
+   "deadline": "",
+   "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-b5ff7c51c0e6",
+   "name": "云知声",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "☁️",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "云知声 U2-Decision 限时免费调用。部分模型；要实名",
+   "tags": [
+    "部分模型",
+    "要实名",
+    "✔ 12-02 核实"
+   ],
+   "deadline": "",
+   "url": "https://maas.unisound.com/model-hub/u2-decision",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-fa5b8d686d65",
+   "name": "Agnes",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Agnes AI 文本、图片与视频模型限免。部分模型；仅免费密钥",
+   "tags": [
+    "部分模型",
+    "仅免费密钥",
+    "付费订阅不适用",
+    "✔ 12-02 核实"
+   ],
+   "deadline": "",
+   "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-28886d0a09ab",
+   "name": "OpenCode",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "OpenCode 限时免费用 Hy4 flash、DeepSeek 等模型。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "部分数据用于训练",
+    "Nemotron 仅测试",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://opencode.ai/docs/console/models/",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-cd612e4f1f21",
+   "name": "ScaleDown",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "ScaleDown 五款专用模型 12 月限免。无需绑卡；到 12月31日",
+   "tags": [
+    "无需绑卡",
+    "到 12月31日",
+    "✔ 12-02 核实"
+   ],
+   "deadline": "2026-12-31",
+   "url": "https://docs.scaledown.ai/introduction",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-5ceefbbd0d74",
+   "name": "TRAE",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "TRAE 国内版限时免费用 Kuka-T。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "个人版用户",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-9d5f03fa088a",
+   "name": "WorkBuddy",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "WorkBuddy Hy4 flash 限时免费。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "每日限额",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-0ae9e2cdf926",
+   "name": "ImageFree",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "ImageFree 免费用 Z-Image-Turbo 生成图片。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "无需注册",
+    "年满 18 岁",
+    "✔ 12-01 核实"
+   ],
+   "deadline": "",
+   "url": "https://imagefree.net/zh",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-82dce5111d0a",
+   "name": "SoMark",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "SoMark OXR 免费解析文档 API。部分模型；无需注册",
+   "tags": [
+    "部分模型",
+    "无需注册",
+    "请求排队",
+    "不建议生产使用",
+    "✔ 11-30 核实"
+   ],
+   "deadline": "",
+   "url": "https://somark.cn/oxr",
+   "hot": false,
+   "value": 30,
+   "added": "2026-12-04",
+   "src": "auto"
+  }
+ ]
+}
