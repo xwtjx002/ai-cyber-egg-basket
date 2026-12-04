@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 20:52",
+ "updated": "2026-12-04 21:07",
  "date": "2026-12-04",
  "curated": 57,
  "auto": 33,
@@ -26,7 +26,10 @@
    "deadline": "2026-12-15",
    "url": "https://www.scnet.cn/ui/mall/mobile",
    "hot": true,
-   "value": 200
+   "value": 200,
+   "cny": 20,
+   "dcny": 0,
+   "tokens": 50
   },
   {
    "id": "volccoding",
@@ -48,7 +51,10 @@
    "deadline": "",
    "url": "https://www.volcengine.com/activity/new",
    "hot": true,
-   "value": 150
+   "value": 150,
+   "cny": 60,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "bailiancoding",
@@ -70,7 +76,10 @@
    "deadline": "",
    "url": "https://www.aliyun.com/product/bailian",
    "hot": true,
-   "value": 120
+   "value": 120,
+   "cny": 32,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "volcnew",
@@ -94,7 +103,10 @@
    "deadline": "",
    "url": "https://www.volcengine.com/activity/new",
    "hot": false,
-   "value": 38
+   "value": 38,
+   "cny": 19,
+   "dcny": 0,
+   "tokens": 4.4
   },
   {
    "id": "qianfancoding",
@@ -116,7 +128,10 @@
    "deadline": "",
    "url": "https://qianfan.cloud.baidu.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 5,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "ctyun",
@@ -139,7 +154,10 @@
    "deadline": "",
    "url": "https://www.ctyun.cn/act/AI/zhuanxiang",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 5,
+   "dcny": 0,
+   "tokens": 0.5
   },
   {
    "id": "glmannual",
@@ -161,7 +179,10 @@
    "deadline": "",
    "url": "https://bigmodel.cn/glm-coding",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 52,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "teleai",
@@ -183,7 +204,10 @@
    "deadline": "2026-12-15",
    "url": "https://www.teleai.com.cn/",
    "hot": true,
-   "value": 999
+   "value": 999,
+   "cny": 999,
+   "dcny": 0,
+   "tokens": 1000
   },
   {
    "id": "wxcloud",
@@ -205,7 +229,10 @@
    "deadline": "",
    "url": "https://mp.weixin.qq.com/",
    "hot": true,
-   "value": 900
+   "value": 900,
+   "cny": 1500,
+   "dcny": 0,
+   "tokens": 1000
   },
   {
    "id": "longcat",
@@ -228,7 +255,10 @@
    "deadline": "",
    "url": "https://longcat.chat/platform/product",
    "hot": true,
-   "value": 800
+   "value": 800,
+   "cny": 0,
+   "dcny": 255,
+   "tokens": 505
   },
   {
    "id": "bailian",
@@ -251,7 +281,10 @@
    "deadline": "",
    "url": "https://www.aliyun.com/product/bailian",
    "hot": true,
-   "value": 300
+   "value": 300,
+   "cny": 70,
+   "dcny": 0,
+   "tokens": 70
   },
   {
    "id": "aliyunstu",
@@ -274,7 +307,10 @@
    "deadline": "",
    "url": "https://university.aliyun.com/",
    "hot": true,
-   "value": 300
+   "value": 300,
+   "cny": 300,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "volc",
@@ -297,7 +333,10 @@
    "deadline": "",
    "url": "https://www.volcengine.com/product/ark",
    "hot": true,
-   "value": 280
+   "value": 280,
+   "cny": 10,
+   "dcny": 2,
+   "tokens": 2
   },
   {
    "id": "siliconflow",
@@ -321,7 +360,10 @@
    "deadline": "2026-12-31",
    "url": "https://cloud.siliconflow.cn/",
    "hot": true,
-   "value": 160
+   "value": 160,
+   "cny": 16,
+   "dcny": 0,
+   "tokens": 20
   },
   {
    "id": "zhipu",
@@ -344,7 +386,10 @@
    "deadline": "",
    "url": "https://open.bigmodel.cn/",
    "hot": true,
-   "value": 150
+   "value": 150,
+   "cny": 45,
+   "dcny": 0,
+   "tokens": 45
   },
   {
    "id": "zcode",
@@ -366,7 +411,10 @@
    "deadline": "",
    "url": "https://bigmodel.cn/",
    "hot": false,
-   "value": 140
+   "value": 140,
+   "cny": 0,
+   "dcny": 8,
+   "tokens": 8
   },
   {
    "id": "glmcoding",
@@ -388,7 +436,10 @@
    "deadline": "",
    "url": "https://bigmodel.cn/glm-coding",
    "hot": false,
-   "value": 100
+   "value": 100,
+   "cny": 20,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "kimi",
@@ -411,7 +462,10 @@
    "deadline": "",
    "url": "https://platform.moonshot.cn/",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 15,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "deepseek",
@@ -433,7 +487,10 @@
    "deadline": "",
    "url": "https://platform.deepseek.com/",
    "hot": false,
-   "value": 70
+   "value": 70,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "hunyuan",
@@ -456,7 +513,10 @@
    "deadline": "",
    "url": "https://cloud.tencent.com/product/hunyuan",
    "hot": false,
-   "value": 90
+   "value": 90,
+   "cny": 1,
+   "dcny": 0,
+   "tokens": 1
   },
   {
    "id": "qianfan",
@@ -479,7 +539,10 @@
    "deadline": "",
    "url": "https://qianfan.cloud.baidu.com/",
    "hot": false,
-   "value": 120
+   "value": 120,
+   "cny": 30,
+   "dcny": 0,
+   "tokens": 10
   },
   {
    "id": "spark",
@@ -502,7 +565,10 @@
    "deadline": "",
    "url": "https://xinghuo.xfyun.cn/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 2,
+   "dcny": 0,
+   "tokens": 2
   },
   {
    "id": "xfmaas",
@@ -525,7 +591,10 @@
    "deadline": "",
    "url": "https://maas.xfyun.cn/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 15,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "huawei",
@@ -546,7 +615,10 @@
    "deadline": "",
    "url": "https://www.huaweicloud.com/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 2,
+   "dcny": 0,
+   "tokens": 2
   },
   {
    "id": "jdcloud",
@@ -568,7 +640,10 @@
    "deadline": "",
    "url": "https://www.jdcloud.com/",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 5,
+   "dcny": 0,
+   "tokens": 5
   },
   {
    "id": "mobileclaw",
@@ -590,7 +665,10 @@
    "deadline": "",
    "url": "https://ecloud.10086.cn/",
    "hot": false,
-   "value": 90
+   "value": 90,
+   "cny": 0,
+   "dcny": 1,
+   "tokens": 1
   },
   {
    "id": "modelscope",
@@ -612,7 +690,10 @@
    "deadline": "",
    "url": "https://modelscope.cn/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 0,
+   "dcny": 2,
+   "tokens": 0
   },
   {
    "id": "minimax",
@@ -634,7 +715,10 @@
    "deadline": "",
    "url": "https://platform.minimaxi.com/",
    "hot": false,
-   "value": 100
+   "value": 100,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "modelbest",
@@ -656,7 +740,10 @@
    "deadline": "",
    "url": "https://platform.modelbest.cn/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "qiniu",
@@ -678,7 +765,10 @@
    "deadline": "",
    "url": "https://www.qiniu.com/",
    "hot": false,
-   "value": 70
+   "value": 70,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "biliindex",
@@ -700,7 +790,10 @@
    "deadline": "",
    "url": "https://www.bilibili.com/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "doubao",
@@ -722,7 +815,10 @@
    "deadline": "",
    "url": "https://www.doubao.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 30,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "trae",
@@ -745,7 +841,10 @@
    "deadline": "",
    "url": "https://www.trae.com.cn/",
    "hot": true,
-   "value": 110
+   "value": 110,
+   "cny": 15,
+   "dcny": 1,
+   "tokens": 0
   },
   {
    "id": "qoder",
@@ -768,7 +867,10 @@
    "deadline": "",
    "url": "https://qoder.com/",
    "hot": true,
-   "value": 120
+   "value": 120,
+   "cny": 80,
+   "dcny": 3,
+   "tokens": 0
   },
   {
    "id": "lingma",
@@ -790,7 +892,10 @@
    "deadline": "",
    "url": "https://lingma.aliyun.com/",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "codebuddy",
@@ -812,7 +917,10 @@
    "deadline": "",
    "url": "https://copilot.tencent.com/",
    "hot": false,
-   "value": 70
+   "value": 70,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "monkeycode",
@@ -835,7 +943,10 @@
    "deadline": "",
    "url": "https://ai.chaitin.cn/landing/monkeycode",
    "hot": false,
-   "value": 90
+   "value": 90,
+   "cny": 50,
+   "dcny": 1,
+   "tokens": 0
   },
   {
    "id": "autoclaw",
@@ -857,7 +968,10 @@
    "deadline": "",
    "url": "https://chatglm.cn/",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 50,
+   "dcny": 0,
+   "tokens": 50
   },
   {
    "id": "copilot",
@@ -880,7 +994,10 @@
    "deadline": "",
    "url": "https://github.com/features/copilot",
    "hot": true,
-   "value": 200
+   "value": 200,
+   "cny": 72,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "geminicli",
@@ -903,7 +1020,10 @@
    "deadline": "",
    "url": "https://github.com/google-gemini/gemini-cli",
    "hot": false,
-   "value": 150
+   "value": 150,
+   "cny": 0,
+   "dcny": 5,
+   "tokens": 0
   },
   {
    "id": "aistudio",
@@ -925,7 +1045,10 @@
    "deadline": "",
    "url": "https://aistudio.google.com/",
    "hot": false,
-   "value": 150
+   "value": 150,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "openrouter",
@@ -948,7 +1071,10 @@
    "deadline": "",
    "url": "https://openrouter.ai/",
    "hot": false,
-   "value": 100
+   "value": 100,
+   "cny": 0,
+   "dcny": 1,
+   "tokens": 0
   },
   {
    "id": "cloudflare",
@@ -971,7 +1097,10 @@
    "deadline": "",
    "url": "https://developers.cloudflare.com/workers-ai/",
    "hot": false,
-   "value": 100
+   "value": 100,
+   "cny": 0,
+   "dcny": 1,
+   "tokens": 0
   },
   {
    "id": "anthropic",
@@ -993,7 +1122,10 @@
    "deadline": "",
    "url": "https://console.anthropic.com/",
    "hot": false,
-   "value": 36
+   "value": 36,
+   "cny": 36,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "telnyx",
@@ -1015,7 +1147,10 @@
    "deadline": "",
    "url": "https://telnyx.com/",
    "hot": false,
-   "value": 180
+   "value": 180,
+   "cny": 180,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "elevenlabs",
@@ -1038,7 +1173,10 @@
    "deadline": "",
    "url": "https://elevenlabs.io/",
    "hot": false,
-   "value": 70
+   "value": 70,
+   "cny": 12,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "fal",
@@ -1060,7 +1198,10 @@
    "deadline": "",
    "url": "https://fal.ai/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 4,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "zed",
@@ -1082,7 +1223,10 @@
    "deadline": "",
    "url": "https://zed.dev/",
    "hot": false,
-   "value": 36
+   "value": 36,
+   "cny": 36,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "livekit",
@@ -1104,7 +1248,10 @@
    "deadline": "",
    "url": "https://livekit.io/",
    "hot": false,
-   "value": 18
+   "value": 18,
+   "cny": 18,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "jimeng",
@@ -1126,7 +1273,10 @@
    "deadline": "",
    "url": "https://jimeng.jianying.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 0,
+   "dcny": 3,
+   "tokens": 0
   },
   {
    "id": "kling",
@@ -1148,7 +1298,10 @@
    "deadline": "",
    "url": "https://klingai.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 0,
+   "dcny": 2,
+   "tokens": 0
   },
   {
    "id": "haimian",
@@ -1170,7 +1323,10 @@
    "deadline": "",
    "url": "https://www.haimian.com/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 0,
+   "dcny": 2,
+   "tokens": 0
   },
   {
    "id": "liblib",
@@ -1192,7 +1348,10 @@
    "deadline": "",
    "url": "https://www.liblib.art/",
    "hot": false,
-   "value": 50
+   "value": 50,
+   "cny": 0,
+   "dcny": 2,
+   "tokens": 0
   },
   {
    "id": "hunyuan3d",
@@ -1214,7 +1373,10 @@
    "deadline": "2026-12-31",
    "url": "https://3d.hunyuan.tencent.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 3,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "wps",
@@ -1236,7 +1398,10 @@
    "deadline": "",
    "url": "https://ai.wps.cn/",
    "hot": false,
-   "value": 30
+   "value": 30,
+   "cny": 0,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "notion",
@@ -1259,7 +1424,10 @@
    "deadline": "",
    "url": "https://www.notion.com/product/ai",
    "hot": false,
-   "value": 80
+   "value": 80,
+   "cny": 72,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "tongyi",
@@ -1282,7 +1450,10 @@
    "deadline": "",
    "url": "https://www.tongyi.com/",
    "hot": false,
-   "value": 60
+   "value": 60,
+   "cny": 28,
+   "dcny": 0,
+   "tokens": 0
   },
   {
    "id": "tk-ft-06cbef9092",
@@ -1304,6 +1475,9 @@
    "url": "https://bailian.console.aliyun.com/",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 20.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1331,6 +1505,9 @@
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 1.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1358,6 +1535,9 @@
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.5,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1383,6 +1563,9 @@
    "url": "https://docs.meoo.com/pricing",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.2,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1410,6 +1593,9 @@
    "url": "https://acemusic.ai/zh/pricing/",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.8,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1437,6 +1623,9 @@
    "url": "https://ekhos.ai/membership-account/pricing/",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.01,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1464,6 +1653,9 @@
    "url": "https://code.phanthy.com/work/daily",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 3.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1490,6 +1682,9 @@
    "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
    "hot": false,
    "value": 10,
+   "cny": 10.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1517,6 +1712,9 @@
    "url": "https://www.rime.ai/pricing",
    "hot": false,
    "value": 30,
+   "cny": 360.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1544,6 +1742,9 @@
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
    "hot": false,
    "value": 30,
+   "cny": 36.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1571,6 +1772,9 @@
    "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
    "hot": false,
    "value": 30,
+   "cny": 0.5,
+   "dcny": 0.0,
+   "tokens": 0.5,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1597,6 +1801,9 @@
    "url": "https://www.shlab.org.cn/news/5444294",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1623,6 +1830,9 @@
    "url": "https://maas.unisound.com/docs/token-plan/overview",
    "hot": false,
    "value": 30,
+   "cny": 25.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1650,6 +1860,9 @@
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
    "hot": false,
    "value": 30,
+   "cny": 20.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1677,6 +1890,9 @@
    "url": "https://docs.devin.ai/desktop/models",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1704,6 +1920,9 @@
    "url": "https://opper.ai/blog/aleph-alpha-partnership",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1730,6 +1949,9 @@
    "url": "https://vmodel.ai/docs/api/pricing.html",
    "hot": false,
    "value": 30,
+   "cny": 72.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1757,6 +1979,9 @@
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
    "hot": false,
    "value": 30,
+   "cny": 36.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1784,6 +2009,9 @@
    "url": "https://zen.hanzo.ai/docs/api/pricing",
    "hot": false,
    "value": 30,
+   "cny": 36.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1810,6 +2038,9 @@
    "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
    "hot": false,
    "value": 30,
+   "cny": 3.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1835,6 +2066,9 @@
    "url": "https://docs.meoo.com/pricing",
    "hot": false,
    "value": 30,
+   "cny": 2.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1862,6 +2096,9 @@
    "url": "https://code.phanthy.com/token-plan",
    "hot": false,
    "value": 30,
+   "cny": 30.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1888,6 +2125,9 @@
    "url": "https://www.rev.ai/pricing",
    "hot": false,
    "value": 30,
+   "cny": 15.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1914,6 +2154,9 @@
    "url": "https://platform.moss.cn/docs/models",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1940,6 +2183,9 @@
    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1966,6 +2212,9 @@
    "url": "https://maas.unisound.com/model-hub/u2-decision",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -1993,6 +2242,9 @@
    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2021,6 +2273,9 @@
    "url": "https://opencode.ai/docs/console/models/",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2047,6 +2302,9 @@
    "url": "https://docs.scaledown.ai/introduction",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2075,6 +2333,9 @@
    "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2103,6 +2364,9 @@
    "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2130,6 +2394,9 @@
    "url": "https://imagefree.net/zh",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   },
@@ -2157,6 +2424,9 @@
    "url": "https://somark.cn/oxr",
    "hot": false,
    "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
   }
