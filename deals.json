@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05 11:57",
- "date": "2026-12-05",
+ "updated": "2026-12-06 11:36",
+ "date": "2026-12-06",
  "curated": 57,
- "auto": 33,
+ "auto": 34,
  "deals": [
   {
    "id": "scnet",
@@ -1482,36 +1482,6 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-ee787a509318",
-   "name": "华为云码道",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "💻",
-   "cat": "code",
-   "region": "cn",
-   "types": [
-    "daily"
-   ],
-   "amount": "100",
-   "unit": "积分",
-   "desc": "华为码道 Skill 创新赛每日签到领 100 积分。码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型 API 费用另计；所有模型",
-   "tags": [
-    "所有模型",
-    "限产品内使用",
-    "需报名参赛",
-    "需有应用开发能力",
-    "✔ 12-04 核实"
-   ],
-   "deadline": "",
-   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 1.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
    "id": "tk-ft-a7a75c7c7368",
    "name": "华为云码道",
    "comp": "自动收录 · 投肯智能",
@@ -1676,7 +1646,7 @@
     "所有模型",
     "新计费平台",
     "月中升级不补发",
-    "✔ 11-28 核实"
+    "✔ 12-05 核实"
    ],
    "deadline": "",
    "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
@@ -1808,6 +1778,64 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-9d9980f5a1a9",
+   "name": "Synthesia",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "monthly"
+   ],
+   "amount": "500",
+   "unit": "积分",
+   "desc": "Synthesia 免费档每月领 500 积分。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "每月最多 3 条短片",
+    "✔ 12-05 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.synthesia.io/pricing",
+   "hot": false,
+   "value": 30,
+   "cny": 5.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-06",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-6fa4efb61656",
+   "name": "LandingAI",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "67",
+   "unit": "元",
+   "desc": "LandingAI 新用户领 1000 文档识别积分。部分模型；新用户",
+   "tags": [
+    "部分模型",
+    "新用户",
+    "无需绑卡",
+    "✔ 12-05 核实"
+   ],
+   "deadline": "",
+   "url": "https://landing.ai/pricing-agentic-apis",
+   "hot": false,
+   "value": 67,
+   "cny": 67.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-06",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-0114305cfd8b",
    "name": "云知声",
    "comp": "自动收录 · 投肯智能",
@@ -1837,36 +1865,6 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-6e30e4729c76",
-   "name": "Opper",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "Opper 限时免费调用 Kolibri 1.1。Aleph Alpha Kolibri 1.1；部分模型",
-   "tags": [
-    "部分模型",
-    "无需绑卡",
-    "到期恢复计价",
-    "✔ 12-03 核实"
-   ],
-   "deadline": "",
-   "url": "https://opper.ai/blog/aleph-alpha-partnership",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
    "id": "tk-ft-0b8ddaa49ef1",
    "name": "TRAE",
    "comp": "自动收录 · 投肯智能",
@@ -1885,10 +1883,10 @@
     "限产品内使用",
     "仅电脑端",
     "限新注册用户",
-    "✔ 12-04 核实"
+    "✔ 12-05 核实"
    ],
    "deadline": "",
-   "url": "https://weibo.com/7782325948/Rui0E5vZx",
+   "url": "https://docs.trae.cn/ide_minimax-model-new-user-free-trial",
    "hot": false,
    "value": 30,
    "cny": 0.0,
@@ -1914,7 +1912,7 @@
     "所有模型",
     "免绑卡",
     "余额不足即停",
-    "✔ 11-28 核实"
+    "✔ 12-05 核实"
    ],
    "deadline": "",
    "url": "https://vmodel.ai/docs/api/pricing.html",
@@ -2119,7 +2117,7 @@
     "所有模型",
     "新用户",
     "无需绑卡",
-    "✔ 11-28 核实"
+    "✔ 12-05 核实"
    ],
    "deadline": "",
    "url": "https://www.rev.ai/pricing",
@@ -2267,7 +2265,7 @@
     "限产品内使用",
     "部分数据用于训练",
     "Nemotron 仅测试",
-    "✔ 12-03 核实"
+    "✔ 12-05 核实"
    ],
    "deadline": "",
    "url": "https://opencode.ai/docs/console/models/",
@@ -2277,6 +2275,36 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-4ff3c3047af4",
+   "name": "Opper",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Opper 限时免费调用 Bienenelfe 1.1。部分模型；到期恢复计价",
+   "tags": [
+    "部分模型",
+    "到期恢复计价",
+    "到 12月15日",
+    "✔ 12-05 核实"
+   ],
+   "deadline": "2026-12-15",
+   "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-06",
    "src": "auto"
   },
   {
