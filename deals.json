@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06 11:36",
- "date": "2026-12-06",
+ "updated": "2026-12-07 11:53",
+ "date": "2026-12-07",
  "curated": 57,
- "auto": 34,
+ "auto": 35,
  "deals": [
   {
    "id": "scnet",
@@ -1499,7 +1499,7 @@
     "限产品内使用",
     "积分制个人体验版",
     "需每日手动领取",
-    "✔ 11-29 核实"
+    "✔ 12-06 核实"
    ],
    "deadline": "2026-12-31",
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
@@ -1676,7 +1676,7 @@
     "限商业用途",
     "限评估和开发",
     "年满 18 岁",
-    "✔ 11-29 核实"
+    "✔ 12-06 核实"
    ],
    "deadline": "",
    "url": "https://www.rime.ai/pricing",
@@ -1836,6 +1836,37 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-92da0e1d6d5c",
+   "name": "Fortytwo",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Fortytwo 免费调用 DeepSeek V4.1 Flash 1017。部分模型；零余额可用",
+   "tags": [
+    "部分模型",
+    "零余额可用",
+    "每分钟 10 次",
+    "每小时 250 次",
+    "✔ 12-06 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.fortytwo.network/docs/limits",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-07",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-0114305cfd8b",
    "name": "云知声",
    "comp": "自动收录 · 投肯智能",
@@ -1862,37 +1893,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-0b8ddaa49ef1",
-   "name": "TRAE",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "💻",
-   "cat": "code",
-   "region": "cn",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "TRAE 国内版限时免费用 MiniMax-M4。TRAE 国内版内的 MiniMax-M4；部分模型",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "限新注册用户",
-    "✔ 12-05 核实"
-   ],
-   "deadline": "",
-   "url": "https://docs.trae.cn/ide_minimax-model-new-user-free-trial",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-05",
    "src": "auto"
   },
   {
@@ -1985,6 +1985,34 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-fce69bd33bc4",
+   "name": "Runware",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "2",
+   "unit": "美元",
+   "desc": "Runware 企业邮箱新用户送 2 美元。所有模型；需企业邮箱",
+   "tags": [
+    "所有模型",
+    "需企业邮箱",
+    "✔ 12-06 核实"
+   ],
+   "deadline": "",
+   "url": "https://runware.ai/pricing",
+   "hot": false,
+   "value": 30,
+   "cny": 14.4,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-07",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-a9f009f22bc2",
    "name": "华为云码道",
    "comp": "自动收录 · 投肯智能",
@@ -2029,7 +2057,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 11-29 核实"
+    "✔ 12-06 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -2265,7 +2293,7 @@
     "限产品内使用",
     "部分数据用于训练",
     "Nemotron 仅测试",
-    "✔ 12-05 核实"
+    "✔ 12-06 核实"
    ],
    "deadline": "",
    "url": "https://opencode.ai/docs/console/models/",
@@ -2308,32 +2336,31 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-cd612e4f1f21",
+   "id": "tk-ft-ca5f9af6d810",
    "name": "ScaleDown",
    "comp": "自动收录 · 投肯智能",
    "icon": "🧠",
    "cat": "api",
    "region": "global",
    "types": [
-    "once",
-    "free"
+    "once"
    ],
    "amount": "免费",
    "unit": "",
-   "desc": "ScaleDown 五款专用模型 12 月限免。无需绑卡；到 12月31日",
+   "desc": "ScaleDown 四款专用模型免费额度。部分模型；无需绑卡",
    "tags": [
+    "部分模型",
     "无需绑卡",
-    "到 12月31日",
     "✔ 12-02 核实"
    ],
-   "deadline": "2026-12-31",
-   "url": "https://docs.scaledown.ai/introduction",
+   "deadline": "",
+   "url": "https://scaledown.ai/pricing/",
    "hot": false,
    "value": 30,
    "cny": 0.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-04",
+   "added": "2026-12-07",
    "src": "auto"
   },
   {
