@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07 11:53",
- "date": "2026-12-07",
+ "updated": "2026-12-08 15:57",
+ "date": "2026-12-08",
  "curated": 57,
- "auto": 35,
+ "auto": 38,
  "deals": [
   {
    "id": "scnet",
@@ -1512,6 +1512,34 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-7c8fff9a1abf",
+   "name": "扣子",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "daily"
+   ],
+   "amount": "120",
+   "unit": "积分",
+   "desc": "扣子免费版限时每天登录领 120 积分。限产品内使用；到 12月15日",
+   "tags": [
+    "限产品内使用",
+    "到 12月15日",
+    "✔ 12-07 核实"
+   ],
+   "deadline": "2026-12-15",
+   "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 1.2,
+   "tokens": 0.0,
+   "added": "2026-12-08",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-4e9e2e1ddd06",
    "name": "Meoo",
    "comp": "自动收录 · 投肯智能",
@@ -1527,7 +1555,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-02 核实"
+    "✔ 12-07 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -1567,6 +1595,36 @@
    "dcny": 0.8,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-13519e6eebb9",
+   "name": "Agenta",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "daily"
+   ],
+   "amount": "75",
+   "unit": "积分",
+   "desc": "Agenta 免费版每月最多 10 天送每日 75 积分。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "每月最多10天",
+    "无需绑卡",
+    "✔ 12-07 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.agenta.ai/pricing",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.75,
+   "tokens": 0.0,
+   "added": "2026-12-08",
    "src": "auto"
   },
   {
@@ -1736,7 +1794,7 @@
     "仅限技术验证",
     "账号共享额度",
     "自接密钥另收费",
-    "✔ 11-30 核实"
+    "✔ 12-07 核实"
    ],
    "deadline": "",
    "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
@@ -2067,6 +2125,36 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-1ac7c1a34628",
+   "name": "Agenta",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "500",
+   "unit": "积分",
+   "desc": "Agenta 免费版注册赠 500 积分。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "限新用户",
+    "无需绑卡",
+    "✔ 12-07 核实"
+   ],
+   "deadline": "",
+   "url": "https://www.agenta.ai/pricing",
+   "hot": false,
+   "value": 30,
+   "cny": 5.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-08",
    "src": "auto"
   },
   {
@@ -2473,7 +2561,7 @@
     "无需注册",
     "请求排队",
     "不建议生产使用",
-    "✔ 11-30 核实"
+    "✔ 12-07 核实"
    ],
    "deadline": "",
    "url": "https://somark.cn/oxr",
