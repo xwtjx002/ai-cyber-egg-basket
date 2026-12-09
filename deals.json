@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08 15:57",
- "date": "2026-12-08",
+ "updated": "2026-12-09 15:19",
+ "date": "2026-12-09",
  "curated": 57,
- "auto": 38,
+ "auto": 42,
  "deals": [
   {
    "id": "scnet",
@@ -1523,13 +1523,12 @@
    ],
    "amount": "120",
    "unit": "积分",
-   "desc": "扣子免费版限时每天登录领 120 积分。限产品内使用；到 12月15日",
+   "desc": "扣子免费版限时每天登录领 120 积分。可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。；限产品内使用",
    "tags": [
     "限产品内使用",
-    "到 12月15日",
     "✔ 12-07 核实"
    ],
-   "deadline": "2026-12-15",
+   "deadline": "",
    "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
    "hot": false,
    "value": 30,
@@ -1685,6 +1684,37 @@
    "dcny": 3.0,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-b6947ab3ec8f",
+   "name": "Qoder",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "daily",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Qoder 国际版 MiniMax M4 每日限免。Qoder 国际版各适用产品内选择 MiniMax M4，同一账号多端共享；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "自动发放",
+    "新用户可用",
+    "✔ 12-08 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-09",
    "src": "auto"
   },
   {
@@ -1954,6 +1984,96 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-65b2fd41f230",
+   "name": "Devin",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Devin 命令行限时免费用 SWE-2.1。Devin 命令行客户端内的标准版 SWE-2.1；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "免费账号可用",
+    "✔ 12-08 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.devin.ai/desktop/models",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-09",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-10ef0717686d",
+   "name": "fal",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "global",
+   "types": [
+    "once"
+   ],
+   "amount": "2",
+   "unit": "段",
+   "desc": "fal HappyWan 登录免费生成 2 段视频。fal Agent 内的 HappyWan，赠送视频为 480p；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "需登录",
+    "480p",
+    "✔ 12-08 核实"
+   ],
+   "deadline": "",
+   "url": "https://fal.ai/happy-wan",
+   "hot": false,
+   "value": 30,
+   "cny": 4.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-09",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-4ff3c3047af4",
+   "name": "Opper",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "Opper 限时免费调用 Bienenelfe 1.1。Aleph Alpha 直供的 Bienenelfe 1.1（原 Kolibri 1.1）；部分模型",
+   "tags": [
+    "部分模型",
+    "到期恢复计价",
+    "✔ 12-05 核实"
+   ],
+   "deadline": "",
+   "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-06",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-b665e96175ea",
    "name": "VModel",
    "comp": "自动收录 · 投肯智能",
@@ -2128,6 +2248,36 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-0e5378abc4f4",
+   "name": "千问创作首次生成",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🎨",
+   "cat": "create",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "1",
+   "unit": "段",
+   "desc": "千问创作首次生成 HappyWan 视频免费。部分模型；限产品内使用",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "无需会员",
+    "需登录",
+    "✔ 12-08 核实"
+   ],
+   "deadline": "",
+   "url": "https://create.qianwen.com/",
+   "hot": false,
+   "value": 30,
+   "cny": 2.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-09",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-1ac7c1a34628",
    "name": "Agenta",
    "comp": "自动收录 · 投肯智能",
@@ -2184,36 +2334,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-05",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-399bd48b1128",
-   "name": "PhanthyWork",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "once"
-   ],
-   "amount": "3000",
-   "unit": "积分",
-   "desc": "PhanthyWork 新用户领 3000 积分。所有模型；限产品内使用",
-   "tags": [
-    "所有模型",
-    "限产品内使用",
-    "仅电脑端",
-    "新用户",
-    "✔ 12-04 核实"
-   ],
-   "deadline": "",
-   "url": "https://code.phanthy.com/token-plan",
-   "hot": false,
-   "value": 30,
-   "cny": 30.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
    "src": "auto"
   },
   {
@@ -2291,7 +2411,7 @@
    "tags": [
     "部分模型",
     "每款每分钟限百次",
-    "✔ 12-01 核实"
+    "✔ 12-08 核实"
    ],
    "deadline": "",
    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
@@ -2391,36 +2511,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-4ff3c3047af4",
-   "name": "Opper",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "Opper 限时免费调用 Bienenelfe 1.1。部分模型；到期恢复计价",
-   "tags": [
-    "部分模型",
-    "到期恢复计价",
-    "到 12月15日",
-    "✔ 12-05 核实"
-   ],
-   "deadline": "2026-12-15",
-   "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-06",
    "src": "auto"
   },
   {
@@ -2541,6 +2631,36 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-6a1fb4c7b9da",
+   "name": "PhanthyWork",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "3000",
+   "unit": "积分",
+   "desc": "PhanthyWork 免费套餐每 30 天发 3000 积分。所有模型；限产品内使用",
+   "tags": [
+    "所有模型",
+    "限产品内使用",
+    "仅电脑端",
+    "大陆手机号",
+    "✔ 12-08 核实"
+   ],
+   "deadline": "",
+   "url": "https://code.phanthy.com/token-plan",
+   "hot": false,
+   "value": 30,
+   "cny": 30.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-09",
    "src": "auto"
   },
   {
