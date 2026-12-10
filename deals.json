@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09 15:19",
- "date": "2026-12-09",
+ "updated": "2026-12-10 18:57",
+ "date": "2026-12-10",
  "curated": 57,
- "auto": 42,
+ "auto": 32,
  "deals": [
   {
    "id": "scnet",
@@ -1499,7 +1499,7 @@
     "限产品内使用",
     "积分制个人体验版",
     "需每日手动领取",
-    "✔ 12-06 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "2026-12-31",
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
@@ -1526,7 +1526,7 @@
    "desc": "扣子免费版限时每天登录领 120 积分。可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。；限产品内使用",
    "tags": [
     "限产品内使用",
-    "✔ 12-07 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
@@ -1554,7 +1554,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-07 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -1584,7 +1584,7 @@
     "限产品内使用",
     "Music 注册账号",
     "不可下载",
-    "✔ 12-02 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://acemusic.ai/zh/pricing/",
@@ -1592,66 +1592,6 @@
    "value": 30,
    "cny": 0.0,
    "dcny": 0.8,
-   "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-13519e6eebb9",
-   "name": "Agenta",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "daily"
-   ],
-   "amount": "75",
-   "unit": "积分",
-   "desc": "Agenta 免费版每月最多 10 天送每日 75 积分。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "每月最多10天",
-    "无需绑卡",
-    "✔ 12-07 核实"
-   ],
-   "deadline": "",
-   "url": "https://www.agenta.ai/pricing",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.75,
-   "tokens": 0.0,
-   "added": "2026-12-08",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-2ea9454da22e",
-   "name": "EKHOS AI",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🎨",
-   "cat": "create",
-   "region": "global",
-   "types": [
-    "daily"
-   ],
-   "amount": "1",
-   "unit": "次",
-   "desc": "EKHOS AI 每天免费本地转写 1 次，最长 30 分钟。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "仅 Windows",
-    "✔ 12-04 核实"
-   ],
-   "deadline": "",
-   "url": "https://ekhos.ai/membership-account/pricing/",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.01,
    "tokens": 0.0,
    "added": "2026-12-04",
    "src": "auto"
@@ -1674,7 +1614,7 @@
     "限产品内使用",
     "仅电脑端",
     "联网自动签到",
-    "✔ 11-28 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://code.phanthy.com/work/daily",
@@ -1705,7 +1645,7 @@
     "限产品内使用",
     "自动发放",
     "新用户可用",
-    "✔ 12-08 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
@@ -1729,12 +1669,13 @@
    ],
    "amount": "10",
    "unit": "元",
-   "desc": "蚂蚁百灵每月 1 日送 10 元抵扣券。所有模型；新计费平台",
+   "desc": "蚂蚁百灵每月 1 日送 10 元抵扣券。所有模型；要实名",
    "tags": [
     "所有模型",
+    "要实名",
     "新计费平台",
     "月中升级不补发",
-    "✔ 12-05 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
@@ -1764,7 +1705,7 @@
     "限商业用途",
     "限评估和开发",
     "年满 18 岁",
-    "✔ 12-06 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://www.rime.ai/pricing",
@@ -1794,7 +1735,7 @@
     "注册满一个月",
     "真人账号认证",
     "可免绑卡",
-    "✔ 12-03 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
@@ -1804,94 +1745,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-cd0038fa4eeb",
-   "name": "EdgeOne",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "monthly"
-   ],
-   "amount": "50万",
-   "unit": "Token",
-   "desc": "EdgeOne Makers 每月 50 万 Token。部分模型；仅限技术验证",
-   "tags": [
-    "部分模型",
-    "仅限技术验证",
-    "账号共享额度",
-    "自接密钥另收费",
-    "✔ 12-07 核实"
-   ],
-   "deadline": "",
-   "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
-   "hot": false,
-   "value": 30,
-   "cny": 0.5,
-   "dcny": 0.0,
-   "tokens": 0.5,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-7e5872484706",
-   "name": "书生·端砚",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "monthly"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "书生·端砚测试期每月送免费墨点。所有模型；测试期福利",
-   "tags": [
-    "所有模型",
-    "测试期福利",
-    "额度以账户为准",
-    "✔ 11-27 核实"
-   ],
-   "deadline": "",
-   "url": "https://www.shlab.org.cn/news/5444294",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-9d9980f5a1a9",
-   "name": "Synthesia",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "monthly"
-   ],
-   "amount": "500",
-   "unit": "积分",
-   "desc": "Synthesia 免费档每月领 500 积分。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "每月最多 3 条短片",
-    "✔ 12-05 核实"
-   ],
-   "deadline": "",
-   "url": "https://www.synthesia.io/pricing",
-   "hot": false,
-   "value": 30,
-   "cny": 5.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-06",
    "src": "auto"
   },
   {
@@ -1911,7 +1764,7 @@
     "部分模型",
     "新用户",
     "无需绑卡",
-    "✔ 12-05 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://landing.ai/pricing-agentic-apis",
@@ -1942,7 +1795,7 @@
     "零余额可用",
     "每分钟 10 次",
     "每小时 250 次",
-    "✔ 12-06 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.fortytwo.network/docs/limits",
@@ -1971,7 +1824,7 @@
     "部分模型",
     "要实名",
     "5 小时 500 积分",
-    "✔ 12-03 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/docs/token-plan/overview",
@@ -1984,93 +1837,62 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-65b2fd41f230",
-   "name": "Devin",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "💻",
-   "cat": "code",
-   "region": "global",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "Devin 命令行限时免费用 SWE-2.1。Devin 命令行客户端内的标准版 SWE-2.1；部分模型",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "免费账号可用",
-    "✔ 12-08 核实"
-   ],
-   "deadline": "",
-   "url": "https://docs.devin.ai/desktop/models",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-09",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-10ef0717686d",
-   "name": "fal",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🎨",
-   "cat": "create",
-   "region": "global",
-   "types": [
-    "once"
-   ],
-   "amount": "2",
-   "unit": "段",
-   "desc": "fal HappyWan 登录免费生成 2 段视频。fal Agent 内的 HappyWan，赠送视频为 480p；部分模型",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "需登录",
-    "480p",
-    "✔ 12-08 核实"
-   ],
-   "deadline": "",
-   "url": "https://fal.ai/happy-wan",
-   "hot": false,
-   "value": 30,
-   "cny": 4.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-09",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-4ff3c3047af4",
-   "name": "Opper",
+   "id": "tk-ft-4b8e207b1822",
+   "name": "PhanthyWork",
    "comp": "自动收录 · 投肯智能",
    "icon": "🧠",
    "cat": "api",
-   "region": "global",
+   "region": "cn",
    "types": [
-    "once",
-    "free"
+    "once"
    ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "Opper 限时免费调用 Bienenelfe 1.1。Aleph Alpha 直供的 Bienenelfe 1.1（原 Kolibri 1.1）；部分模型",
+   "amount": "3000",
+   "unit": "积分",
+   "desc": "PhanthyWork 体验版每 30 天发 3000 积分。所有模型；限产品内使用",
    "tags": [
-    "部分模型",
-    "到期恢复计价",
-    "✔ 12-05 核实"
+    "所有模型",
+    "限产品内使用",
+    "仅电脑端",
+    "大陆手机号",
+    "✔ 12-10 核实"
    ],
    "deadline": "",
-   "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+   "url": "https://code.phanthy.com/token-plan",
    "hot": false,
    "value": 30,
-   "cny": 0.0,
+   "cny": 30.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-06",
+   "added": "2026-12-10",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-f89de7c73986",
+   "name": "VLM",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "10",
+   "unit": "美元",
+   "desc": "VLM Run 新用户送 10 美元。部分模型；免绑卡",
+   "tags": [
+    "部分模型",
+    "免绑卡",
+    "每分钟10次",
+    "✔ 12-10 核实"
+   ],
+   "deadline": "",
+   "url": "https://vlm.run/pricing",
+   "hot": false,
+   "value": 30,
+   "cny": 72.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2090,7 +1912,7 @@
     "所有模型",
     "免绑卡",
     "余额不足即停",
-    "✔ 12-05 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://vmodel.ai/docs/api/pricing.html",
@@ -2120,7 +1942,7 @@
     "新人专享",
     "真人账号认证",
     "可免绑卡",
-    "✔ 12-03 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
@@ -2133,61 +1955,32 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-ea572833cb0d",
-   "name": "Hanzo",
+   "id": "tk-ft-2c2c02399a6a",
+   "name": "长亭",
    "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
    "types": [
     "once"
    ],
-   "amount": "5",
-   "unit": "美元",
-   "desc": "Hanzo AI 新用户送 5 美元模型调用额度。部分模型；新用户",
+   "amount": "5000",
+   "unit": "积分",
+   "desc": "长亭 MonkeyCode 新人送 5000 积分。部分模型；限产品内使用",
    "tags": [
     "部分模型",
-    "新用户",
-    "免绑卡",
-    "需保有 1 美元余额",
-    "✔ 12-03 核实"
+    "限产品内使用",
+    "限新用户",
+    "✔ 12-10 核实"
    ],
    "deadline": "",
-   "url": "https://zen.hanzo.ai/docs/api/pricing",
+   "url": "https://monkeycode.docs.baizhi.cloud/node/01a012e5-d949-76db-96d0-b9cf63283026",
    "hot": false,
    "value": 30,
-   "cny": 36.0,
+   "cny": 50.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-fce69bd33bc4",
-   "name": "Runware",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "once"
-   ],
-   "amount": "2",
-   "unit": "美元",
-   "desc": "Runware 企业邮箱新用户送 2 美元。所有模型；需企业邮箱",
-   "tags": [
-    "所有模型",
-    "需企业邮箱",
-    "✔ 12-06 核实"
-   ],
-   "deadline": "",
-   "url": "https://runware.ai/pricing",
-   "hot": false,
-   "value": 30,
-   "cny": 14.4,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-07",
+   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2207,7 +2000,7 @@
     "所有模型",
     "限产品内使用",
     "到 12月30日",
-    "✔ 12-04 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "2026-12-30",
    "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
@@ -2235,7 +2028,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-06 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -2248,33 +2041,33 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-0e5378abc4f4",
-   "name": "千问创作首次生成",
+   "id": "tk-ft-6756e355c27f",
+   "name": "腾讯云 TokenHub",
    "comp": "自动收录 · 投肯智能",
-   "icon": "🎨",
-   "cat": "create",
+   "icon": "☁️",
+   "cat": "cloud",
    "region": "cn",
    "types": [
     "once"
    ],
-   "amount": "1",
-   "unit": "段",
-   "desc": "千问创作首次生成 HappyWan 视频免费。部分模型；限产品内使用",
+   "amount": "100万",
+   "unit": "Token",
+   "desc": "腾讯云 TokenHub 语言与多模态各送 100 万 Token。部分模型；要实名",
    "tags": [
     "部分模型",
-    "限产品内使用",
-    "无需会员",
-    "需登录",
-    "✔ 12-08 核实"
+    "要实名",
+    "未开后付费自动停",
+    "额度以控制台为准",
+    "✔ 12-10 核实"
    ],
-   "deadline": "",
-   "url": "https://create.qianwen.com/",
+   "deadline": "2026-12-31",
+   "url": "https://cloud.tencent.com/document/product/1823/130053",
    "hot": false,
    "value": 30,
-   "cny": 2.0,
+   "cny": 1.0,
    "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-09",
+   "tokens": 1.0,
+   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2295,7 +2088,7 @@
     "限产品内使用",
     "限新用户",
     "无需绑卡",
-    "✔ 12-07 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://www.agenta.ai/pricing",
@@ -2308,61 +2101,33 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-7efaf8c86714",
-   "name": "Loomy",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "once"
-   ],
-   "amount": "5000",
-   "unit": "积分",
-   "desc": "Loomy 体验送 5,000 积分。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "✔ 12-04 核实"
-   ],
-   "deadline": "",
-   "url": "https://loomy.xunfei.cn/download",
-   "hot": false,
-   "value": 30,
-   "cny": 50.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-05",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-2b0987a09b43",
-   "name": "Rev",
+   "id": "tk-ft-263d2298ad26",
+   "name": "模思",
    "comp": "自动收录 · 投肯智能",
    "icon": "🎨",
    "cat": "create",
-   "region": "global",
+   "region": "cn",
    "types": [
-    "once"
+    "once",
+    "free"
    ],
-   "amount": "5",
-   "unit": "小时",
-   "desc": "Rev AI 新用户送约 5 小时 Reverb 语音转写额度。所有模型；新用户",
+   "amount": "免费",
+   "unit": "",
+   "desc": "模思 MOSS-Live-1.1 实时音视频对话限免。部分模型；实时音视频",
    "tags": [
-    "所有模型",
-    "新用户",
-    "无需绑卡",
-    "✔ 12-05 核实"
+    "部分模型",
+    "实时音视频",
+    "最多 3 路并发",
+    "✔ 12-10 核实"
    ],
    "deadline": "",
-   "url": "https://www.rev.ai/pricing",
+   "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
    "hot": false,
    "value": 30,
-   "cny": 15.0,
+   "cny": 0.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-04",
+   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2382,7 +2147,7 @@
    "tags": [
     "部分模型",
     "测试版",
-    "✔ 12-04 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://platform.moss.cn/docs/models",
@@ -2440,7 +2205,7 @@
    "tags": [
     "部分模型",
     "要实名",
-    "✔ 12-02 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/model-hub/u2-decision",
@@ -2470,7 +2235,7 @@
     "部分模型",
     "仅免费密钥",
     "付费订阅不适用",
-    "✔ 12-04 核实"
+    "✔ 12-09 核实"
    ],
    "deadline": "",
    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
@@ -2501,7 +2266,7 @@
     "限产品内使用",
     "部分数据用于训练",
     "Nemotron 仅测试",
-    "✔ 12-06 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://opencode.ai/docs/console/models/",
@@ -2514,31 +2279,33 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-ca5f9af6d810",
+   "id": "tk-ft-ff62b5e5732d",
    "name": "ScaleDown",
    "comp": "自动收录 · 投肯智能",
    "icon": "🧠",
    "cat": "api",
    "region": "global",
    "types": [
-    "once"
+    "once",
+    "free"
    ],
    "amount": "免费",
    "unit": "",
-   "desc": "ScaleDown 四款专用模型免费额度。部分模型；无需绑卡",
+   "desc": "ScaleDown 12 月限免五款专用模型。所有模型；无需绑卡",
    "tags": [
-    "部分模型",
+    "所有模型",
     "无需绑卡",
-    "✔ 12-02 核实"
+    "到 12月31日",
+    "✔ 12-10 核实"
    ],
-   "deadline": "",
-   "url": "https://scaledown.ai/pricing/",
+   "deadline": "2026-12-31",
+   "url": "https://docs.scaledown.ai/introduction",
    "hot": false,
    "value": 30,
    "cny": 0.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-07",
+   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2560,7 +2327,7 @@
     "限产品内使用",
     "仅电脑端",
     "个人版用户",
-    "✔ 12-03 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
@@ -2604,66 +2371,6 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-0ae9e2cdf926",
-   "name": "ImageFree",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🎨",
-   "cat": "create",
-   "region": "cn",
-   "types": [
-    "once"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "ImageFree 免费用 Z-Image-Turbo 生成图片。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "无需注册",
-    "年满 18 岁",
-    "✔ 12-04 核实"
-   ],
-   "deadline": "",
-   "url": "https://imagefree.net/zh",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-6a1fb4c7b9da",
-   "name": "PhanthyWork",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "once"
-   ],
-   "amount": "3000",
-   "unit": "积分",
-   "desc": "PhanthyWork 免费套餐每 30 天发 3000 积分。所有模型；限产品内使用",
-   "tags": [
-    "所有模型",
-    "限产品内使用",
-    "仅电脑端",
-    "大陆手机号",
-    "✔ 12-08 核实"
-   ],
-   "deadline": "",
-   "url": "https://code.phanthy.com/token-plan",
-   "hot": false,
-   "value": 30,
-   "cny": 30.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-09",
-   "src": "auto"
-  },
-  {
    "id": "tk-ft-82dce5111d0a",
    "name": "SoMark",
    "comp": "自动收录 · 投肯智能",
@@ -2681,7 +2388,7 @@
     "无需注册",
     "请求排队",
     "不建议生产使用",
-    "✔ 12-07 核实"
+    "✔ 12-10 核实"
    ],
    "deadline": "",
    "url": "https://somark.cn/oxr",
