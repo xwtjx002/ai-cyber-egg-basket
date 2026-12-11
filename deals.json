@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10 18:57",
- "date": "2026-12-10",
+ "updated": "2026-12-11 19:51",
+ "date": "2026-12-11",
  "curated": 57,
- "auto": 32,
+ "auto": 33,
  "deals": [
   {
    "id": "scnet",
@@ -1499,7 +1499,7 @@
     "限产品内使用",
     "积分制个人体验版",
     "需每日手动领取",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "2026-12-31",
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
@@ -1526,7 +1526,7 @@
    "desc": "扣子免费版限时每天登录领 120 积分。可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。；限产品内使用",
    "tags": [
     "限产品内使用",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
@@ -1554,7 +1554,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -1584,7 +1584,7 @@
     "限产品内使用",
     "Music 注册账号",
     "不可下载",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://acemusic.ai/zh/pricing/",
@@ -1614,7 +1614,7 @@
     "限产品内使用",
     "仅电脑端",
     "联网自动签到",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://code.phanthy.com/work/daily",
@@ -1645,7 +1645,7 @@
     "限产品内使用",
     "自动发放",
     "新用户可用",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
@@ -1735,7 +1735,7 @@
     "注册满一个月",
     "真人账号认证",
     "可免绑卡",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
@@ -1764,7 +1764,7 @@
     "部分模型",
     "新用户",
     "无需绑卡",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://landing.ai/pricing-agentic-apis",
@@ -1795,7 +1795,7 @@
     "零余额可用",
     "每分钟 10 次",
     "每小时 250 次",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://docs.fortytwo.network/docs/limits",
@@ -1824,7 +1824,7 @@
     "部分模型",
     "要实名",
     "5 小时 500 积分",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/docs/token-plan/overview",
@@ -1867,6 +1867,37 @@
    "src": "auto"
   },
   {
+   "id": "tk-ft-5ceefbbd0d74",
+   "name": "TRAE",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "💻",
+   "cat": "code",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "TRAE 国内版限时免费用 Kuka-T。TRAE 国内版个人版内的 Kuka-T；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "个人版用户",
+    "✔ 12-11 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
    "id": "tk-ft-f89de7c73986",
    "name": "VLM",
    "comp": "自动收录 · 投肯智能",
@@ -1883,7 +1914,7 @@
     "部分模型",
     "免绑卡",
     "每分钟10次",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://vlm.run/pricing",
@@ -1912,7 +1943,7 @@
     "所有模型",
     "免绑卡",
     "余额不足即停",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://vmodel.ai/docs/api/pricing.html",
@@ -1922,6 +1953,35 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-e04e3a3d9ab1",
+   "name": "商汤小浣熊新用户免费领最高",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "000",
+   "unit": "积分",
+   "desc": "商汤小浣熊新用户免费领最高 9,000 积分。部分模型；限新用户",
+   "tags": [
+    "部分模型",
+    "限新用户",
+    "最高额度需两端登录",
+    "✔ 12-10 核实"
+   ],
+   "deadline": "",
+   "url": "https://xiaohuanxiong.com/events/tasks",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-11",
    "src": "auto"
   },
   {
@@ -2000,7 +2060,7 @@
     "所有模型",
     "限产品内使用",
     "到 12月30日",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "2026-12-30",
    "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
@@ -2028,7 +2088,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -2118,7 +2178,7 @@
     "部分模型",
     "实时音视频",
     "最多 3 路并发",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
@@ -2147,7 +2207,7 @@
    "tags": [
     "部分模型",
     "测试版",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://platform.moss.cn/docs/models",
@@ -2176,7 +2236,7 @@
    "tags": [
     "部分模型",
     "每款每分钟限百次",
-    "✔ 12-08 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
@@ -2205,7 +2265,7 @@
    "tags": [
     "部分模型",
     "要实名",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/model-hub/u2-decision",
@@ -2235,7 +2295,7 @@
     "部分模型",
     "仅免费密钥",
     "付费订阅不适用",
-    "✔ 12-09 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
@@ -2266,7 +2326,7 @@
     "限产品内使用",
     "部分数据用于训练",
     "Nemotron 仅测试",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://opencode.ai/docs/console/models/",
@@ -2296,7 +2356,7 @@
     "所有模型",
     "无需绑卡",
     "到 12月31日",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "2026-12-31",
    "url": "https://docs.scaledown.ai/introduction",
@@ -2306,37 +2366,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-10",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-5ceefbbd0d74",
-   "name": "TRAE",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "💻",
-   "cat": "code",
-   "region": "cn",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "TRAE 国内版限时免费用 Kuka-T。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "个人版用户",
-    "✔ 12-10 核实"
-   ],
-   "deadline": "",
-   "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
    "src": "auto"
   },
   {
@@ -2388,7 +2417,7 @@
     "无需注册",
     "请求排队",
     "不建议生产使用",
-    "✔ 12-10 核实"
+    "✔ 12-11 核实"
    ],
    "deadline": "",
    "url": "https://somark.cn/oxr",
