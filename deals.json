@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 10:58",
- "date": "2026-12-24",
+ "updated": "2026-12-25 10:50",
+ "date": "2026-12-25",
  "curated": 57,
  "auto": 32,
  "deals": [
@@ -1472,7 +1472,7 @@
     "部分模型",
     "每日手动领取",
     "需完成验证",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
@@ -1496,15 +1496,15 @@
    ],
    "amount": "50",
    "unit": "积分",
-   "desc": "华为云码道免费版每日签到领 50 积分。所有模型；限产品内使用",
+   "desc": "华为云码道免费版每日签到领 50 积分。码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计；所有模型",
    "tags": [
     "所有模型",
     "限产品内使用",
     "积分制个人体验版",
     "需每日手动领取",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
-   "deadline": "2026-12-31",
+   "deadline": "",
    "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
    "hot": false,
    "value": 30,
@@ -1530,7 +1530,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -1560,7 +1560,7 @@
     "限产品内使用",
     "Music 注册账号",
     "不可下载",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://acemusic.ai/zh/pricing/",
@@ -1590,7 +1590,7 @@
     "限产品内使用",
     "仅电脑端",
     "联网自动签到",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://code.phanthy.com/work/daily",
@@ -1620,7 +1620,7 @@
     "到期自动扣费",
     "限产品内使用",
     "仅电脑端",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://agent.xfyun.cn/studio-guide/pricing",
@@ -1644,13 +1644,13 @@
    ],
    "amount": "1亿",
    "unit": "Token",
-   "desc": "七牛云 Conatus 每天免费用 1 亿 Token。部分模型；要实名",
+   "desc": "七牛云 Conatus 每天免费用 1 亿 Token。七牛云 Conatus Free（qiniu/conatus-free）；部分模型",
    "tags": [
     "部分模型",
     "要实名",
     "无需充值",
     "每日零点重置",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
@@ -1680,7 +1680,7 @@
     "要实名",
     "新计费平台",
     "月中升级不补发",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
@@ -1710,7 +1710,7 @@
     "限商业用途",
     "限评估和开发",
     "年满 18 岁",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://www.rime.ai/pricing",
@@ -1740,7 +1740,7 @@
     "注册满一个月",
     "真人账号认证",
     "可免绑卡",
-    "✔ 12-12 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
@@ -1769,7 +1769,7 @@
     "部分模型",
     "新用户",
     "无需绑卡",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://landing.ai/pricing-agentic-apis",
@@ -1799,7 +1799,7 @@
     "要实名",
     "限新用户",
     "实名认证",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://www.ucloud.cn/site/active/astraflow-credit",
@@ -1859,7 +1859,7 @@
     "部分模型",
     "要实名",
     "5 小时 500 积分",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/docs/token-plan/overview",
@@ -1889,7 +1889,7 @@
     "限产品内使用",
     "仅电脑端",
     "大陆手机号",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://code.phanthy.com/token-plan",
@@ -1917,13 +1917,103 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
    "hot": false,
    "value": 30,
    "cny": 3.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-04",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-6756e355c27f",
+   "name": "腾讯云 TokenHub",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "☁️",
+   "cat": "cloud",
+   "region": "cn",
+   "types": [
+    "once"
+   ],
+   "amount": "100万",
+   "unit": "Token",
+   "desc": "腾讯云 TokenHub 语言与多模态各送 100 万 Token。TokenHub 全部语言模型与多模态理解模型（含 Hy4、Hy4 flash、DeepSeek V4 Pro／V4.1 Flash、GLM-5.4／5.3、Kimi K3.1 Pro／K3、MiniMax-M4 等），视觉生成另计额度；部分模型",
+   "tags": [
+    "部分模型",
+    "要实名",
+    "未开后付费自动停",
+    "额度以控制台为准",
+    "✔ 12-24 核实"
+   ],
+   "deadline": "",
+   "url": "https://cloud.tencent.com/document/product/1823/130053",
+   "hot": false,
+   "value": 30,
+   "cny": 1.0,
+   "dcny": 0.0,
+   "tokens": 1.0,
+   "added": "2026-12-10",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-ff62b5e5732d",
+   "name": "ScaleDown",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "global",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "ScaleDown 12 月限免五款专用模型。Classify、Extract、Toolcall、Summarize、Compress 五款专用模型；所有模型",
+   "tags": [
+    "所有模型",
+    "无需绑卡",
+    "✔ 12-25 核实"
+   ],
+   "deadline": "",
+   "url": "https://docs.scaledown.ai/introduction",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
+   "dcny": 0.0,
+   "tokens": 0.0,
+   "added": "2026-12-10",
+   "src": "auto"
+  },
+  {
+   "id": "tk-ft-9d5f03fa088a",
+   "name": "WorkBuddy",
+   "comp": "自动收录 · 投肯智能",
+   "icon": "🧠",
+   "cat": "api",
+   "region": "cn",
+   "types": [
+    "once",
+    "free"
+   ],
+   "amount": "免费",
+   "unit": "",
+   "desc": "WorkBuddy Hy4 flash 限时免费。WorkBuddy 内的 Hy4 flash；其他模型及腾讯云 TokenHub 接口不包含在本次限免中；部分模型",
+   "tags": [
+    "部分模型",
+    "限产品内使用",
+    "仅电脑端",
+    "每日限额",
+    "✔ 12-03 核实"
+   ],
+   "deadline": "",
+   "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
+   "hot": false,
+   "value": 30,
+   "cny": 0.0,
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
@@ -1946,7 +2036,7 @@
     "部分模型",
     "免绑卡",
     "每分钟10次",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://vlm.run/pricing",
@@ -1975,7 +2065,7 @@
     "所有模型",
     "免绑卡",
     "余额不足即停",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://vmodel.ai/docs/api/pricing.html",
@@ -2004,7 +2094,7 @@
     "部分模型",
     "限新用户",
     "最高额度需两端登录",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://xiaohuanxiong.com/events/tasks",
@@ -2033,7 +2123,7 @@
     "所有模型",
     "限产品内使用",
     "仅电脑端",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://docs.trae.cn/ide_plans-and-billing",
@@ -2063,7 +2153,7 @@
     "新人专享",
     "真人账号认证",
     "可免绑卡",
-    "✔ 12-16 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://console.nace.ai/docs/drex/reference/pricing",
@@ -2091,7 +2181,7 @@
    "tags": [
     "所有模型",
     "限产品内使用",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://docs.meoo.com/pricing",
@@ -2101,36 +2191,6 @@
    "dcny": 0.0,
    "tokens": 0.0,
    "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-6756e355c27f",
-   "name": "腾讯云 TokenHub",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "☁️",
-   "cat": "cloud",
-   "region": "cn",
-   "types": [
-    "once"
-   ],
-   "amount": "100万",
-   "unit": "Token",
-   "desc": "腾讯云 TokenHub 语言与多模态各送 100 万 Token。部分模型；要实名",
-   "tags": [
-    "部分模型",
-    "要实名",
-    "未开后付费自动停",
-    "额度以控制台为准",
-    "✔ 12-23 核实"
-   ],
-   "deadline": "2026-12-31",
-   "url": "https://cloud.tencent.com/document/product/1823/130053",
-   "hot": false,
-   "value": 30,
-   "cny": 1.0,
-   "dcny": 0.0,
-   "tokens": 1.0,
-   "added": "2026-12-10",
    "src": "auto"
   },
   {
@@ -2149,7 +2209,7 @@
    "tags": [
     "部分模型",
     "要实名",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
@@ -2179,7 +2239,7 @@
     "限产品内使用",
     "限新用户",
     "无需绑卡",
-    "✔ 12-23 核实"
+    "✔ 12-24 核实"
    ],
    "deadline": "",
    "url": "https://www.agenta.ai/pricing",
@@ -2208,7 +2268,7 @@
    "tags": [
     "部分模型",
     "每款每分钟限百次",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
@@ -2237,7 +2297,7 @@
    "tags": [
     "部分模型",
     "要实名",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://maas.unisound.com/model-hub/u2-decision",
@@ -2267,7 +2327,7 @@
     "部分模型",
     "仅免费密钥",
     "付费订阅不适用",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
@@ -2280,7 +2340,7 @@
    "src": "auto"
   },
   {
-   "id": "tk-ft-28886d0a09ab",
+   "id": "tk-ft-1a3aa22cd919",
    "name": "OpenCode",
    "comp": "自动收录 · 投肯智能",
    "icon": "💻",
@@ -2292,7 +2352,7 @@
    ],
    "amount": "免费",
    "unit": "",
-   "desc": "OpenCode 限时免费用 Hy4 flash、DeepSeek 等模型。部分模型；限产品内使用",
+   "desc": "OpenCode 限时免费用 Hy4.1 flash、DeepSeek 等模型。部分模型；限产品内使用",
    "tags": [
     "部分模型",
     "限产品内使用",
@@ -2307,68 +2367,7 @@
    "cny": 0.0,
    "dcny": 0.0,
    "tokens": 0.0,
-   "added": "2026-12-04",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-ff62b5e5732d",
-   "name": "ScaleDown",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "global",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "ScaleDown 12 月限免五款专用模型。所有模型；无需绑卡",
-   "tags": [
-    "所有模型",
-    "无需绑卡",
-    "到 12月31日",
-    "✔ 12-24 核实"
-   ],
-   "deadline": "2026-12-31",
-   "url": "https://docs.scaledown.ai/introduction",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-10",
-   "src": "auto"
-  },
-  {
-   "id": "tk-ft-9d5f03fa088a",
-   "name": "WorkBuddy",
-   "comp": "自动收录 · 投肯智能",
-   "icon": "🧠",
-   "cat": "api",
-   "region": "cn",
-   "types": [
-    "once",
-    "free"
-   ],
-   "amount": "免费",
-   "unit": "",
-   "desc": "WorkBuddy Hy4 flash 限时免费。部分模型；限产品内使用",
-   "tags": [
-    "部分模型",
-    "限产品内使用",
-    "仅电脑端",
-    "每日限额",
-    "✔ 12-03 核实"
-   ],
-   "deadline": "",
-   "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
-   "hot": false,
-   "value": 30,
-   "cny": 0.0,
-   "dcny": 0.0,
-   "tokens": 0.0,
-   "added": "2026-12-04",
+   "added": "2026-12-25",
    "src": "auto"
   },
   {
@@ -2389,7 +2388,7 @@
     "无需注册",
     "请求排队",
     "不建议生产使用",
-    "✔ 12-24 核实"
+    "✔ 12-25 核实"
    ],
    "deadline": "",
    "url": "https://somark.cn/oxr",
